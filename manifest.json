@@ -1,7 +1,7 @@
 {
-  "patch_version": 0,
+  "patch_version": 1,
   "min_app_version": "2.3.0",
-  "notes": "v2.3.0 基准配置清单（双势力新舰/无畏7甲/战斗帧率优化）",
+  "notes": "装配全区拖动滑动、自由配能拖动条、战前纯净战舰展示区与弹窗选舰",
   "files": [
     {
       "path": "data/combat_rules.json",
@@ -38,6 +38,12 @@
       "kind": "data",
       "size": 5444,
       "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e"
+    },
+    {
+      "path": "pck/patch_v1.pck",
+      "kind": "pck",
+      "size": 1653356,
+      "sha256": "3d9c77d1fabd89ca7e650a660ed67a49086987b5b90b1e957290ed541d5db1d3"
     }
   ]
 }
