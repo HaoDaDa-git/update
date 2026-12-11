@@ -1,0 +1,124 @@
+{
+  "stages": {
+    "exact_sec": 15.0,
+    "mixed_sec": 22.0,
+    "ai_fill_sec": 30.0,
+    "exact_max_power_diff": 10,
+    "mixed_max_power_diff_ratio": 0.15
+  },
+  "modes": {
+    "mixed_fleet": {
+      "id": "mixed_fleet",
+      "name": "大中小混合编队",
+      "description": "5据点争夺 + 战力均分混编对决（15–20分钟 / 8000分制）",
+      "per_team_counts": {"large": 1, "medium": 3, "small": 4},
+      "map_id": "sector_mixed",
+      "enable_capture": true
+    },
+    "small_12v12": {
+      "id": "small_12v12",
+      "name": "12v12 小型拦截舰混战",
+      "description": "高速绕点与 5 据点游击（15–20分钟 / 8000分制）",
+      "per_team_counts": {"large": 0, "medium": 0, "small": 12},
+      "map_id": "sector_small",
+      "enable_capture": true
+    },
+    "large_5v5": {
+      "id": "large_5v5",
+      "name": "5v5 大型主力舰决战",
+      "description": "重甲硬负荷卡点对轰与 5 据点推进（15–20分钟 / 8000分制）",
+      "per_team_counts": {"large": 5, "medium": 0, "small": 0},
+      "map_id": "sector_large",
+      "enable_capture": true
+    },
+    "duel_1v1": {
+      "id": "duel_1v1",
+      "name": "1v1 靶场调试",
+      "description": "无据点单舰对决，适合精确验证手感、软硬负荷、高爆范围与主动系统",
+      "per_team_counts": {"large": 0, "medium": 1, "small": 0},
+      "map_id": "sector_duel",
+      "enable_capture": false
+    }
+  },
+  "maps": {
+    "sector_duel": {
+      "id": "sector_duel",
+      "name": "近轨测试场",
+      "width": 3600.0,
+      "height": 2600.0,
+      "capture_points": [],
+      "obstacles": [
+        {"kind": "asteroid", "x": 1380, "y": 940, "radius": 86, "jam_radius": 0},
+        {"kind": "asteroid", "x": 2220, "y": 1660, "radius": 92, "jam_radius": 0},
+        {"kind": "wreck", "x": 1800, "y": 1300, "radius": 68, "jam_radius": 240},
+        {"kind": "asteroid", "x": 1800, "y": 600, "radius": 64, "jam_radius": 0},
+        {"kind": "asteroid", "x": 1800, "y": 2000, "radius": 64, "jam_radius": 0}
+      ]
+    },
+    "sector_small": {
+      "id": "sector_small",
+      "name": "碎星带竞速区",
+      "width": 5600.0,
+      "height": 4000.0,
+      "capture_points": [
+        {"id": "cp_a", "name": "A", "x": 1460, "y": 2000, "radius": 230},
+        {"id": "cp_b", "name": "B", "x": 2800, "y": 680, "radius": 230},
+        {"id": "cp_c", "name": "C", "x": 2800, "y": 2000, "radius": 230},
+        {"id": "cp_d", "name": "D", "x": 2800, "y": 3320, "radius": 230},
+        {"id": "cp_e", "name": "E", "x": 4140, "y": 2000, "radius": 230}
+      ],
+      "obstacles": [
+        {"kind": "asteroid", "x": 1910, "y": 1190, "radius": 94, "jam_radius": 0},
+        {"kind": "asteroid", "x": 2290, "y": 2440, "radius": 98, "jam_radius": 0},
+        {"kind": "asteroid", "x": 3310, "y": 1560, "radius": 98, "jam_radius": 0},
+        {"kind": "asteroid", "x": 3690, "y": 2810, "radius": 94, "jam_radius": 0},
+        {"kind": "wreck", "x": 1970, "y": 2940, "radius": 70, "jam_radius": 260},
+        {"kind": "wreck", "x": 3630, "y": 1060, "radius": 70, "jam_radius": 260}
+      ]
+    },
+    "sector_mixed": {
+      "id": "sector_mixed",
+      "name": "前哨星域",
+      "width": 6200.0,
+      "height": 4400.0,
+      "capture_points": [
+        {"id": "cp_a", "name": "A", "x": 1620, "y": 2200, "radius": 240},
+        {"id": "cp_b", "name": "B", "x": 3100, "y": 780, "radius": 240},
+        {"id": "cp_c", "name": "C", "x": 3100, "y": 2200, "radius": 240},
+        {"id": "cp_d", "name": "D", "x": 3100, "y": 3620, "radius": 240},
+        {"id": "cp_e", "name": "E", "x": 4580, "y": 2200, "radius": 240}
+      ],
+      "obstacles": [
+        {"kind": "station", "x": 2650, "y": 1740, "radius": 120, "jam_radius": 340},
+        {"kind": "station", "x": 3550, "y": 2660, "radius": 120, "jam_radius": 340},
+        {"kind": "asteroid", "x": 2130, "y": 1290, "radius": 96, "jam_radius": 0},
+        {"kind": "asteroid", "x": 4070, "y": 3110, "radius": 96, "jam_radius": 0},
+        {"kind": "asteroid", "x": 2130, "y": 3110, "radius": 90, "jam_radius": 0},
+        {"kind": "asteroid", "x": 4070, "y": 1290, "radius": 90, "jam_radius": 0},
+        {"kind": "wreck", "x": 3100, "y": 1490, "radius": 70, "jam_radius": 260},
+        {"kind": "wreck", "x": 3100, "y": 2910, "radius": 70, "jam_radius": 260}
+      ]
+    },
+    "sector_large": {
+      "id": "sector_large",
+      "name": "主力舰坟场",
+      "width": 6800.0,
+      "height": 4800.0,
+      "capture_points": [
+        {"id": "cp_a", "name": "A", "x": 1760, "y": 2400, "radius": 250},
+        {"id": "cp_b", "name": "B", "x": 3400, "y": 820, "radius": 250},
+        {"id": "cp_c", "name": "C", "x": 3400, "y": 2400, "radius": 250},
+        {"id": "cp_d", "name": "D", "x": 3400, "y": 3980, "radius": 250},
+        {"id": "cp_e", "name": "E", "x": 5040, "y": 2400, "radius": 250}
+      ],
+      "obstacles": [
+        {"kind": "station", "x": 2750, "y": 1730, "radius": 140, "jam_radius": 360},
+        {"kind": "station", "x": 4050, "y": 3070, "radius": 140, "jam_radius": 360},
+        {"kind": "asteroid", "x": 2160, "y": 3330, "radius": 108, "jam_radius": 0},
+        {"kind": "asteroid", "x": 4640, "y": 1470, "radius": 108, "jam_radius": 0},
+        {"kind": "wreck", "x": 3400, "y": 1600, "radius": 84, "jam_radius": 280},
+        {"kind": "wreck", "x": 3400, "y": 3200, "radius": 84, "jam_radius": 280}
+      ]
+    }
+  }
+}

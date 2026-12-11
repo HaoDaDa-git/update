@@ -1,0 +1,43 @@
+{
+  "patch_version": 0,
+  "min_app_version": "2.3.0",
+  "notes": "v2.3.0 基准配置清单（双势力新舰/无畏7甲/战斗帧率优化）",
+  "files": [
+    {
+      "path": "data/combat_rules.json",
+      "kind": "data",
+      "size": 1802,
+      "sha256": "6b6b9a96c194c749ed35bdc64d4d7d9c70b2a02a857337944178ff748d700d61"
+    },
+    {
+      "path": "data/weapons.json",
+      "kind": "data",
+      "size": 17556,
+      "sha256": "8f87a58c6ff597643be2ebd842429275843b43729f11dd405e0015cd09313143"
+    },
+    {
+      "path": "data/systems.json",
+      "kind": "data",
+      "size": 6408,
+      "sha256": "365251073127eeecf5f97490d43ebbfe36952bacefdb4bd3b56cb42258d80702"
+    },
+    {
+      "path": "data/armors.json",
+      "kind": "data",
+      "size": 1434,
+      "sha256": "bc96fe1ee94c53b0552d67b9e7238e9541c14d5a510971f3f89532b71ce930f4"
+    },
+    {
+      "path": "data/ships.json",
+      "kind": "data",
+      "size": 47486,
+      "sha256": "ab7b856aae78c5d1f52286a83542e2d6f829ef4b6e2accf95c60e662df3dee4d"
+    },
+    {
+      "path": "data/matchmaking.json",
+      "kind": "data",
+      "size": 5444,
+      "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "systems": {
+    "shield_builtin_falcon": {
+      "id": "shield_builtin_falcon",
+      "name": "前向弧盾发生器",
+      "short_name": "弧盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "猎隼级内置前向可转向弧盾"
+    },
+    "shield_builtin_warden": {
+      "id": "shield_builtin_warden",
+      "name": "双路弧盾发生器",
+      "short_name": "双盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "守望级内置前后双路可转向护盾"
+    },
+    "shield_builtin_titan": {
+      "id": "shield_builtin_titan",
+      "name": "三联重盾发生器",
+      "short_name": "三盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "泰坦级内置三向固定重型护盾阵列"
+    },
+    "shield_builtin_dreadnought": {
+      "id": "shield_builtin_dreadnought",
+      "name": "无畏要塞护盾矩阵",
+      "short_name": "要塞盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "无畏级内置三向超重型要塞护盾阵列"
+    },
+    "shield_builtin_corsair_port": {
+      "id": "shield_builtin_corsair_port",
+      "name": "左舷固定铁架盾",
+      "short_name": "左固盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "海盗钩爪级内置左舷固定角古早护盾（不可转向）"
+    },
+    "shield_builtin_corsair_fixed": {
+      "id": "shield_builtin_corsair_fixed",
+      "name": "前向固定铁架盾",
+      "short_name": "前固盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "断锚劫掠盟简易前向固定护盾（不可转向）"
+    },
+    "shield_builtin_prism": {
+      "id": "shield_builtin_prism",
+      "name": "高能效聚焦弧盾",
+      "short_name": "聚焦盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "棱镜级内置前向超窄高能效可转向护盾（0.60 盾效）"
+    },
+    "radar_light": {
+      "id": "radar_light",
+      "name": "轻型侦察雷达",
+      "short_name": "轻雷",
+      "system_type": "radar",
+      "room_type": "intel",
+      "level": 1,
+      "energy_cost": 4,
+      "detect_range": 950.0,
+      "update_interval": 0.15,
+      "accuracy": 0.94,
+      "power_score": 1,
+      "desc": "950px 探测距离，高频刷新，支持团队共享视野"
+    },
+    "radar_medium": {
+      "id": "radar_medium",
+      "name": "中型战术雷达",
+      "short_name": "中雷",
+      "system_type": "radar",
+      "room_type": "intel",
+      "level": 2,
+      "energy_cost": 7,
+      "detect_range": 1150.0,
+      "update_interval": 0.2,
+      "accuracy": 0.96,
+      "power_score": 2,
+      "desc": "1150px 战术探测距离与高精度共享"
+    },
+    "radar_heavy": {
+      "id": "radar_heavy",
+      "name": "重型阵列雷达",
+      "short_name": "重雷",
+      "system_type": "radar",
+      "room_type": "intel",
+      "level": 3,
+      "energy_cost": 12,
+      "detect_range": 1300.0,
+      "update_interval": 0.25,
+      "accuracy": 0.98,
+      "power_score": 3,
+      "desc": "1300px 远程阵列雷达，超高共享精度"
+    },
+    "stealth_coating": {
+      "id": "stealth_coating",
+      "name": "被动隐蔽涂层",
+      "short_name": "隐蔽",
+      "system_type": "intel_ew",
+      "room_type": "ew",
+      "level": 1,
+      "energy_cost": 5,
+      "stealth_factor": 0.2,
+      "jam_radius": 0.0,
+      "jam_strength": 0.0,
+      "power_score": 2,
+      "desc": "降低敌方雷达 20% 有效探测距离"
+    },
+    "active_jammer": {
+      "id": "active_jammer",
+      "name": "主动电子干扰器",
+      "short_name": "干扰",
+      "system_type": "intel_ew",
+      "room_type": "ew",
+      "level": 2,
+      "energy_cost": 10,
+      "stealth_factor": 0.1,
+      "jam_radius": 460.0,
+      "jam_strength": 0.25,
+      "power_score": 3,
+      "desc": "460px 范围内压制敌方雷达 25% 探测并附带 10% 隐蔽"
+    },
+    "intel_analyzer_mk1": {
+      "id": "intel_analyzer_mk1",
+      "name": "弱点解析矩阵",
+      "short_name": "解析",
+      "system_type": "intel_ew",
+      "room_type": "intel",
+      "level": 2,
+      "energy_cost": 9,
+      "analyze_time_sec": 4.0,
+      "analyze_bonus": 0.2,
+      "analyze_decay_per_sec": 0.33,
+      "power_score": 3,
+      "desc": "锁定目标 4s 完成弱点解析，全队对该目标克制伤害额外 +20%（不叠加）"
+    },
+    "fc_ballistic": {
+      "id": "fc_ballistic",
+      "name": "实弹火控核心",
+      "short_name": "实火",
+      "system_type": "fire_control",
+      "energy_cost": 8,
+      "ballistic_range_mult": 1.12,
+      "ballistic_turn_mult": 1.2,
+      "power_score": 2,
+      "desc": "实弹武器射程 +12%、炮塔转速 +20%"
+    },
+    "fc_energy": {
+      "id": "fc_energy",
+      "name": "能量聚焦火控",
+      "short_name": "能火",
+      "system_type": "fire_control",
+      "energy_cost": 9,
+      "energy_range_mult": 1.1,
+      "energy_fire_rate_mult": 1.12,
+      "power_score": 2,
+      "desc": "能量/激光武器射程 +10%、射速 +12%"
+    },
+    "conv_weapon_flux": {
+      "id": "conv_weapon_flux",
+      "name": "武器降热转化器",
+      "short_name": "降热",
+      "system_type": "energy_conv",
+      "energy_cost": 8,
+      "weapon_flux_mult": 0.86,
+      "power_score": 2,
+      "desc": "全部武器开火产热降低 14%"
+    },
+    "prop_vector_drive": {
+      "id": "prop_vector_drive",
+      "name": "高推力矢量调速器",
+      "short_name": "推力",
+      "system_type": "propulsion",
+      "energy_cost": 9,
+      "propulsion_power_mult": 1.18,
+      "power_score": 2,
+      "desc": "战舰总动力 +18%，提升推重比与综合机动"
+    },
+    "vent_cryo_manifold": {
+      "id": "vent_cryo_manifold",
+      "name": "超导急速排放管网",
+      "short_name": "排散",
+      "system_type": "flux_vent",
+      "energy_cost": 8,
+      "vent_mult_bonus": 0.45,
+      "power_score": 2,
+      "desc": "主动/自动排放散热倍率 +0.45（如 2.0x → 2.45x）"
+    }
+  }
+}
