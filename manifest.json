@@ -1,7 +1,7 @@
 {
-  "patch_version": 3,
+  "patch_version": 4,
   "min_app_version": "2.3.0",
-  "notes": "双阵营15艘战舰全量实装（新增8艘神盾/劫掠者战舰贴图、护盾、配装与匹配池）",
+  "notes": "单位与武装编辑器全量实装及三批次优化：统一武器尺寸前缀与四色规范、动态武器参数与试射沙盒护盾开关、系统/主动技能/基础属性完整编辑与最新数值配置",
   "files": [
     {
       "path": "data/combat_rules.json",
@@ -12,26 +12,32 @@
     {
       "path": "data/weapons.json",
       "kind": "data",
-      "size": 17556,
-      "sha256": "8f87a58c6ff597643be2ebd842429275843b43729f11dd405e0015cd09313143"
+      "size": 21429,
+      "sha256": "381682b029252e153d2171697f52281c72939a2056b09c9a950f822b04d23103"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
-      "size": 9362,
-      "sha256": "a8a3d6e35570b7a89a696e0b53b99a41770e57d6ebf4225c41bd5889553128e7"
+      "size": 9188,
+      "sha256": "ffb81e48d7b9c6c8cb4ab8ad43eb27b3abb58ff237ad326e5f1c321ea772fc7f"
     },
     {
       "path": "data/armors.json",
       "kind": "data",
       "size": 1434,
-      "sha256": "bc96fe1ee94c53b0552d67b9e7238e9541c14d5a510971f3f89532b71ce930f4"
+      "sha256": "8d345f8138d49abeb7cdd2402cf917847c261ccd69bf649d8f60184a1f3fa3e7"
     },
     {
-      "path": "data/ships.json",
+      "path": "data/slot_templates.json",
       "kind": "data",
-      "size": 167071,
-      "sha256": "612486d4983bbb0d26c2b5d580eea4a225943e96027661f22dd5eed53e423eb1"
+      "size": 17968,
+      "sha256": "e9be7444835f2f80eb0e44f894fd1f3e8c83f7c624294b0c03146cae8ca6c2fa"
+    },
+    {
+      "path": "data/units.json",
+      "kind": "data",
+      "size": 219765,
+      "sha256": "e87404f794600bcd878ab64e3f06557547548860ebebcca0e07b2d9cb2a01513"
     },
     {
       "path": "data/matchmaking.json",
@@ -40,10 +46,10 @@
       "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e"
     },
     {
-      "path": "pck/patch_v3.pck",
+      "path": "pck/patch_v4.pck",
       "kind": "pck",
-      "size": 2288388,
-      "sha256": "d1a407b76192c71ad8a377a6f00500522b55314f44d8fd0c3b9ba1aecd6ce5db"
+      "size": 2591572,
+      "sha256": "10d436824a3d3fd3e0289bfee2f0120fb83fe08065b13b2daedd49ee360d7aa3"
     }
   ]
 }

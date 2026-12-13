@@ -1,47 +1,47 @@
 {
   "armors": {
-    "composite_standard": {
-      "id": "composite_standard",
-      "name": "标准复合装甲",
-      "hp_per_thickness": 100.0,
-      "weight_per_thickness": 2.0,
-      "power_score_per_thickness": 0.15,
-      "damage_type_mults": {},
-      "color": "#8aa4be",
-      "desc": "均衡默认复合装甲（全伤 1.0x）"
-    },
     "alloy_light": {
+      "color": "#58dca8",
+      "damage_type_mults": {},
+      "desc": "大幅减重提速、降低战力（适合侧后与高速拦截）",
+      "hp_per_thickness": 76.0,
       "id": "alloy_light",
       "name": "轻量化钛碳甲",
-      "hp_per_thickness": 76.0,
-      "weight_per_thickness": 0.85,
       "power_score_per_thickness": 0.08,
+      "weight_per_thickness": 0.85
+    },
+    "composite_standard": {
+      "color": "#8aa4be",
       "damage_type_mults": {},
-      "color": "#58dca8",
-      "desc": "大幅减重提速、降低战力（适合侧后与高速拦截）"
+      "desc": "均衡默认复合装甲（全伤 1.0x）",
+      "hp_per_thickness": 100.0,
+      "id": "composite_standard",
+      "name": "标准复合装甲",
+      "power_score_per_thickness": 0.15,
+      "weight_per_thickness": 2.0
     },
     "heavy_steel": {
+      "color": "#d49a56",
+      "damage_type_mults": {},
+      "desc": "极厚正面对抗钢甲，大幅增重并略降机动",
+      "hp_per_thickness": 135.0,
       "id": "heavy_steel",
       "name": "均质重钢甲",
-      "hp_per_thickness": 135.0,
-      "weight_per_thickness": 4.2,
       "power_score_per_thickness": 0.28,
-      "damage_type_mults": {},
-      "color": "#d49a56",
-      "desc": "极厚正面对抗钢甲，大幅增重并略降机动"
+      "weight_per_thickness": 4.2
     },
     "reactive_reflective": {
-      "id": "reactive_reflective",
-      "name": "反应抗能复合甲",
-      "hp_per_thickness": 95.0,
-      "weight_per_thickness": 2.4,
-      "power_score_per_thickness": 0.24,
+      "color": "#8a88ff",
       "damage_type_mults": {
         "energy": 0.78,
         "explosive": 0.78
       },
-      "color": "#8a88ff",
-      "desc": "对能量与爆炸护甲伤害降低 22%，专克激光与高爆集火"
+      "desc": "对能量与爆炸护甲伤害降低 22%，专克激光与高爆集火",
+      "hp_per_thickness": 95.0,
+      "id": "reactive_reflective",
+      "name": "反应抗能复合甲",
+      "power_score_per_thickness": 0.24,
+      "weight_per_thickness": 2.4
     }
   }
 }

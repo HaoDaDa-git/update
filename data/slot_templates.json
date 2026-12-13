@@ -1,0 +1,845 @@
+{
+  "armor_plate_templates": {
+    "ap_fortress_bastion": {
+      "base_thickness": 14.0,
+      "default_material": "composite_standard",
+      "radius_offset": 8.0,
+      "shape_mode": "hull_sector"
+    },
+    "ap_standard_hull": {
+      "base_thickness": 7.5,
+      "default_material": "composite_standard",
+      "radius_offset": 4.2,
+      "shape_mode": "hull_sector"
+    }
+  },
+  "plume_templates": {
+    "plume_aegis_ion": {
+      "color_mode": "iff_auto",
+      "core_color": "#dbfaff",
+      "core_width_ratio": 0.24,
+      "dir_mode": "follow_thrust_clamped",
+      "enabled": true,
+      "enemy_core_color": "#ffebb8",
+      "enemy_outer_color": "#ff733d",
+      "flare_radius_scale": 0.65,
+      "idle_length_ratio": 0.1,
+      "length_scale": 1.0,
+      "max_deflect_deg": 15.0,
+      "outer_color": "#3db8ff",
+      "reverse_min_length": true,
+      "surge_color": "#52ebff",
+      "width_px": 11.5,
+      "zero_flux_color": "#59f0ff"
+    },
+    "plume_corsair_amber": {
+      "color_mode": "iff_auto",
+      "core_color": "#fff2c8",
+      "core_width_ratio": 0.24,
+      "dir_mode": "follow_thrust_clamped",
+      "enabled": true,
+      "enemy_core_color": "#ffebb8",
+      "enemy_outer_color": "#ff733d",
+      "flare_radius_scale": 0.65,
+      "idle_length_ratio": 0.1,
+      "length_scale": 1.0,
+      "max_deflect_deg": 15.0,
+      "outer_color": "#ffaa3b",
+      "reverse_min_length": true,
+      "surge_color": "#ff8f33",
+      "width_px": 11.5,
+      "zero_flux_color": "#ffd269"
+    },
+    "plume_disabled": {
+      "enabled": false
+    }
+  },
+  "schema_version": 1.0,
+  "shield_templates": {
+    "sh_fortress_omni": {
+      "can_rotate": false,
+      "coverage_deg": 360.0,
+      "deploy_time": 0.8,
+      "rotate_range_deg": 0.0,
+      "turn_rate_deg": 0.0
+    },
+    "sh_tpl_1": {
+      "can_rotate": true,
+      "coverage_deg": 120.0,
+      "deploy_time": 0.8,
+      "rotate_range_deg": 200.0,
+      "turn_rate_deg": 140.0
+    },
+    "sh_tpl_10": {
+      "can_rotate": false,
+      "coverage_deg": 105.0,
+      "deploy_time": 0.45,
+      "rotate_range_deg": 0.0,
+      "turn_rate_deg": 0.0
+    },
+    "sh_tpl_11": {
+      "can_rotate": false,
+      "coverage_deg": 100.0,
+      "deploy_time": 1.1,
+      "rotate_range_deg": 0.0,
+      "turn_rate_deg": 0.0
+    },
+    "sh_tpl_12": {
+      "can_rotate": false,
+      "coverage_deg": 95.0,
+      "deploy_time": 0.65,
+      "rotate_range_deg": 0.0,
+      "turn_rate_deg": 0.0
+    },
+    "sh_tpl_13": {
+      "can_rotate": false,
+      "coverage_deg": 75.0,
+      "deploy_time": 0.4,
+      "rotate_range_deg": 0.0,
+      "turn_rate_deg": 0.0
+    },
+    "sh_tpl_14": {
+      "can_rotate": false,
+      "coverage_deg": 100.0,
+      "deploy_time": 1.0,
+      "rotate_range_deg": 140.0,
+      "turn_rate_deg": 90.0
+    },
+    "sh_tpl_15": {
+      "can_rotate": true,
+      "coverage_deg": 110.0,
+      "deploy_time": 0.6,
+      "rotate_range_deg": 180.0,
+      "turn_rate_deg": 140.0
+    },
+    "sh_tpl_2": {
+      "can_rotate": true,
+      "coverage_deg": 200.0,
+      "deploy_time": 0.7,
+      "rotate_range_deg": 360.0,
+      "turn_rate_deg": 120.0
+    },
+    "sh_tpl_3": {
+      "can_rotate": true,
+      "coverage_deg": 170.0,
+      "deploy_time": 0.4,
+      "rotate_range_deg": 360.0,
+      "turn_rate_deg": 220.0
+    },
+    "sh_tpl_4": {
+      "can_rotate": true,
+      "coverage_deg": 95.0,
+      "deploy_time": 0.45,
+      "rotate_range_deg": 240.0,
+      "turn_rate_deg": 170.0
+    },
+    "sh_tpl_5": {
+      "can_rotate": true,
+      "coverage_deg": 110.0,
+      "deploy_time": 0.35,
+      "rotate_range_deg": 360.0,
+      "turn_rate_deg": 230.0
+    },
+    "sh_tpl_6": {
+      "can_rotate": false,
+      "coverage_deg": 100.0,
+      "deploy_time": 1.1,
+      "rotate_range_deg": 140.0,
+      "turn_rate_deg": 80.0
+    },
+    "sh_tpl_7": {
+      "can_rotate": true,
+      "coverage_deg": 130.0,
+      "deploy_time": 0.4,
+      "rotate_range_deg": 360.0,
+      "turn_rate_deg": 210.0
+    },
+    "sh_tpl_8": {
+      "can_rotate": false,
+      "coverage_deg": 90.0,
+      "deploy_time": 1.0,
+      "rotate_range_deg": 0.0,
+      "turn_rate_deg": 0.0
+    },
+    "sh_tpl_9": {
+      "can_rotate": false,
+      "coverage_deg": 110.0,
+      "deploy_time": 0.6,
+      "rotate_range_deg": 0.0,
+      "turn_rate_deg": 0.0
+    }
+  },
+  "system_slot_templates": {
+    "sslot_fortress_radar": {
+      "allowed_system_types": [
+        "radar"
+      ],
+      "builtin": true,
+      "linked_subsystem": {
+        "hp": 320.0,
+        "id": "radar",
+        "name": "要塞雷达阵列",
+        "type": "radar"
+      }
+    },
+    "sslot_fortress_shield": {
+      "allowed_system_types": [
+        "shield"
+      ],
+      "builtin": true,
+      "linked_subsystem": {
+        "hp": 420.0,
+        "id": "shield_gen",
+        "name": "要塞护盾发生器",
+        "type": "shield_gen"
+      }
+    },
+    "sslot_tpl_1": {
+      "allowed_system_types": [
+        "shield"
+      ],
+      "builtin": true
+    },
+    "sslot_tpl_2": {
+      "allowed_system_types": [
+        "radar",
+        "intel_ew"
+      ],
+      "builtin": false
+    },
+    "sslot_tpl_3": {
+      "allowed_system_types": [
+        "fire_control",
+        "energy_conv",
+        "flux_vent",
+        "propulsion"
+      ],
+      "builtin": false
+    },
+    "sslot_tpl_4": {
+      "allowed_system_types": [
+        "intel_ew",
+        "propulsion"
+      ],
+      "builtin": false
+    },
+    "sslot_tpl_5": {
+      "allowed_system_types": [
+        "fire_control",
+        "energy_conv",
+        "propulsion",
+        "flux_vent",
+        "intel_ew"
+      ],
+      "builtin": false
+    },
+    "sslot_tpl_6": {
+      "allowed_system_types": [
+        "fire_control",
+        "flux_vent",
+        "propulsion"
+      ],
+      "builtin": false
+    },
+    "sslot_tpl_7": {
+      "allowed_system_types": [
+        "flux_vent",
+        "propulsion",
+        "fire_control"
+      ],
+      "builtin": false
+    },
+    "sslot_tpl_8": {
+      "allowed_system_types": [
+        "radar",
+        "propulsion",
+        "fire_control",
+        "flux_vent"
+      ],
+      "builtin": false
+    },
+    "sslot_tpl_9": {
+      "allowed_system_types": [
+        "radar",
+        "propulsion",
+        "flux_vent",
+        "fire_control"
+      ],
+      "builtin": false
+    }
+  },
+  "weapon_mount_templates": {
+    "wslot_fortress_heavy_360": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 360.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "large"
+    },
+    "wslot_tpl_1": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy"
+      ],
+      "arc_deg": 40.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "large"
+    },
+    "wslot_tpl_10": {
+      "allowed_categories": [
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "ballistic"
+      ],
+      "arc_deg": 210.0,
+      "builtin": true,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_11": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 160.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_12": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 320.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_13": {
+      "allowed_categories": [
+        "high_explosive",
+        "armor_piercing",
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy"
+      ],
+      "arc_deg": 165.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "large"
+    },
+    "wslot_tpl_14": {
+      "allowed_categories": [
+        "armor_piercing",
+        "high_explosive",
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy"
+      ],
+      "arc_deg": 45.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "capital"
+    },
+    "wslot_tpl_15": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 150.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_16": {
+      "allowed_categories": [
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "ballistic"
+      ],
+      "arc_deg": 240.0,
+      "builtin": true,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_17": {
+      "allowed_categories": [
+        "kinetic",
+        "armor_piercing",
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 90.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_18": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "missile"
+      ],
+      "arc_deg": 90.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_19": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "missile"
+      ],
+      "arc_deg": 150.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "large"
+    },
+    "wslot_tpl_2": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 140.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_20": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "missile"
+      ],
+      "arc_deg": 140.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_21": {
+      "allowed_categories": [
+        "missile",
+        "high_explosive"
+      ],
+      "allowed_slot_types": [
+        "missile",
+        "ballistic"
+      ],
+      "arc_deg": 115.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_22": {
+      "allowed_categories": [
+        "missile",
+        "armor_piercing",
+        "high_explosive"
+      ],
+      "allowed_slot_types": [
+        "missile",
+        "ballistic"
+      ],
+      "arc_deg": 220.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_23": {
+      "allowed_categories": [
+        "kinetic",
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "ballistic"
+      ],
+      "arc_deg": 165.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_24": {
+      "allowed_categories": [
+        "kinetic",
+        "high_explosive",
+        "armor_piercing",
+        "missile"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "missile"
+      ],
+      "arc_deg": 165.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_25": {
+      "allowed_categories": [
+        "kinetic",
+        "missile",
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "missile"
+      ],
+      "arc_deg": 155.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_26": {
+      "allowed_categories": [
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "ballistic"
+      ],
+      "arc_deg": 170.0,
+      "builtin": true,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_27": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic"
+      ],
+      "arc_deg": 60.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "capital"
+    },
+    "wslot_tpl_28": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic"
+      ],
+      "arc_deg": 210.0,
+      "builtin": true,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_29": {
+      "allowed_categories": [
+        "kinetic",
+        "high_explosive",
+        "armor_piercing",
+        "missile"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "missile"
+      ],
+      "arc_deg": 135.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_3": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "energy",
+        "ballistic"
+      ],
+      "arc_deg": 200.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_30": {
+      "allowed_categories": [
+        "kinetic",
+        "missile",
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "missile"
+      ],
+      "arc_deg": 120.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_31": {
+      "allowed_categories": [
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "ballistic"
+      ],
+      "arc_deg": 200.0,
+      "builtin": true,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_32": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 300.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_33": {
+      "allowed_categories": [
+        "high_explosive",
+        "armor_piercing",
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy"
+      ],
+      "arc_deg": 160.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "large"
+    },
+    "wslot_tpl_34": {
+      "allowed_categories": [
+        "armor_piercing",
+        "high_explosive",
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile"
+      ],
+      "arc_deg": 90.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "large"
+    },
+    "wslot_tpl_35": {
+      "allowed_categories": [
+        "high_explosive",
+        "armor_piercing",
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 160.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_36": {
+      "allowed_categories": [
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "ballistic"
+      ],
+      "arc_deg": 260.0,
+      "builtin": true,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_37": {
+      "allowed_categories": [
+        "armor_piercing",
+        "high_explosive",
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 100.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "large"
+    },
+    "wslot_tpl_4": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "ballistic",
+        "energy",
+        "missile",
+        "special"
+      ],
+      "arc_deg": 150.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "medium"
+    },
+    "wslot_tpl_5": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "energy",
+        "ballistic"
+      ],
+      "arc_deg": 300.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_6": {
+      "allowed_categories": [
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "energy"
+      ],
+      "arc_deg": 70.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "large"
+    },
+    "wslot_tpl_7": {
+      "allowed_categories": [
+        "energy",
+        "point_defense"
+      ],
+      "allowed_slot_types": [
+        "energy",
+        "ballistic"
+      ],
+      "arc_deg": 210.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_8": {
+      "allowed_categories": [
+        "all"
+      ],
+      "allowed_slot_types": [
+        "energy",
+        "ballistic"
+      ],
+      "arc_deg": 120.0,
+      "builtin": false,
+      "fixed": false,
+      "manual": false,
+      "slot_size": "small"
+    },
+    "wslot_tpl_9": {
+      "allowed_categories": [
+        "energy"
+      ],
+      "allowed_slot_types": [
+        "energy"
+      ],
+      "arc_deg": 5.0,
+      "builtin": true,
+      "fixed": true,
+      "manual": false,
+      "slot_size": "large"
+    }
+  }
+}
