@@ -53,39 +53,305 @@
         "lock_shields": true
       },
       "hull_polygon": [
-        [27.8, 0.0], [19.8, -5.0], [1.4, -9.6], [-15.1, -27.4], [-22.6, -27.7],
-        [-18.2, -13.1], [-20.4, -9.6], [-27.8, -7.5], [-27.8, -2.2], [-24.4, 0.0],
-        [-27.8, 2.2], [-27.8, 7.5], [-20.4, 9.6], [-18.2, 13.1], [-22.6, 27.7],
-        [-15.1, 27.4], [1.4, 9.6], [19.8, 5.0]
+        [
+          27.8,
+          0.0
+        ],
+        [
+          19.8,
+          -5.0
+        ],
+        [
+          1.4,
+          -9.6
+        ],
+        [
+          -15.1,
+          -27.4
+        ],
+        [
+          -22.6,
+          -27.7
+        ],
+        [
+          -18.2,
+          -13.1
+        ],
+        [
+          -20.4,
+          -9.6
+        ],
+        [
+          -27.8,
+          -7.5
+        ],
+        [
+          -27.8,
+          -2.2
+        ],
+        [
+          -24.4,
+          0.0
+        ],
+        [
+          -27.8,
+          2.2
+        ],
+        [
+          -27.8,
+          7.5
+        ],
+        [
+          -20.4,
+          9.6
+        ],
+        [
+          -18.2,
+          13.1
+        ],
+        [
+          -22.6,
+          27.7
+        ],
+        [
+          -15.1,
+          27.4
+        ],
+        [
+          1.4,
+          9.6
+        ],
+        [
+          19.8,
+          5.0
+        ]
       ],
       "armor_plates": [
-        {"id": "front_armor", "name": "舰首装甲", "hp": 750.0, "base_thickness": 7.5, "default_material": "composite_standard", "center_angle_deg": 0.0, "arc_deg": 152.0, "radius_offset": 3.8},
-        {"id": "port_aft_armor", "name": "左后装甲", "hp": 500.0, "base_thickness": 5.0, "default_material": "composite_standard", "center_angle_deg": -116.0, "arc_deg": 76.0, "radius_offset": 3.8},
-        {"id": "stbd_aft_armor", "name": "右后装甲", "hp": 500.0, "base_thickness": 5.0, "default_material": "composite_standard", "center_angle_deg": 116.0, "arc_deg": 76.0, "radius_offset": 3.8}
+        {
+          "id": "front_armor",
+          "name": "舰首装甲",
+          "hp": 750.0,
+          "base_thickness": 7.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": 0.0,
+          "arc_deg": 152.0,
+          "radius_offset": 3.8
+        },
+        {
+          "id": "port_aft_armor",
+          "name": "左后装甲",
+          "hp": 500.0,
+          "base_thickness": 5.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": -116.0,
+          "arc_deg": 76.0,
+          "radius_offset": 3.8
+        },
+        {
+          "id": "stbd_aft_armor",
+          "name": "右后装甲",
+          "hp": 500.0,
+          "base_thickness": 5.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 116.0,
+          "arc_deg": 76.0,
+          "radius_offset": 3.8
+        }
       ],
       "engines": [
-        {"id": "eng_l", "name": "左尾主引擎", "hp": 110.0, "local_pos": [-26.5, -5.0], "hit_radius": 8.0},
-        {"id": "eng_r", "name": "右尾主引擎", "hp": 110.0, "local_pos": [-26.5, 5.0], "hit_radius": 8.0}
+        {
+          "id": "eng_l",
+          "name": "左尾主引擎",
+          "hp": 110.0,
+          "local_pos": [
+            -26.5,
+            -5.0
+          ],
+          "hit_radius": 8.0
+        },
+        {
+          "id": "eng_r",
+          "name": "右尾主引擎",
+          "hp": 110.0,
+          "local_pos": [
+            -26.5,
+            5.0
+          ],
+          "hit_radius": 8.0
+        }
       ],
       "shields": [
-        {"id": "sh_main", "name": "前向弧盾", "deploy_time": 0.4, "coverage_deg": 130.0, "can_rotate": true, "rotate_range_deg": 360.0, "turn_rate_deg": 210.0, "local_offset": [0, 0], "radius": 46.0, "default_angle_deg": 0.0}
+        {
+          "id": "sh_main",
+          "name": "前向弧盾",
+          "deploy_time": 0.4,
+          "coverage_deg": 130.0,
+          "can_rotate": true,
+          "rotate_range_deg": 360.0,
+          "turn_rate_deg": 210.0,
+          "local_offset": [
+            0,
+            0
+          ],
+          "radius": 46.0,
+          "default_angle_deg": 0.0
+        }
       ],
       "subsystems": [
-        {"id": "radar", "type": "radar", "name": "侦察雷达", "hp": 120.0, "local_pos": [10, 0]},
-        {"id": "shield_gen", "type": "shield_gen", "name": "护盾发生器", "hp": 180.0, "local_pos": [-4, 0]}
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "侦察雷达",
+          "hp": 120.0,
+          "local_pos": [
+            10,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "护盾发生器",
+          "hp": 180.0,
+          "local_pos": [
+            -4,
+            0
+          ]
+        }
       ],
       "system_slots": [
-        {"id": "sys_shield", "name": "护盾系统槽", "allowed_system_types": ["shield"], "builtin": true, "local_pos": [-4, 0], "default_system": "shield_builtin_falcon"},
-        {"id": "sys_intel_1", "name": "情报/电子战槽", "allowed_system_types": ["radar", "intel_ew"], "builtin": false, "local_pos": [10, 0], "default_system": "radar_light"}
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -4,
+            0
+          ],
+          "default_system": "shield_builtin_falcon"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "情报/电子战槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            10,
+            0
+          ],
+          "default_system": "radar_light"
+        }
       ],
       "ops_rooms": [
-        {"id": "intel_1", "room_type": "intel", "max_level": 1, "default_system": "radar_light"}
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 1,
+          "default_system": "radar_light"
+        }
       ],
       "weapon_mounts": [
-        {"id": "m_left", "name": "左舷轻炮基", "slot_size": "small", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [-6, -12], "mount_angle_deg": -20.0, "arc_deg": 150.0, "default_weapon": "kinetic_autocannon", "default_group": 2},
-        {"id": "m_right", "name": "右舷轻炮基", "slot_size": "small", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [-6, 12], "mount_angle_deg": 20.0, "arc_deg": 150.0, "default_weapon": "energy_pulse", "default_group": 2},
-        {"id": "m_pd", "name": "内置尾点防", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["point_defense"], "manual": false, "builtin": true, "local_pos": [-15, 0], "mount_angle_deg": 180.0, "arc_deg": 240.0, "default_weapon": "pd_flak", "default_group": 2},
-        {"id": "m_manual", "name": "舰首主炮基", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["kinetic", "armor_piercing", "energy"], "manual": false, "builtin": false, "local_pos": [15, 0], "mount_angle_deg": 0.0, "arc_deg": 90.0, "default_weapon": "ap_railgun", "default_group": 1}
+        {
+          "id": "m_left",
+          "name": "左舷轻炮基",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -6,
+            -12
+          ],
+          "mount_angle_deg": -20.0,
+          "arc_deg": 150.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_right",
+          "name": "右舷轻炮基",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -6,
+            12
+          ],
+          "mount_angle_deg": 20.0,
+          "arc_deg": 150.0,
+          "default_weapon": "energy_pulse",
+          "default_group": 2
+        },
+        {
+          "id": "m_pd",
+          "name": "内置尾点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            -15,
+            0
+          ],
+          "mount_angle_deg": 180.0,
+          "arc_deg": 240.0,
+          "default_weapon": "pd_flak",
+          "default_group": 2
+        },
+        {
+          "id": "m_manual",
+          "name": "舰首主炮基",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "armor_piercing",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            15,
+            0
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 90.0,
+          "default_weapon": "ap_railgun",
+          "default_group": 1
+        }
       ]
     },
     "warden": {
@@ -142,46 +408,421 @@
         "lock_shields": false
       },
       "hull_polygon": [
-        [47.8, 0.0], [43.0, -5.9], [16.1, -15.1], [9.4, -10.3], [-1.7, -12.2],
-        [-3.0, -20.0], [-6.5, -23.6], [-22.0, -24.4], [-33.0, -19.2], [-47.8, -8.9],
-        [-47.8, -3.3], [-44.9, 0.0], [-47.8, 3.3], [-47.8, 8.9], [-33.0, 19.2],
-        [-22.0, 24.4], [-6.5, 23.6], [-3.0, 20.0], [-1.7, 12.2], [9.4, 10.3],
-        [16.1, 15.1], [43.0, 5.9]
+        [
+          47.8,
+          0.0
+        ],
+        [
+          43.0,
+          -5.9
+        ],
+        [
+          16.1,
+          -15.1
+        ],
+        [
+          9.4,
+          -10.3
+        ],
+        [
+          -1.7,
+          -12.2
+        ],
+        [
+          -3.0,
+          -20.0
+        ],
+        [
+          -6.5,
+          -23.6
+        ],
+        [
+          -22.0,
+          -24.4
+        ],
+        [
+          -33.0,
+          -19.2
+        ],
+        [
+          -47.8,
+          -8.9
+        ],
+        [
+          -47.8,
+          -3.3
+        ],
+        [
+          -44.9,
+          0.0
+        ],
+        [
+          -47.8,
+          3.3
+        ],
+        [
+          -47.8,
+          8.9
+        ],
+        [
+          -33.0,
+          19.2
+        ],
+        [
+          -22.0,
+          24.4
+        ],
+        [
+          -6.5,
+          23.6
+        ],
+        [
+          -3.0,
+          20.0
+        ],
+        [
+          -1.7,
+          12.2
+        ],
+        [
+          9.4,
+          10.3
+        ],
+        [
+          16.1,
+          15.1
+        ],
+        [
+          43.0,
+          5.9
+        ]
       ],
       "armor_plates": [
-        {"id": "bow_armor", "name": "舰首装甲", "hp": 1350.0, "base_thickness": 13.5, "default_material": "composite_standard", "center_angle_deg": 0.0, "arc_deg": 104.0, "radius_offset": 5.0},
-        {"id": "port_armor", "name": "左舷装甲", "hp": 1350.0, "base_thickness": 13.5, "default_material": "composite_standard", "center_angle_deg": -104.0, "arc_deg": 100.0, "radius_offset": 5.0},
-        {"id": "stbd_armor", "name": "右舷装甲", "hp": 1350.0, "base_thickness": 13.5, "default_material": "composite_standard", "center_angle_deg": 104.0, "arc_deg": 100.0, "radius_offset": 5.0}
+        {
+          "id": "bow_armor",
+          "name": "舰首装甲",
+          "hp": 1350.0,
+          "base_thickness": 13.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": 0.0,
+          "arc_deg": 104.0,
+          "radius_offset": 5.0
+        },
+        {
+          "id": "port_armor",
+          "name": "左舷装甲",
+          "hp": 1350.0,
+          "base_thickness": 13.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": -104.0,
+          "arc_deg": 100.0,
+          "radius_offset": 5.0
+        },
+        {
+          "id": "stbd_armor",
+          "name": "右舷装甲",
+          "hp": 1350.0,
+          "base_thickness": 13.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": 104.0,
+          "arc_deg": 100.0,
+          "radius_offset": 5.0
+        }
       ],
       "engines": [
-        {"id": "eng_l", "name": "左舷主引擎", "hp": 190.0, "local_pos": [-46.2, -5.8], "hit_radius": 10.5},
-        {"id": "eng_r", "name": "右舷主引擎", "hp": 190.0, "local_pos": [-46.2, 5.8], "hit_radius": 10.5}
+        {
+          "id": "eng_l",
+          "name": "左舷主引擎",
+          "hp": 190.0,
+          "local_pos": [
+            -46.2,
+            -5.8
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_r",
+          "name": "右舷主引擎",
+          "hp": 190.0,
+          "local_pos": [
+            -46.2,
+            5.8
+          ],
+          "hit_radius": 10.5
+        }
       ],
       "shields": [
-        {"id": "sh_fore", "name": "前向护盾", "deploy_time": 0.6, "coverage_deg": 110.0, "can_rotate": true, "rotate_range_deg": 180.0, "turn_rate_deg": 140.0, "local_offset": [6, 0], "radius": 56.0, "default_angle_deg": 0.0},
-        {"id": "sh_aft", "name": "侧后护盾", "deploy_time": 0.6, "coverage_deg": 110.0, "can_rotate": true, "rotate_range_deg": 180.0, "turn_rate_deg": 140.0, "local_offset": [-8, 0], "radius": 56.0, "default_angle_deg": 180.0}
+        {
+          "id": "sh_fore",
+          "name": "前向护盾",
+          "deploy_time": 0.6,
+          "coverage_deg": 110.0,
+          "can_rotate": true,
+          "rotate_range_deg": 180.0,
+          "turn_rate_deg": 140.0,
+          "local_offset": [
+            6,
+            0
+          ],
+          "radius": 56.0,
+          "default_angle_deg": 0.0
+        },
+        {
+          "id": "sh_aft",
+          "name": "侧后护盾",
+          "deploy_time": 0.6,
+          "coverage_deg": 110.0,
+          "can_rotate": true,
+          "rotate_range_deg": 180.0,
+          "turn_rate_deg": 140.0,
+          "local_offset": [
+            -8,
+            0
+          ],
+          "radius": 56.0,
+          "default_angle_deg": 180.0
+        }
       ],
       "subsystems": [
-        {"id": "radar", "type": "radar", "name": "战术雷达室", "hp": 240.0, "local_pos": [14, 0]},
-        {"id": "shield_gen", "type": "shield_gen", "name": "双路护盾发生器", "hp": 360.0, "local_pos": [-4, 0]},
-        {"id": "pd_ctrl", "type": "pd", "name": "点防火控核心", "hp": 220.0, "local_pos": [-16, 0]}
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "战术雷达室",
+          "hp": 240.0,
+          "local_pos": [
+            14,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "双路护盾发生器",
+          "hp": 360.0,
+          "local_pos": [
+            -4,
+            0
+          ]
+        },
+        {
+          "id": "pd_ctrl",
+          "type": "pd",
+          "name": "点防火控核心",
+          "hp": 220.0,
+          "local_pos": [
+            -16,
+            0
+          ]
+        }
       ],
       "system_slots": [
-        {"id": "sys_shield", "name": "护盾系统槽", "allowed_system_types": ["shield"], "builtin": true, "local_pos": [-4, 0], "default_system": "shield_builtin_warden"},
-        {"id": "sys_intel_1", "name": "情报/电子战槽", "allowed_system_types": ["radar", "intel_ew"], "builtin": false, "local_pos": [14, 0], "default_system": "radar_medium"},
-        {"id": "sys_tactical_1", "name": "战术辅助槽", "allowed_system_types": ["fire_control", "energy_conv", "propulsion", "flux_vent", "intel_ew"], "builtin": false, "local_pos": [-16, 0], "default_system": "stealth_coating"}
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -4,
+            0
+          ],
+          "default_system": "shield_builtin_warden"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "情报/电子战槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            14,
+            0
+          ],
+          "default_system": "radar_medium"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "战术辅助槽",
+          "allowed_system_types": [
+            "fire_control",
+            "energy_conv",
+            "propulsion",
+            "flux_vent",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            -16,
+            0
+          ],
+          "default_system": "stealth_coating"
+        }
       ],
       "ops_rooms": [
-        {"id": "intel_1", "room_type": "intel", "max_level": 2, "default_system": "radar_medium"},
-        {"id": "ew_1", "room_type": "ew", "max_level": 2, "default_system": "stealth_coating"}
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 2,
+          "default_system": "radar_medium"
+        },
+        {
+          "id": "ew_1",
+          "room_type": "ew",
+          "max_level": 2,
+          "default_system": "stealth_coating"
+        }
       ],
       "weapon_mounts": [
-        {"id": "m_port_s", "name": "左舷通用轻炮", "slot_size": "small", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [14, -10], "mount_angle_deg": -45.0, "arc_deg": 150.0, "default_weapon": "kinetic_autocannon", "default_group": 2},
-        {"id": "m_stbd_s", "name": "右舷通用轻炮", "slot_size": "small", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [14, 10], "mount_angle_deg": 45.0, "arc_deg": 150.0, "default_weapon": "emp_disruptor", "default_group": 2},
-        {"id": "m_port_m", "name": "左中混合炮基", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["high_explosive", "armor_piercing", "energy"], "manual": false, "builtin": false, "local_pos": [-14, -18], "mount_angle_deg": -70.0, "arc_deg": 160.0, "default_weapon": "he_cannon", "default_group": 2},
-        {"id": "m_stbd_m", "name": "右中混合炮基", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["high_explosive", "armor_piercing", "energy"], "manual": false, "builtin": false, "local_pos": [-14, 18], "mount_angle_deg": 70.0, "arc_deg": 160.0, "default_weapon": "ap_railgun", "default_group": 2},
-        {"id": "m_pd_builtin", "name": "内置近防炮", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["point_defense"], "manual": false, "builtin": true, "local_pos": [-30, 0], "mount_angle_deg": 180.0, "arc_deg": 260.0, "default_weapon": "pd_flak", "default_group": 3},
-        {"id": "m_manual_1", "name": "中轴重炮基", "slot_size": "large", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["armor_piercing", "high_explosive", "energy"], "manual": false, "builtin": false, "local_pos": [26, 0], "mount_angle_deg": 0.0, "arc_deg": 100.0, "default_weapon": "heavy_manual_ap", "default_group": 1}
+        {
+          "id": "m_port_s",
+          "name": "左舷通用轻炮",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            14,
+            -10
+          ],
+          "mount_angle_deg": -45.0,
+          "arc_deg": 150.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_stbd_s",
+          "name": "右舷通用轻炮",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            14,
+            10
+          ],
+          "mount_angle_deg": 45.0,
+          "arc_deg": 150.0,
+          "default_weapon": "emp_disruptor",
+          "default_group": 2
+        },
+        {
+          "id": "m_port_m",
+          "name": "左中混合炮基",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "high_explosive",
+            "armor_piercing",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -14,
+            -18
+          ],
+          "mount_angle_deg": -70.0,
+          "arc_deg": 160.0,
+          "default_weapon": "he_cannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_stbd_m",
+          "name": "右中混合炮基",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "high_explosive",
+            "armor_piercing",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -14,
+            18
+          ],
+          "mount_angle_deg": 70.0,
+          "arc_deg": 160.0,
+          "default_weapon": "ap_railgun",
+          "default_group": 2
+        },
+        {
+          "id": "m_pd_builtin",
+          "name": "内置近防炮",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            -30,
+            0
+          ],
+          "mount_angle_deg": 180.0,
+          "arc_deg": 260.0,
+          "default_weapon": "pd_flak",
+          "default_group": 3
+        },
+        {
+          "id": "m_manual_1",
+          "name": "中轴重炮基",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "armor_piercing",
+            "high_explosive",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            26,
+            0
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 100.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 1
+        }
       ]
     },
     "titan": {
@@ -236,57 +877,592 @@
         "lock_shields": true
       },
       "hull_polygon": [
-        [57.0, 0.0], [73.8, -5.2], [67.8, -14.9], [40.0, -23.5], [35.0, -19.8],
-        [24.5, -23.5], [-3.6, -20.6], [-3.2, -29.5], [-10.5, -36.6], [-34.5, -37.7],
-        [-48.0, -31.0], [-69.0, -17.5], [-73.8, -13.8], [-73.8, -5.2], [-69.3, 0.0],
-        [-73.8, 5.2], [-73.8, 13.8], [-69.0, 17.5], [-48.0, 31.0], [-34.5, 37.7],
-        [-10.5, 36.6], [-3.2, 29.5], [-3.6, 20.6], [24.5, 23.5], [35.0, 19.8],
-        [40.0, 23.5], [67.8, 14.9], [73.8, 5.2]
+        [
+          57.0,
+          0.0
+        ],
+        [
+          73.8,
+          -5.2
+        ],
+        [
+          67.8,
+          -14.9
+        ],
+        [
+          40.0,
+          -23.5
+        ],
+        [
+          35.0,
+          -19.8
+        ],
+        [
+          24.5,
+          -23.5
+        ],
+        [
+          -3.6,
+          -20.6
+        ],
+        [
+          -3.2,
+          -29.5
+        ],
+        [
+          -10.5,
+          -36.6
+        ],
+        [
+          -34.5,
+          -37.7
+        ],
+        [
+          -48.0,
+          -31.0
+        ],
+        [
+          -69.0,
+          -17.5
+        ],
+        [
+          -73.8,
+          -13.8
+        ],
+        [
+          -73.8,
+          -5.2
+        ],
+        [
+          -69.3,
+          0.0
+        ],
+        [
+          -73.8,
+          5.2
+        ],
+        [
+          -73.8,
+          13.8
+        ],
+        [
+          -69.0,
+          17.5
+        ],
+        [
+          -48.0,
+          31.0
+        ],
+        [
+          -34.5,
+          37.7
+        ],
+        [
+          -10.5,
+          36.6
+        ],
+        [
+          -3.2,
+          29.5
+        ],
+        [
+          -3.6,
+          20.6
+        ],
+        [
+          24.5,
+          23.5
+        ],
+        [
+          35.0,
+          19.8
+        ],
+        [
+          40.0,
+          23.5
+        ],
+        [
+          67.8,
+          14.9
+        ],
+        [
+          73.8,
+          5.2
+        ]
       ],
       "armor_plates": [
-        {"id": "bow_armor", "name": "前首重甲", "hp": 2400.0, "base_thickness": 24.0, "default_material": "composite_standard", "center_angle_deg": 0.0, "arc_deg": 58.0, "radius_offset": 6.6},
-        {"id": "port_fore_armor", "name": "左前重甲", "hp": 2400.0, "base_thickness": 24.0, "default_material": "composite_standard", "center_angle_deg": -60.0, "arc_deg": 58.0, "radius_offset": 6.6},
-        {"id": "stbd_fore_armor", "name": "右前重甲", "hp": 2400.0, "base_thickness": 24.0, "default_material": "composite_standard", "center_angle_deg": 60.0, "arc_deg": 58.0, "radius_offset": 6.6},
-        {"id": "port_aft_armor", "name": "左后重甲", "hp": 2400.0, "base_thickness": 24.0, "default_material": "composite_standard", "center_angle_deg": -120.0, "arc_deg": 58.0, "radius_offset": 6.6},
-        {"id": "stbd_aft_armor", "name": "右后重甲", "hp": 2400.0, "base_thickness": 24.0, "default_material": "composite_standard", "center_angle_deg": 120.0, "arc_deg": 58.0, "radius_offset": 6.6}
+        {
+          "id": "bow_armor",
+          "name": "前首重甲",
+          "hp": 2400.0,
+          "base_thickness": 24.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 0.0,
+          "arc_deg": 58.0,
+          "radius_offset": 6.6
+        },
+        {
+          "id": "port_fore_armor",
+          "name": "左前重甲",
+          "hp": 2400.0,
+          "base_thickness": 24.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": -60.0,
+          "arc_deg": 58.0,
+          "radius_offset": 6.6
+        },
+        {
+          "id": "stbd_fore_armor",
+          "name": "右前重甲",
+          "hp": 2400.0,
+          "base_thickness": 24.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 60.0,
+          "arc_deg": 58.0,
+          "radius_offset": 6.6
+        },
+        {
+          "id": "port_aft_armor",
+          "name": "左后重甲",
+          "hp": 2400.0,
+          "base_thickness": 24.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": -120.0,
+          "arc_deg": 58.0,
+          "radius_offset": 6.6
+        },
+        {
+          "id": "stbd_aft_armor",
+          "name": "右后重甲",
+          "hp": 2400.0,
+          "base_thickness": 24.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 120.0,
+          "arc_deg": 58.0,
+          "radius_offset": 6.6
+        }
       ],
       "engines": [
-        {"id": "eng_ol", "name": "左外主引擎", "hp": 240.0, "local_pos": [-66.0, -19.5], "hit_radius": 10.5},
-        {"id": "eng_il", "name": "左内主引擎", "hp": 240.0, "local_pos": [-72.0, -9.5], "hit_radius": 10.5},
-        {"id": "eng_ir", "name": "右内主引擎", "hp": 240.0, "local_pos": [-72.0, 9.5], "hit_radius": 10.5},
-        {"id": "eng_or", "name": "右外主引擎", "hp": 240.0, "local_pos": [-66.0, 19.5], "hit_radius": 10.5}
+        {
+          "id": "eng_ol",
+          "name": "左外主引擎",
+          "hp": 240.0,
+          "local_pos": [
+            -66.0,
+            -19.5
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_il",
+          "name": "左内主引擎",
+          "hp": 240.0,
+          "local_pos": [
+            -72.0,
+            -9.5
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_ir",
+          "name": "右内主引擎",
+          "hp": 240.0,
+          "local_pos": [
+            -72.0,
+            9.5
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_or",
+          "name": "右外主引擎",
+          "hp": 240.0,
+          "local_pos": [
+            -66.0,
+            19.5
+          ],
+          "hit_radius": 10.5
+        }
       ],
       "shields": [
-        {"id": "sh_bow", "name": "舰首主盾", "deploy_time": 1.0, "coverage_deg": 100.0, "can_rotate": false, "rotate_range_deg": 140.0, "turn_rate_deg": 90.0, "local_offset": [12, 0], "radius": 86.0, "default_angle_deg": 0.0},
-        {"id": "sh_port", "name": "左舷侧盾", "deploy_time": 1.0, "coverage_deg": 100.0, "can_rotate": false, "rotate_range_deg": 140.0, "turn_rate_deg": 90.0, "local_offset": [-8, -10], "radius": 86.0, "default_angle_deg": -115.0},
-        {"id": "sh_stbd", "name": "右舷侧盾", "deploy_time": 1.0, "coverage_deg": 100.0, "can_rotate": false, "rotate_range_deg": 140.0, "turn_rate_deg": 90.0, "local_offset": [-8, 10], "radius": 86.0, "default_angle_deg": 115.0}
+        {
+          "id": "sh_bow",
+          "name": "舰首主盾",
+          "deploy_time": 1.0,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 140.0,
+          "turn_rate_deg": 90.0,
+          "local_offset": [
+            12,
+            0
+          ],
+          "radius": 86.0,
+          "default_angle_deg": 0.0
+        },
+        {
+          "id": "sh_port",
+          "name": "左舷侧盾",
+          "deploy_time": 1.0,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 140.0,
+          "turn_rate_deg": 90.0,
+          "local_offset": [
+            -8,
+            -10
+          ],
+          "radius": 86.0,
+          "default_angle_deg": -115.0
+        },
+        {
+          "id": "sh_stbd",
+          "name": "右舷侧盾",
+          "deploy_time": 1.0,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 140.0,
+          "turn_rate_deg": 90.0,
+          "local_offset": [
+            -8,
+            10
+          ],
+          "radius": 86.0,
+          "default_angle_deg": 115.0
+        }
       ],
       "subsystems": [
-        {"id": "radar", "type": "radar", "name": "重型阵列雷达", "hp": 450.0, "local_pos": [22, 0]},
-        {"id": "shield_gen", "type": "shield_gen", "name": "三联护盾发生器", "hp": 680.0, "local_pos": [-6, 0]},
-        {"id": "ew_core", "type": "ew", "name": "电子战核心", "hp": 380.0, "local_pos": [4, -14]},
-        {"id": "pd_core", "type": "pd", "name": "近防火控阵列", "hp": 380.0, "local_pos": [4, 14]}
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "重型阵列雷达",
+          "hp": 450.0,
+          "local_pos": [
+            22,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "三联护盾发生器",
+          "hp": 680.0,
+          "local_pos": [
+            -6,
+            0
+          ]
+        },
+        {
+          "id": "ew_core",
+          "type": "ew",
+          "name": "电子战核心",
+          "hp": 380.0,
+          "local_pos": [
+            4,
+            -14
+          ]
+        },
+        {
+          "id": "pd_core",
+          "type": "pd",
+          "name": "近防火控阵列",
+          "hp": 380.0,
+          "local_pos": [
+            4,
+            14
+          ]
+        }
       ],
       "system_slots": [
-        {"id": "sys_shield", "name": "护盾系统槽", "allowed_system_types": ["shield"], "builtin": true, "local_pos": [-6, 0], "default_system": "shield_builtin_titan"},
-        {"id": "sys_intel_1", "name": "情报/电子战槽", "allowed_system_types": ["radar", "intel_ew"], "builtin": false, "local_pos": [22, 0], "default_system": "radar_heavy"},
-        {"id": "sys_tactical_1", "name": "左舷战术槽", "allowed_system_types": ["fire_control", "energy_conv", "propulsion", "flux_vent", "intel_ew"], "builtin": false, "local_pos": [4, -14], "default_system": "active_jammer"},
-        {"id": "sys_tactical_2", "name": "右舷战术槽", "allowed_system_types": ["fire_control", "energy_conv", "propulsion", "flux_vent", "intel_ew"], "builtin": false, "local_pos": [4, 14], "default_system": ""}
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -6,
+            0
+          ],
+          "default_system": "shield_builtin_titan"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "情报/电子战槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            22,
+            0
+          ],
+          "default_system": "radar_heavy"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "左舷战术槽",
+          "allowed_system_types": [
+            "fire_control",
+            "energy_conv",
+            "propulsion",
+            "flux_vent",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            4,
+            -14
+          ],
+          "default_system": "active_jammer"
+        },
+        {
+          "id": "sys_tactical_2",
+          "name": "右舷战术槽",
+          "allowed_system_types": [
+            "fire_control",
+            "energy_conv",
+            "propulsion",
+            "flux_vent",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            4,
+            14
+          ],
+          "default_system": ""
+        }
       ],
       "ops_rooms": [
-        {"id": "intel_1", "room_type": "intel", "max_level": 3, "default_system": "radar_heavy"},
-        {"id": "ew_1", "room_type": "ew", "max_level": 2, "default_system": "active_jammer"}
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 3,
+          "default_system": "radar_heavy"
+        },
+        {
+          "id": "ew_1",
+          "room_type": "ew",
+          "max_level": 2,
+          "default_system": "active_jammer"
+        }
       ],
       "weapon_mounts": [
-        {"id": "m_pd_l", "name": "左尾内置点防", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["point_defense"], "manual": false, "builtin": true, "local_pos": [-44, -22], "mount_angle_deg": -135.0, "arc_deg": 200.0, "default_weapon": "pd_flak", "default_group": 4},
-        {"id": "m_pd_r", "name": "右尾内置点防", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["point_defense"], "manual": false, "builtin": true, "local_pos": [-44, 22], "mount_angle_deg": 135.0, "arc_deg": 200.0, "default_weapon": "pd_flak", "default_group": 4},
-        {"id": "m_mid_1", "name": "左前通用中炮", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [26, -16], "mount_angle_deg": -45.0, "arc_deg": 150.0, "default_weapon": "kinetic_autocannon", "default_group": 2},
-        {"id": "m_mid_2", "name": "右前通用中炮", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [26, 16], "mount_angle_deg": 45.0, "arc_deg": 150.0, "default_weapon": "kinetic_autocannon", "default_group": 2},
-        {"id": "m_mid_3", "name": "中轴通用中炮", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [-6, 0], "mount_angle_deg": 0.0, "arc_deg": 300.0, "default_weapon": "emp_disruptor", "default_group": 2},
-        {"id": "m_big_l", "name": "左舷重炮基", "slot_size": "large", "allowed_slot_types": ["ballistic", "energy"], "allowed_categories": ["high_explosive", "armor_piercing", "energy"], "manual": false, "builtin": false, "local_pos": [-20, -28], "mount_angle_deg": -80.0, "arc_deg": 160.0, "default_weapon": "he_cannon", "default_group": 3},
-        {"id": "m_big_r", "name": "右舷重炮基", "slot_size": "large", "allowed_slot_types": ["ballistic", "energy"], "allowed_categories": ["high_explosive", "armor_piercing", "energy"], "manual": false, "builtin": false, "local_pos": [-20, 28], "mount_angle_deg": 80.0, "arc_deg": 160.0, "default_weapon": "ap_railgun", "default_group": 3},
-        {"id": "m_man_l", "name": "舰首左重炮基", "slot_size": "large", "allowed_slot_types": ["ballistic", "energy", "missile"], "allowed_categories": ["armor_piercing", "high_explosive", "energy"], "manual": false, "builtin": false, "local_pos": [48, -14], "mount_angle_deg": 0.0, "arc_deg": 90.0, "default_weapon": "heavy_manual_ap", "default_group": 1},
-        {"id": "m_man_r", "name": "舰首右重炮基", "slot_size": "large", "allowed_slot_types": ["ballistic", "energy", "missile"], "allowed_categories": ["armor_piercing", "high_explosive", "energy"], "manual": false, "builtin": false, "local_pos": [48, 14], "mount_angle_deg": 0.0, "arc_deg": 90.0, "default_weapon": "heavy_manual_ap", "default_group": 1}
+        {
+          "id": "m_pd_l",
+          "name": "左尾内置点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            -44,
+            -22
+          ],
+          "mount_angle_deg": -135.0,
+          "arc_deg": 200.0,
+          "default_weapon": "pd_flak",
+          "default_group": 4
+        },
+        {
+          "id": "m_pd_r",
+          "name": "右尾内置点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            -44,
+            22
+          ],
+          "mount_angle_deg": 135.0,
+          "arc_deg": 200.0,
+          "default_weapon": "pd_flak",
+          "default_group": 4
+        },
+        {
+          "id": "m_mid_1",
+          "name": "左前通用中炮",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            26,
+            -16
+          ],
+          "mount_angle_deg": -45.0,
+          "arc_deg": 150.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_mid_2",
+          "name": "右前通用中炮",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            26,
+            16
+          ],
+          "mount_angle_deg": 45.0,
+          "arc_deg": 150.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_mid_3",
+          "name": "中轴通用中炮",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -6,
+            0
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 300.0,
+          "default_weapon": "emp_disruptor",
+          "default_group": 2
+        },
+        {
+          "id": "m_big_l",
+          "name": "左舷重炮基",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
+          "allowed_categories": [
+            "high_explosive",
+            "armor_piercing",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -20,
+            -28
+          ],
+          "mount_angle_deg": -80.0,
+          "arc_deg": 160.0,
+          "default_weapon": "he_cannon",
+          "default_group": 3
+        },
+        {
+          "id": "m_big_r",
+          "name": "右舷重炮基",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
+          "allowed_categories": [
+            "high_explosive",
+            "armor_piercing",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -20,
+            28
+          ],
+          "mount_angle_deg": 80.0,
+          "arc_deg": 160.0,
+          "default_weapon": "ap_railgun",
+          "default_group": 3
+        },
+        {
+          "id": "m_man_l",
+          "name": "舰首左重炮基",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile"
+          ],
+          "allowed_categories": [
+            "armor_piercing",
+            "high_explosive",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            48,
+            -14
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 90.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 1
+        },
+        {
+          "id": "m_man_r",
+          "name": "舰首右重炮基",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile"
+          ],
+          "allowed_categories": [
+            "armor_piercing",
+            "high_explosive",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            48,
+            14
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 90.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 1
+        }
       ]
     },
     "dreadnought": {
@@ -341,62 +1517,686 @@
         "lock_shields": true
       },
       "hull_polygon": [
-        [83.0, 0.0], [98.0, -15.6], [94.1, -23.6], [86.2, -27.1], [76.4, -29.8], [64.7, -32.8],
-        [52.9, -35.9], [41.2, -37.8], [27.4, -36.7], [13.7, -32.8], [0.0, -44.4], [-15.7, -49.0],
-        [-31.4, -39.8], [-47.0, -50.9], [-62.7, -55.5], [-78.4, -39.8], [-92.1, -22.9], [-98.0, -19.8],
-        [-94.9, 0.0], [-98.0, 19.8], [-92.1, 22.9], [-78.4, 39.8], [-62.7, 55.5], [-47.0, 50.9],
-        [-31.4, 39.8], [-15.7, 49.0], [0.0, 44.4], [13.7, 32.8], [27.4, 36.7], [41.2, 37.8],
-        [52.9, 35.9], [64.7, 32.8], [76.4, 29.8], [86.2, 27.1], [94.1, 23.6], [98.0, 15.6]
+        [
+          83.0,
+          0.0
+        ],
+        [
+          98.0,
+          -15.6
+        ],
+        [
+          94.1,
+          -23.6
+        ],
+        [
+          86.2,
+          -27.1
+        ],
+        [
+          76.4,
+          -29.8
+        ],
+        [
+          64.7,
+          -32.8
+        ],
+        [
+          52.9,
+          -35.9
+        ],
+        [
+          41.2,
+          -37.8
+        ],
+        [
+          27.4,
+          -36.7
+        ],
+        [
+          13.7,
+          -32.8
+        ],
+        [
+          0.0,
+          -44.4
+        ],
+        [
+          -15.7,
+          -49.0
+        ],
+        [
+          -31.4,
+          -39.8
+        ],
+        [
+          -47.0,
+          -50.9
+        ],
+        [
+          -62.7,
+          -55.5
+        ],
+        [
+          -78.4,
+          -39.8
+        ],
+        [
+          -92.1,
+          -22.9
+        ],
+        [
+          -98.0,
+          -19.8
+        ],
+        [
+          -94.9,
+          0.0
+        ],
+        [
+          -98.0,
+          19.8
+        ],
+        [
+          -92.1,
+          22.9
+        ],
+        [
+          -78.4,
+          39.8
+        ],
+        [
+          -62.7,
+          55.5
+        ],
+        [
+          -47.0,
+          50.9
+        ],
+        [
+          -31.4,
+          39.8
+        ],
+        [
+          -15.7,
+          49.0
+        ],
+        [
+          0.0,
+          44.4
+        ],
+        [
+          13.7,
+          32.8
+        ],
+        [
+          27.4,
+          36.7
+        ],
+        [
+          41.2,
+          37.8
+        ],
+        [
+          52.9,
+          35.9
+        ],
+        [
+          64.7,
+          32.8
+        ],
+        [
+          76.4,
+          29.8
+        ],
+        [
+          86.2,
+          27.1
+        ],
+        [
+          94.1,
+          23.6
+        ],
+        [
+          98.0,
+          15.6
+        ]
       ],
       "armor_plates": [
-        {"id": "bow_armor", "name": "舰首堡垒甲", "hp": 2450.0, "base_thickness": 24.5, "default_material": "composite_standard", "center_angle_deg": 0.0, "arc_deg": 29.0, "radius_offset": 7.5},
-        {"id": "port_bow_armor", "name": "左首斜甲", "hp": 2450.0, "base_thickness": 24.5, "default_material": "composite_standard", "center_angle_deg": -34.0, "arc_deg": 35.0, "radius_offset": 7.5},
-        {"id": "stbd_bow_armor", "name": "右首斜甲", "hp": 2450.0, "base_thickness": 24.5, "default_material": "composite_standard", "center_angle_deg": 34.0, "arc_deg": 35.0, "radius_offset": 7.5},
-        {"id": "port_mid_armor", "name": "左舷中甲", "hp": 2450.0, "base_thickness": 24.5, "default_material": "composite_standard", "center_angle_deg": -87.5, "arc_deg": 65.0, "radius_offset": 7.5},
-        {"id": "stbd_mid_armor", "name": "右舷中甲", "hp": 2450.0, "base_thickness": 24.5, "default_material": "composite_standard", "center_angle_deg": 87.5, "arc_deg": 65.0, "radius_offset": 7.5},
-        {"id": "port_aft_armor", "name": "左后重甲", "hp": 2450.0, "base_thickness": 24.5, "default_material": "composite_standard", "center_angle_deg": -138.0, "arc_deg": 26.0, "radius_offset": 7.5},
-        {"id": "stbd_aft_armor", "name": "右后重甲", "hp": 2450.0, "base_thickness": 24.5, "default_material": "composite_standard", "center_angle_deg": 138.0, "arc_deg": 26.0, "radius_offset": 7.5}
+        {
+          "id": "bow_armor",
+          "name": "舰首堡垒甲",
+          "hp": 2450.0,
+          "base_thickness": 24.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": 0.0,
+          "arc_deg": 29.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "port_bow_armor",
+          "name": "左首斜甲",
+          "hp": 2450.0,
+          "base_thickness": 24.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": -34.0,
+          "arc_deg": 35.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "stbd_bow_armor",
+          "name": "右首斜甲",
+          "hp": 2450.0,
+          "base_thickness": 24.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": 34.0,
+          "arc_deg": 35.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "port_mid_armor",
+          "name": "左舷中甲",
+          "hp": 2450.0,
+          "base_thickness": 24.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": -87.5,
+          "arc_deg": 65.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "stbd_mid_armor",
+          "name": "右舷中甲",
+          "hp": 2450.0,
+          "base_thickness": 24.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": 87.5,
+          "arc_deg": 65.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "port_aft_armor",
+          "name": "左后重甲",
+          "hp": 2450.0,
+          "base_thickness": 24.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": -138.0,
+          "arc_deg": 26.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "stbd_aft_armor",
+          "name": "右后重甲",
+          "hp": 2450.0,
+          "base_thickness": 24.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": 138.0,
+          "arc_deg": 26.0,
+          "radius_offset": 7.5
+        }
       ],
       "engines": [
-        {"id": "eng_ol", "name": "左外推进阵", "hp": 260.0, "local_pos": [-86.0, -34.0], "hit_radius": 10.5},
-        {"id": "eng_ml", "name": "左中推进阵", "hp": 260.0, "local_pos": [-92.0, -21.0], "hit_radius": 10.5},
-        {"id": "eng_il", "name": "左内推进阵", "hp": 260.0, "local_pos": [-95.0, -9.0], "hit_radius": 10.5},
-        {"id": "eng_ir", "name": "右内推进阵", "hp": 260.0, "local_pos": [-95.0, 9.0], "hit_radius": 10.5},
-        {"id": "eng_mr", "name": "右中推进阵", "hp": 260.0, "local_pos": [-92.0, 21.0], "hit_radius": 10.5},
-        {"id": "eng_or", "name": "右外推进阵", "hp": 260.0, "local_pos": [-86.0, 34.0], "hit_radius": 10.5}
+        {
+          "id": "eng_ol",
+          "name": "左外推进阵",
+          "hp": 260.0,
+          "local_pos": [
+            -86.0,
+            -34.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_ml",
+          "name": "左中推进阵",
+          "hp": 260.0,
+          "local_pos": [
+            -92.0,
+            -21.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_il",
+          "name": "左内推进阵",
+          "hp": 260.0,
+          "local_pos": [
+            -95.0,
+            -9.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_ir",
+          "name": "右内推进阵",
+          "hp": 260.0,
+          "local_pos": [
+            -95.0,
+            9.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_mr",
+          "name": "右中推进阵",
+          "hp": 260.0,
+          "local_pos": [
+            -92.0,
+            21.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_or",
+          "name": "右外推进阵",
+          "hp": 260.0,
+          "local_pos": [
+            -86.0,
+            34.0
+          ],
+          "hit_radius": 10.5
+        }
       ],
       "shields": [
-        {"id": "sh_bow", "name": "堡垒主盾", "deploy_time": 1.1, "coverage_deg": 100.0, "can_rotate": false, "rotate_range_deg": 140.0, "turn_rate_deg": 80.0, "local_offset": [16, 0], "radius": 112.0, "default_angle_deg": 0.0},
-        {"id": "sh_port", "name": "左舷壁垒盾", "deploy_time": 1.1, "coverage_deg": 100.0, "can_rotate": false, "rotate_range_deg": 140.0, "turn_rate_deg": 80.0, "local_offset": [-10, -14], "radius": 112.0, "default_angle_deg": -115.0},
-        {"id": "sh_stbd", "name": "右舷壁垒盾", "deploy_time": 1.1, "coverage_deg": 100.0, "can_rotate": false, "rotate_range_deg": 140.0, "turn_rate_deg": 80.0, "local_offset": [-10, 14], "radius": 112.0, "default_angle_deg": 115.0}
+        {
+          "id": "sh_bow",
+          "name": "堡垒主盾",
+          "deploy_time": 1.1,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 140.0,
+          "turn_rate_deg": 80.0,
+          "local_offset": [
+            16,
+            0
+          ],
+          "radius": 112.0,
+          "default_angle_deg": 0.0
+        },
+        {
+          "id": "sh_port",
+          "name": "左舷壁垒盾",
+          "deploy_time": 1.1,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 140.0,
+          "turn_rate_deg": 80.0,
+          "local_offset": [
+            -10,
+            -14
+          ],
+          "radius": 112.0,
+          "default_angle_deg": -115.0
+        },
+        {
+          "id": "sh_stbd",
+          "name": "右舷壁垒盾",
+          "deploy_time": 1.1,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 140.0,
+          "turn_rate_deg": 80.0,
+          "local_offset": [
+            -10,
+            14
+          ],
+          "radius": 112.0,
+          "default_angle_deg": 115.0
+        }
       ],
       "subsystems": [
-        {"id": "radar", "type": "radar", "name": "旗舰级阵列雷达", "hp": 580.0, "local_pos": [30, 0]},
-        {"id": "shield_gen", "type": "shield_gen", "name": "超重型三联盾核", "hp": 920.0, "local_pos": [-10, 0]},
-        {"id": "ew_core", "type": "ew", "name": "舰队电子战中枢", "hp": 480.0, "local_pos": [4, -18]},
-        {"id": "pd_core", "type": "pd", "name": "全向近防火控阵", "hp": 480.0, "local_pos": [4, 18]}
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "旗舰级阵列雷达",
+          "hp": 580.0,
+          "local_pos": [
+            30,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "超重型三联盾核",
+          "hp": 920.0,
+          "local_pos": [
+            -10,
+            0
+          ]
+        },
+        {
+          "id": "ew_core",
+          "type": "ew",
+          "name": "舰队电子战中枢",
+          "hp": 480.0,
+          "local_pos": [
+            4,
+            -18
+          ]
+        },
+        {
+          "id": "pd_core",
+          "type": "pd",
+          "name": "全向近防火控阵",
+          "hp": 480.0,
+          "local_pos": [
+            4,
+            18
+          ]
+        }
       ],
       "system_slots": [
-        {"id": "sys_shield", "name": "护盾系统槽", "allowed_system_types": ["shield"], "builtin": true, "local_pos": [-10, 0], "default_system": "shield_builtin_dreadnought"},
-        {"id": "sys_intel_1", "name": "情报/电子战槽", "allowed_system_types": ["radar", "intel_ew"], "builtin": false, "local_pos": [30, 0], "default_system": "radar_heavy"},
-        {"id": "sys_tactical_1", "name": "左舷战术槽", "allowed_system_types": ["fire_control", "energy_conv", "propulsion", "flux_vent", "intel_ew"], "builtin": false, "local_pos": [4, -18], "default_system": "intel_analyzer_mk1"},
-        {"id": "sys_tactical_2", "name": "右舷战术槽", "allowed_system_types": ["fire_control", "energy_conv", "propulsion", "flux_vent", "intel_ew"], "builtin": false, "local_pos": [4, 18], "default_system": "fc_ballistic"}
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -10,
+            0
+          ],
+          "default_system": "shield_builtin_dreadnought"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "情报/电子战槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            30,
+            0
+          ],
+          "default_system": "radar_heavy"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "左舷战术槽",
+          "allowed_system_types": [
+            "fire_control",
+            "energy_conv",
+            "propulsion",
+            "flux_vent",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            4,
+            -18
+          ],
+          "default_system": "intel_analyzer_mk1"
+        },
+        {
+          "id": "sys_tactical_2",
+          "name": "右舷战术槽",
+          "allowed_system_types": [
+            "fire_control",
+            "energy_conv",
+            "propulsion",
+            "flux_vent",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            4,
+            18
+          ],
+          "default_system": "fc_ballistic"
+        }
       ],
       "ops_rooms": [
-        {"id": "intel_1", "room_type": "intel", "max_level": 3, "default_system": "radar_heavy"},
-        {"id": "ew_1", "room_type": "ew", "max_level": 2, "default_system": "intel_analyzer_mk1"}
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 3,
+          "default_system": "radar_heavy"
+        },
+        {
+          "id": "ew_1",
+          "room_type": "ew",
+          "max_level": 2,
+          "default_system": "intel_analyzer_mk1"
+        }
       ],
       "weapon_mounts": [
-        {"id": "m_spinal_builtin", "name": "内置脊轴光矛", "slot_size": "large", "allowed_slot_types": ["energy"], "allowed_categories": ["energy"], "manual": false, "builtin": true, "fixed": true, "local_pos": [68, 0], "mount_angle_deg": 0.0, "arc_deg": 5.0, "default_weapon": "dreadnought_spinal_lance", "default_group": 2},
-        {"id": "m_pd_l", "name": "左尾内置点防", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["point_defense"], "manual": false, "builtin": true, "local_pos": [-64, -36], "mount_angle_deg": -135.0, "arc_deg": 210.0, "default_weapon": "pd_flak", "default_group": 4},
-        {"id": "m_pd_r", "name": "右尾内置点防", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["point_defense"], "manual": false, "builtin": true, "local_pos": [-64, 36], "mount_angle_deg": 135.0, "arc_deg": 210.0, "default_weapon": "pd_flak", "default_group": 4},
-        {"id": "m_mid_l", "name": "左前通用中槽", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [18, -26], "mount_angle_deg": -50.0, "arc_deg": 160.0, "default_weapon": "missile_swarm", "default_group": 3},
-        {"id": "m_mid_r", "name": "右前通用中槽", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [18, 26], "mount_angle_deg": 50.0, "arc_deg": 160.0, "default_weapon": "torpedo_heavy", "default_group": 3},
-        {"id": "m_mid_c", "name": "中后通用中槽", "slot_size": "medium", "allowed_slot_types": ["ballistic", "energy", "missile", "special"], "allowed_categories": ["all"], "manual": false, "builtin": false, "local_pos": [-46, 0], "mount_angle_deg": 0.0, "arc_deg": 320.0, "default_weapon": "special_shockwave", "default_group": 3},
-        {"id": "m_big_l", "name": "左舷大型炮座", "slot_size": "large", "allowed_slot_types": ["ballistic", "energy"], "allowed_categories": ["high_explosive", "armor_piercing", "energy"], "manual": false, "builtin": false, "local_pos": [-20, -34], "mount_angle_deg": -85.0, "arc_deg": 165.0, "default_weapon": "he_cannon", "default_group": 2},
-        {"id": "m_big_r", "name": "右舷大型炮座", "slot_size": "large", "allowed_slot_types": ["ballistic", "energy"], "allowed_categories": ["high_explosive", "armor_piercing", "energy"], "manual": false, "builtin": false, "local_pos": [-20, 34], "mount_angle_deg": 85.0, "arc_deg": 165.0, "default_weapon": "ap_railgun", "default_group": 2},
-        {"id": "m_cap_l", "name": "左首超大型主炮", "slot_size": "capital", "allowed_slot_types": ["ballistic", "energy"], "allowed_categories": ["armor_piercing", "high_explosive", "energy"], "manual": false, "builtin": false, "fixed": false, "local_pos": [52, -20], "mount_angle_deg": -20.0, "arc_deg": 45.0, "default_weapon": "capital_siege_railgun", "default_group": 1},
-        {"id": "m_cap_r", "name": "右首超大型主炮", "slot_size": "capital", "allowed_slot_types": ["ballistic", "energy"], "allowed_categories": ["armor_piercing", "high_explosive", "energy"], "manual": false, "builtin": false, "fixed": false, "local_pos": [52, 20], "mount_angle_deg": 20.0, "arc_deg": 45.0, "default_weapon": "capital_nova_beam", "default_group": 1}
+        {
+          "id": "m_spinal_builtin",
+          "name": "内置脊轴光矛",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "energy"
+          ],
+          "allowed_categories": [
+            "energy"
+          ],
+          "manual": false,
+          "builtin": true,
+          "fixed": true,
+          "local_pos": [
+            68,
+            0
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 5.0,
+          "default_weapon": "dreadnought_spinal_lance",
+          "default_group": 2
+        },
+        {
+          "id": "m_pd_l",
+          "name": "左尾内置点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            -64,
+            -36
+          ],
+          "mount_angle_deg": -135.0,
+          "arc_deg": 210.0,
+          "default_weapon": "pd_flak",
+          "default_group": 4
+        },
+        {
+          "id": "m_pd_r",
+          "name": "右尾内置点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            -64,
+            36
+          ],
+          "mount_angle_deg": 135.0,
+          "arc_deg": 210.0,
+          "default_weapon": "pd_flak",
+          "default_group": 4
+        },
+        {
+          "id": "m_mid_l",
+          "name": "左前通用中槽",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            18,
+            -26
+          ],
+          "mount_angle_deg": -50.0,
+          "arc_deg": 160.0,
+          "default_weapon": "missile_swarm",
+          "default_group": 3
+        },
+        {
+          "id": "m_mid_r",
+          "name": "右前通用中槽",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            18,
+            26
+          ],
+          "mount_angle_deg": 50.0,
+          "arc_deg": 160.0,
+          "default_weapon": "torpedo_heavy",
+          "default_group": 3
+        },
+        {
+          "id": "m_mid_c",
+          "name": "中后通用中槽",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -46,
+            0
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 320.0,
+          "default_weapon": "special_shockwave",
+          "default_group": 3
+        },
+        {
+          "id": "m_big_l",
+          "name": "左舷大型炮座",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
+          "allowed_categories": [
+            "high_explosive",
+            "armor_piercing",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -20,
+            -34
+          ],
+          "mount_angle_deg": -85.0,
+          "arc_deg": 165.0,
+          "default_weapon": "he_cannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_big_r",
+          "name": "右舷大型炮座",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
+          "allowed_categories": [
+            "high_explosive",
+            "armor_piercing",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -20,
+            34
+          ],
+          "mount_angle_deg": 85.0,
+          "arc_deg": 165.0,
+          "default_weapon": "ap_railgun",
+          "default_group": 2
+        },
+        {
+          "id": "m_cap_l",
+          "name": "左首超大型主炮",
+          "slot_size": "capital",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
+          "allowed_categories": [
+            "armor_piercing",
+            "high_explosive",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "fixed": false,
+          "local_pos": [
+            52,
+            -20
+          ],
+          "mount_angle_deg": -20.0,
+          "arc_deg": 45.0,
+          "default_weapon": "capital_siege_railgun",
+          "default_group": 1
+        },
+        {
+          "id": "m_cap_r",
+          "name": "右首超大型主炮",
+          "slot_size": "capital",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
+          "allowed_categories": [
+            "armor_piercing",
+            "high_explosive",
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "fixed": false,
+          "local_pos": [
+            52,
+            20
+          ],
+          "mount_angle_deg": 20.0,
+          "arc_deg": 45.0,
+          "default_weapon": "capital_nova_beam",
+          "default_group": 1
+        }
       ]
     },
     "pirate_hookjaw": {
@@ -452,39 +2252,318 @@
         "lock_shields": true
       },
       "hull_polygon": [
-        [28.0, -0.3], [23.6, -7.8], [19.2, -11.0], [15.2, -12.8], [10.8, -15.7], [6.4, -17.5],
-        [2.0, -18.5], [-2.0, -18.2], [-6.4, -20.1], [-10.8, -17.2], [-15.2, -15.7], [-19.2, -12.2],
-        [-23.6, -10.7], [-28.0, -6.6], [-28.0, 8.8], [-23.6, 12.8], [-19.2, 14.1], [-15.2, 18.5],
-        [-10.8, 19.7], [-6.4, 21.6], [-2.0, 21.0], [2.0, 19.7], [6.4, 18.5], [10.8, 15.0],
-        [15.2, 0.6], [19.2, 0.0], [23.6, 6.9]
+        [
+          28.0,
+          -0.3
+        ],
+        [
+          23.6,
+          -7.8
+        ],
+        [
+          19.2,
+          -11.0
+        ],
+        [
+          15.2,
+          -12.8
+        ],
+        [
+          10.8,
+          -15.7
+        ],
+        [
+          6.4,
+          -17.5
+        ],
+        [
+          2.0,
+          -18.5
+        ],
+        [
+          -2.0,
+          -18.2
+        ],
+        [
+          -6.4,
+          -20.1
+        ],
+        [
+          -10.8,
+          -17.2
+        ],
+        [
+          -15.2,
+          -15.7
+        ],
+        [
+          -19.2,
+          -12.2
+        ],
+        [
+          -23.6,
+          -10.7
+        ],
+        [
+          -28.0,
+          -6.6
+        ],
+        [
+          -28.0,
+          8.8
+        ],
+        [
+          -23.6,
+          12.8
+        ],
+        [
+          -19.2,
+          14.1
+        ],
+        [
+          -15.2,
+          18.5
+        ],
+        [
+          -10.8,
+          19.7
+        ],
+        [
+          -6.4,
+          21.6
+        ],
+        [
+          -2.0,
+          21.0
+        ],
+        [
+          2.0,
+          19.7
+        ],
+        [
+          6.4,
+          18.5
+        ],
+        [
+          10.8,
+          15.0
+        ],
+        [
+          15.2,
+          0.6
+        ],
+        [
+          19.2,
+          0.0
+        ],
+        [
+          23.6,
+          6.9
+        ]
       ],
       "armor_plates": [
-        {"id": "bow_armor", "name": "钩爪舰首甲", "hp": 420.0, "base_thickness": 4.2, "default_material": "composite_standard", "center_angle_deg": 0.0, "arc_deg": 56.0, "radius_offset": 3.8},
-        {"id": "port_armor", "name": "左舷废钢盾墙", "hp": 840.0, "base_thickness": 8.4, "default_material": "heavy_steel", "center_angle_deg": -88.0, "arc_deg": 108.0, "radius_offset": 4.2},
-        {"id": "stbd_armor", "name": "右舷轻炮廊甲", "hp": 360.0, "base_thickness": 3.6, "default_material": "alloy_light", "center_angle_deg": 88.0, "arc_deg": 108.0, "radius_offset": 3.6}
+        {
+          "id": "bow_armor",
+          "name": "钩爪舰首甲",
+          "hp": 420.0,
+          "base_thickness": 4.2,
+          "default_material": "composite_standard",
+          "center_angle_deg": 0.0,
+          "arc_deg": 56.0,
+          "radius_offset": 3.8
+        },
+        {
+          "id": "port_armor",
+          "name": "左舷废钢盾墙",
+          "hp": 840.0,
+          "base_thickness": 8.4,
+          "default_material": "heavy_steel",
+          "center_angle_deg": -88.0,
+          "arc_deg": 108.0,
+          "radius_offset": 4.2
+        },
+        {
+          "id": "stbd_armor",
+          "name": "右舷轻炮廊甲",
+          "hp": 360.0,
+          "base_thickness": 3.6,
+          "default_material": "alloy_light",
+          "center_angle_deg": 88.0,
+          "arc_deg": 108.0,
+          "radius_offset": 3.6
+        }
       ],
       "engines": [
-        {"id": "eng_l", "name": "左上化学尾推", "hp": 140.0, "local_pos": [-25.2, -5.7], "hit_radius": 8.2},
-        {"id": "eng_r", "name": "左下化学尾推", "hp": 140.0, "local_pos": [-25.2, 7.9], "hit_radius": 8.2}
+        {
+          "id": "eng_l",
+          "name": "左上化学尾推",
+          "hp": 140.0,
+          "local_pos": [
+            -25.2,
+            -5.7
+          ],
+          "hit_radius": 8.2
+        },
+        {
+          "id": "eng_r",
+          "name": "左下化学尾推",
+          "hp": 140.0,
+          "local_pos": [
+            -25.2,
+            7.9
+          ],
+          "hit_radius": 8.2
+        }
       ],
       "shields": [
-        {"id": "sh_port", "name": "左舷固定铁架盾", "deploy_time": 0.45, "coverage_deg": 105.0, "can_rotate": false, "rotate_range_deg": 0.0, "turn_rate_deg": 0.0, "local_offset": [-2, -4], "radius": 38.0, "default_angle_deg": -78.0}
+        {
+          "id": "sh_port",
+          "name": "左舷固定铁架盾",
+          "deploy_time": 0.45,
+          "coverage_deg": 105.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            -2,
+            -4
+          ],
+          "radius": 38.0,
+          "default_angle_deg": -78.0
+        }
       ],
       "subsystems": [
-        {"id": "radar", "type": "radar", "name": "简陋掠夺雷达", "hp": 115.0, "local_pos": [6, -6]},
-        {"id": "shield_gen", "type": "shield_gen", "name": "左舷铁架盾核", "hp": 175.0, "local_pos": [-4, -10]}
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "简陋掠夺雷达",
+          "hp": 115.0,
+          "local_pos": [
+            6,
+            -6
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "左舷铁架盾核",
+          "hp": 175.0,
+          "local_pos": [
+            -4,
+            -10
+          ]
+        }
       ],
       "system_slots": [
-        {"id": "sys_shield", "name": "护盾系统槽", "allowed_system_types": ["shield"], "builtin": true, "local_pos": [-4, -10], "default_system": "shield_builtin_corsair_port"},
-        {"id": "sys_intel_1", "name": "战术雷达/动力槽", "allowed_system_types": ["radar", "propulsion", "fire_control", "flux_vent"], "builtin": false, "local_pos": [6, -6], "default_system": "radar_light"}
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -4,
+            -10
+          ],
+          "default_system": "shield_builtin_corsair_port"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "战术雷达/动力槽",
+          "allowed_system_types": [
+            "radar",
+            "propulsion",
+            "fire_control",
+            "flux_vent"
+          ],
+          "builtin": false,
+          "local_pos": [
+            6,
+            -6
+          ],
+          "default_system": "radar_light"
+        }
       ],
       "ops_rooms": [
-        {"id": "intel_1", "room_type": "intel", "max_level": 1, "default_system": "radar_light"}
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 1,
+          "default_system": "radar_light"
+        }
       ],
       "weapon_mounts": [
-        {"id": "m_stbd_aft", "name": "右舷中后炮座", "slot_size": "medium", "allowed_slot_types": ["ballistic", "missile"], "allowed_categories": ["kinetic", "high_explosive", "armor_piercing", "missile"], "manual": false, "builtin": false, "local_pos": [-7, 8], "mount_angle_deg": 75.0, "arc_deg": 165.0, "default_weapon": "kinetic_autocannon", "default_group": 1},
-        {"id": "m_stbd_fore", "name": "右舷前钩炮座", "slot_size": "small", "allowed_slot_types": ["ballistic", "missile"], "allowed_categories": ["kinetic", "missile", "point_defense"], "manual": false, "builtin": false, "local_pos": [0, 14], "mount_angle_deg": 55.0, "arc_deg": 155.0, "default_weapon": "kinetic_autocannon", "default_group": 1},
-        {"id": "m_bow_pd", "name": "舰首内置近防", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["point_defense"], "manual": false, "builtin": true, "local_pos": [14, -4], "mount_angle_deg": 15.0, "arc_deg": 170.0, "default_weapon": "pd_flak", "default_group": 2}
+        {
+          "id": "m_stbd_aft",
+          "name": "右舷中后炮座",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "high_explosive",
+            "armor_piercing",
+            "missile"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -7,
+            8
+          ],
+          "mount_angle_deg": 75.0,
+          "arc_deg": 165.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 1
+        },
+        {
+          "id": "m_stbd_fore",
+          "name": "右舷前钩炮座",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "missile",
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            14
+          ],
+          "mount_angle_deg": 55.0,
+          "arc_deg": 155.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 1
+        },
+        {
+          "id": "m_bow_pd",
+          "name": "舰首内置近防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            14,
+            -4
+          ],
+          "mount_angle_deg": 15.0,
+          "arc_deg": 170.0,
+          "default_weapon": "pd_flak",
+          "default_group": 2
+        }
       ]
     },
     "pirate_cinderbelly": {
@@ -520,7 +2599,7 @@
       "manual_slot_limit": 1,
       "flux_max": 1850.0,
       "flux_decay": 285.0,
-      "shield_efficiency": 0.90,
+      "shield_efficiency": 0.9,
       "shield_upkeep_per_sec": 15.0,
       "overload_base_sec": 4.2,
       "auto_vent_mult": 2.3,
@@ -540,44 +2619,405 @@
         "lock_shields": true
       },
       "hull_polygon": [
-        [47.0, -3.0], [40.7, -7.2], [34.4, -7.5], [28.1, -12.1], [21.8, -13.8], [15.6, -14.9],
-        [9.3, -16.6], [3.0, -19.1], [-3.0, -19.1], [-9.3, -25.8], [-15.6, -25.8], [-21.8, -26.1],
-        [-28.1, -25.8], [-34.4, -14.2], [-40.7, -13.5], [-47.0, -3.0], [-47.0, 3.0], [-40.7, 13.5],
-        [-34.4, 14.2], [-28.1, 25.8], [-21.8, 25.8], [-15.6, 25.8], [-9.3, 25.8], [-3.0, 19.1],
-        [3.0, 19.1], [9.3, 16.6], [15.6, 14.9], [21.8, 13.8], [28.1, 12.1], [34.4, 7.5],
-        [40.7, 7.2], [47.0, 3.3]
+        [
+          47.0,
+          -3.0
+        ],
+        [
+          40.7,
+          -7.2
+        ],
+        [
+          34.4,
+          -7.5
+        ],
+        [
+          28.1,
+          -12.1
+        ],
+        [
+          21.8,
+          -13.8
+        ],
+        [
+          15.6,
+          -14.9
+        ],
+        [
+          9.3,
+          -16.6
+        ],
+        [
+          3.0,
+          -19.1
+        ],
+        [
+          -3.0,
+          -19.1
+        ],
+        [
+          -9.3,
+          -25.8
+        ],
+        [
+          -15.6,
+          -25.8
+        ],
+        [
+          -21.8,
+          -26.1
+        ],
+        [
+          -28.1,
+          -25.8
+        ],
+        [
+          -34.4,
+          -14.2
+        ],
+        [
+          -40.7,
+          -13.5
+        ],
+        [
+          -47.0,
+          -3.0
+        ],
+        [
+          -47.0,
+          3.0
+        ],
+        [
+          -40.7,
+          13.5
+        ],
+        [
+          -34.4,
+          14.2
+        ],
+        [
+          -28.1,
+          25.8
+        ],
+        [
+          -21.8,
+          25.8
+        ],
+        [
+          -15.6,
+          25.8
+        ],
+        [
+          -9.3,
+          25.8
+        ],
+        [
+          -3.0,
+          19.1
+        ],
+        [
+          3.0,
+          19.1
+        ],
+        [
+          9.3,
+          16.6
+        ],
+        [
+          15.6,
+          14.9
+        ],
+        [
+          21.8,
+          13.8
+        ],
+        [
+          28.1,
+          12.1
+        ],
+        [
+          34.4,
+          7.5
+        ],
+        [
+          40.7,
+          7.2
+        ],
+        [
+          47.0,
+          3.3
+        ]
       ],
       "armor_plates": [
-        {"id": "bow_armor", "name": "舰首轻焊甲", "hp": 760.0, "base_thickness": 7.6, "default_material": "alloy_light", "center_angle_deg": 0.0, "arc_deg": 52.0, "radius_offset": 4.6},
-        {"id": "port_armor", "name": "左舷储罐护板", "hp": 720.0, "base_thickness": 7.2, "default_material": "alloy_light", "center_angle_deg": -86.0, "arc_deg": 108.0, "radius_offset": 4.6},
-        {"id": "stbd_armor", "name": "右舷储罐护板", "hp": 720.0, "base_thickness": 7.2, "default_material": "alloy_light", "center_angle_deg": 86.0, "arc_deg": 108.0, "radius_offset": 4.6}
+        {
+          "id": "bow_armor",
+          "name": "舰首轻焊甲",
+          "hp": 760.0,
+          "base_thickness": 7.6,
+          "default_material": "alloy_light",
+          "center_angle_deg": 0.0,
+          "arc_deg": 52.0,
+          "radius_offset": 4.6
+        },
+        {
+          "id": "port_armor",
+          "name": "左舷储罐护板",
+          "hp": 720.0,
+          "base_thickness": 7.2,
+          "default_material": "alloy_light",
+          "center_angle_deg": -86.0,
+          "arc_deg": 108.0,
+          "radius_offset": 4.6
+        },
+        {
+          "id": "stbd_armor",
+          "name": "右舷储罐护板",
+          "hp": 720.0,
+          "base_thickness": 7.2,
+          "default_material": "alloy_light",
+          "center_angle_deg": 86.0,
+          "arc_deg": 108.0,
+          "radius_offset": 4.6
+        }
       ],
       "engines": [
-        {"id": "eng_l", "name": "左大推力尾喷", "hp": 190.0, "local_pos": [-45.1, -10.0], "hit_radius": 9.2},
-        {"id": "eng_c", "name": "中轴主火箭喷口", "hp": 210.0, "local_pos": [-46.1, 0.0], "hit_radius": 9.5},
-        {"id": "eng_r", "name": "右大推力尾喷", "hp": 190.0, "local_pos": [-45.1, 10.0], "hit_radius": 9.2}
+        {
+          "id": "eng_l",
+          "name": "左大推力尾喷",
+          "hp": 190.0,
+          "local_pos": [
+            -45.1,
+            -10.0
+          ],
+          "hit_radius": 9.2
+        },
+        {
+          "id": "eng_c",
+          "name": "中轴主火箭喷口",
+          "hp": 210.0,
+          "local_pos": [
+            -46.1,
+            0.0
+          ],
+          "hit_radius": 9.5
+        },
+        {
+          "id": "eng_r",
+          "name": "右大推力尾喷",
+          "hp": 190.0,
+          "local_pos": [
+            -45.1,
+            10.0
+          ],
+          "hit_radius": 9.2
+        }
       ],
       "shields": [
-        {"id": "sh_fixed", "name": "前向固定铁架盾", "deploy_time": 0.6, "coverage_deg": 110.0, "can_rotate": false, "rotate_range_deg": 0.0, "turn_rate_deg": 0.0, "local_offset": [6, 0], "radius": 52.0, "default_angle_deg": 0.0}
+        {
+          "id": "sh_fixed",
+          "name": "前向固定铁架盾",
+          "deploy_time": 0.6,
+          "coverage_deg": 110.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            6,
+            0
+          ],
+          "radius": 52.0,
+          "default_angle_deg": 0.0
+        }
       ],
       "subsystems": [
-        {"id": "radar", "type": "radar", "name": "伏击搜寻雷达", "hp": 200.0, "local_pos": [22, 0]},
-        {"id": "shield_gen", "type": "shield_gen", "name": "中轴铁架盾核", "hp": 310.0, "local_pos": [-6, 0]}
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "伏击搜寻雷达",
+          "hp": 200.0,
+          "local_pos": [
+            22,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "中轴铁架盾核",
+          "hp": 310.0,
+          "local_pos": [
+            -6,
+            0
+          ]
+        }
       ],
       "system_slots": [
-        {"id": "sys_shield", "name": "护盾系统槽", "allowed_system_types": ["shield"], "builtin": true, "local_pos": [-6, 0], "default_system": "shield_builtin_corsair_fixed"},
-        {"id": "sys_intel_1", "name": "情报/雷达槽", "allowed_system_types": ["radar", "intel_ew"], "builtin": false, "local_pos": [22, 0], "default_system": "radar_medium"},
-        {"id": "sys_tactical_1", "name": "排热/推进槽", "allowed_system_types": ["flux_vent", "propulsion", "fire_control"], "builtin": false, "local_pos": [-22, 0], "default_system": "vent_cryo_manifold"}
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -6,
+            0
+          ],
+          "default_system": "shield_builtin_corsair_fixed"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "情报/雷达槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            22,
+            0
+          ],
+          "default_system": "radar_medium"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "排热/推进槽",
+          "allowed_system_types": [
+            "flux_vent",
+            "propulsion",
+            "fire_control"
+          ],
+          "builtin": false,
+          "local_pos": [
+            -22,
+            0
+          ],
+          "default_system": "vent_cryo_manifold"
+        }
       ],
       "ops_rooms": [
-        {"id": "intel_1", "room_type": "intel", "max_level": 2, "default_system": "radar_medium"}
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 2,
+          "default_system": "radar_medium"
+        }
       ],
       "weapon_mounts": [
-        {"id": "m_pod_l", "name": "左舷蜂窝火箭巢", "slot_size": "medium", "allowed_slot_types": ["missile", "ballistic"], "allowed_categories": ["missile", "high_explosive"], "manual": false, "builtin": false, "local_pos": [-19, -20], "mount_angle_deg": -15.0, "arc_deg": 115.0, "default_weapon": "missile_swarm", "default_group": 1},
-        {"id": "m_pod_r", "name": "右舷蜂窝火箭巢", "slot_size": "medium", "allowed_slot_types": ["missile", "ballistic"], "allowed_categories": ["missile", "high_explosive"], "manual": false, "builtin": false, "local_pos": [-19, 20], "mount_angle_deg": 15.0, "arc_deg": 115.0, "default_weapon": "missile_swarm", "default_group": 1},
-        {"id": "m_dorsal", "name": "舰脊重型挂架", "slot_size": "medium", "allowed_slot_types": ["missile", "ballistic"], "allowed_categories": ["missile", "armor_piercing", "high_explosive"], "manual": false, "builtin": false, "local_pos": [10, 0], "mount_angle_deg": 0.0, "arc_deg": 220.0, "default_weapon": "torpedo_heavy", "default_group": 1},
-        {"id": "m_flank_l", "name": "左前副炮台", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["kinetic", "point_defense"], "manual": false, "builtin": false, "local_pos": [2, -13], "mount_angle_deg": -55.0, "arc_deg": 165.0, "default_weapon": "kinetic_autocannon", "default_group": 2},
-        {"id": "m_flank_r", "name": "右前副炮台", "slot_size": "small", "allowed_slot_types": ["ballistic"], "allowed_categories": ["kinetic", "point_defense"], "manual": false, "builtin": false, "local_pos": [2, 13], "mount_angle_deg": 55.0, "arc_deg": 165.0, "default_weapon": "kinetic_autocannon", "default_group": 2}
+        {
+          "id": "m_pod_l",
+          "name": "左舷蜂窝火箭巢",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "missile",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "missile",
+            "high_explosive"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -19,
+            -20
+          ],
+          "mount_angle_deg": -15.0,
+          "arc_deg": 115.0,
+          "default_weapon": "missile_swarm",
+          "default_group": 1
+        },
+        {
+          "id": "m_pod_r",
+          "name": "右舷蜂窝火箭巢",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "missile",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "missile",
+            "high_explosive"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -19,
+            20
+          ],
+          "mount_angle_deg": 15.0,
+          "arc_deg": 115.0,
+          "default_weapon": "missile_swarm",
+          "default_group": 1
+        },
+        {
+          "id": "m_dorsal",
+          "name": "舰脊重型挂架",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "missile",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "missile",
+            "armor_piercing",
+            "high_explosive"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            10,
+            0
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 220.0,
+          "default_weapon": "torpedo_heavy",
+          "default_group": 1
+        },
+        {
+          "id": "m_flank_l",
+          "name": "左前副炮台",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            2,
+            -13
+          ],
+          "mount_angle_deg": -55.0,
+          "arc_deg": 165.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_flank_r",
+          "name": "右前副炮台",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            2,
+            13
+          ],
+          "mount_angle_deg": 55.0,
+          "arc_deg": 165.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 2
+        }
       ]
     },
     "aegis_prism": {
@@ -613,7 +3053,7 @@
       "manual_slot_limit": 1,
       "flux_max": 2850.0,
       "flux_decay": 242.0,
-      "shield_efficiency": 0.60,
+      "shield_efficiency": 0.6,
       "shield_upkeep_per_sec": 14.0,
       "overload_base_sec": 4.8,
       "auto_vent_mult": 2.0,
@@ -633,43 +3073,4213 @@
         "lock_shields": false
       },
       "hull_polygon": [
-        [50.0, -7.0], [43.2, -11.7], [36.7, -12.4], [29.9, -13.1], [23.5, -13.9], [16.7, -14.6],
-        [9.9, -15.3], [3.4, -17.5], [-3.4, -17.1], [-9.9, -17.1], [-16.7, -22.1], [-23.5, -22.9],
-        [-29.9, -22.1], [-36.7, -18.9], [-43.2, -14.2], [-50.0, -3.8], [-50.0, 3.8], [-43.2, 14.2],
-        [-36.7, 18.9], [-29.9, 22.1], [-23.5, 22.5], [-16.7, 22.1], [-9.9, 17.1], [-3.4, 17.1],
-        [3.4, 17.1], [9.9, 15.3], [16.7, 14.6], [23.5, 13.9], [29.9, 13.1], [36.7, 12.1],
-        [43.2, 11.3], [50.0, 6.7]
+        [
+          50.0,
+          -7.0
+        ],
+        [
+          43.2,
+          -11.7
+        ],
+        [
+          36.7,
+          -12.4
+        ],
+        [
+          29.9,
+          -13.1
+        ],
+        [
+          23.5,
+          -13.9
+        ],
+        [
+          16.7,
+          -14.6
+        ],
+        [
+          9.9,
+          -15.3
+        ],
+        [
+          3.4,
+          -17.5
+        ],
+        [
+          -3.4,
+          -17.1
+        ],
+        [
+          -9.9,
+          -17.1
+        ],
+        [
+          -16.7,
+          -22.1
+        ],
+        [
+          -23.5,
+          -22.9
+        ],
+        [
+          -29.9,
+          -22.1
+        ],
+        [
+          -36.7,
+          -18.9
+        ],
+        [
+          -43.2,
+          -14.2
+        ],
+        [
+          -50.0,
+          -3.8
+        ],
+        [
+          -50.0,
+          3.8
+        ],
+        [
+          -43.2,
+          14.2
+        ],
+        [
+          -36.7,
+          18.9
+        ],
+        [
+          -29.9,
+          22.1
+        ],
+        [
+          -23.5,
+          22.5
+        ],
+        [
+          -16.7,
+          22.1
+        ],
+        [
+          -9.9,
+          17.1
+        ],
+        [
+          -3.4,
+          17.1
+        ],
+        [
+          3.4,
+          17.1
+        ],
+        [
+          9.9,
+          15.3
+        ],
+        [
+          16.7,
+          14.6
+        ],
+        [
+          23.5,
+          13.9
+        ],
+        [
+          29.9,
+          13.1
+        ],
+        [
+          36.7,
+          12.1
+        ],
+        [
+          43.2,
+          11.3
+        ],
+        [
+          50.0,
+          6.7
+        ]
       ],
       "armor_plates": [
-        {"id": "bow_armor", "name": "音叉导轨前甲", "hp": 1180.0, "base_thickness": 11.8, "default_material": "reactive_reflective", "center_angle_deg": 0.0, "arc_deg": 44.0, "radius_offset": 5.0},
-        {"id": "port_armor", "name": "左舷轻流线甲", "hp": 820.0, "base_thickness": 8.2, "default_material": "composite_standard", "center_angle_deg": -86.0, "arc_deg": 114.0, "radius_offset": 4.8},
-        {"id": "stbd_armor", "name": "右舷轻流线甲", "hp": 820.0, "base_thickness": 8.2, "default_material": "composite_standard", "center_angle_deg": 86.0, "arc_deg": 114.0, "radius_offset": 4.8}
+        {
+          "id": "bow_armor",
+          "name": "音叉导轨前甲",
+          "hp": 1180.0,
+          "base_thickness": 11.8,
+          "default_material": "reactive_reflective",
+          "center_angle_deg": 0.0,
+          "arc_deg": 44.0,
+          "radius_offset": 5.0
+        },
+        {
+          "id": "port_armor",
+          "name": "左舷轻流线甲",
+          "hp": 820.0,
+          "base_thickness": 8.2,
+          "default_material": "composite_standard",
+          "center_angle_deg": -86.0,
+          "arc_deg": 114.0,
+          "radius_offset": 4.8
+        },
+        {
+          "id": "stbd_armor",
+          "name": "右舷轻流线甲",
+          "hp": 820.0,
+          "base_thickness": 8.2,
+          "default_material": "composite_standard",
+          "center_angle_deg": 86.0,
+          "arc_deg": 114.0,
+          "radius_offset": 4.8
+        }
       ],
       "engines": [
-        {"id": "eng_l", "name": "左矢量尾推", "hp": 195.0, "local_pos": [-47.0, -11.0], "hit_radius": 8.8},
-        {"id": "eng_c", "name": "中轴矢量主推", "hp": 210.0, "local_pos": [-49.0, 0.0], "hit_radius": 9.2},
-        {"id": "eng_r", "name": "右矢量尾推", "hp": 195.0, "local_pos": [-47.0, 11.0], "hit_radius": 8.8}
+        {
+          "id": "eng_l",
+          "name": "左矢量尾推",
+          "hp": 195.0,
+          "local_pos": [
+            -47.0,
+            -11.0
+          ],
+          "hit_radius": 8.8
+        },
+        {
+          "id": "eng_c",
+          "name": "中轴矢量主推",
+          "hp": 210.0,
+          "local_pos": [
+            -49.0,
+            0.0
+          ],
+          "hit_radius": 9.2
+        },
+        {
+          "id": "eng_r",
+          "name": "右矢量尾推",
+          "hp": 195.0,
+          "local_pos": [
+            -47.0,
+            11.0
+          ],
+          "hit_radius": 8.8
+        }
       ],
       "shields": [
-        {"id": "sh_focus", "name": "高能效聚焦前盾", "deploy_time": 0.45, "coverage_deg": 95.0, "can_rotate": true, "rotate_range_deg": 240.0, "turn_rate_deg": 170.0, "local_offset": [10, 0], "radius": 56.0, "default_angle_deg": 0.0}
+        {
+          "id": "sh_focus",
+          "name": "高能效聚焦前盾",
+          "deploy_time": 0.45,
+          "coverage_deg": 95.0,
+          "can_rotate": true,
+          "rotate_range_deg": 240.0,
+          "turn_rate_deg": 170.0,
+          "local_offset": [
+            10,
+            0
+          ],
+          "radius": 56.0,
+          "default_angle_deg": 0.0
+        }
       ],
       "subsystems": [
-        {"id": "radar", "type": "radar", "name": "光学测距雷达", "hp": 220.0, "local_pos": [24, 0]},
-        {"id": "shield_gen", "type": "shield_gen", "name": "高能效聚焦盾核", "hp": 360.0, "local_pos": [8, 0]},
-        {"id": "ew_core", "type": "ew", "name": "光束火控解算核", "hp": 200.0, "local_pos": [-34, 0]}
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "光学测距雷达",
+          "hp": 220.0,
+          "local_pos": [
+            24,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "高能效聚焦盾核",
+          "hp": 360.0,
+          "local_pos": [
+            8,
+            0
+          ]
+        },
+        {
+          "id": "ew_core",
+          "type": "ew",
+          "name": "光束火控解算核",
+          "hp": 200.0,
+          "local_pos": [
+            -34,
+            0
+          ]
+        }
       ],
       "system_slots": [
-        {"id": "sys_shield", "name": "护盾系统槽", "allowed_system_types": ["shield"], "builtin": true, "local_pos": [8, 0], "default_system": "shield_builtin_prism"},
-        {"id": "sys_intel_1", "name": "情报/雷达槽", "allowed_system_types": ["radar", "intel_ew"], "builtin": false, "local_pos": [24, 0], "default_system": "radar_medium"},
-        {"id": "sys_tactical_1", "name": "能量火控/战术槽", "allowed_system_types": ["fire_control", "energy_conv", "flux_vent", "propulsion"], "builtin": false, "local_pos": [-34, 0], "default_system": "fc_energy"}
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            8,
+            0
+          ],
+          "default_system": "shield_builtin_prism"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "情报/雷达槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            24,
+            0
+          ],
+          "default_system": "radar_medium"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "能量火控/战术槽",
+          "allowed_system_types": [
+            "fire_control",
+            "energy_conv",
+            "flux_vent",
+            "propulsion"
+          ],
+          "builtin": false,
+          "local_pos": [
+            -34,
+            0
+          ],
+          "default_system": "fc_energy"
+        }
       ],
       "ops_rooms": [
-        {"id": "intel_1", "room_type": "intel", "max_level": 2, "default_system": "radar_medium"}
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 2,
+          "default_system": "radar_medium"
+        }
       ],
       "weapon_mounts": [
-        {"id": "m_center_beam", "name": "中轴主光学炮座", "slot_size": "large", "allowed_slot_types": ["energy"], "allowed_categories": ["energy"], "manual": false, "builtin": false, "local_pos": [-15, 0], "mount_angle_deg": 0.0, "arc_deg": 70.0, "default_weapon": "laser_wide_heavy", "default_group": 1},
-        {"id": "m_aft_l", "name": "左后肩防卫小槽", "slot_size": "small", "allowed_slot_types": ["energy", "ballistic"], "allowed_categories": ["energy", "point_defense"], "manual": false, "builtin": false, "local_pos": [-27, -16], "mount_angle_deg": -115.0, "arc_deg": 210.0, "default_weapon": "laser_point", "default_group": 2},
-        {"id": "m_aft_r", "name": "右后肩防卫小槽", "slot_size": "small", "allowed_slot_types": ["energy", "ballistic"], "allowed_categories": ["energy", "point_defense"], "manual": false, "builtin": false, "local_pos": [-27, 16], "mount_angle_deg": 115.0, "arc_deg": 210.0, "default_weapon": "laser_point", "default_group": 2}
+        {
+          "id": "m_center_beam",
+          "name": "中轴主光学炮座",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "energy"
+          ],
+          "allowed_categories": [
+            "energy"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -15,
+            0
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 70.0,
+          "default_weapon": "laser_wide_heavy",
+          "default_group": 1
+        },
+        {
+          "id": "m_aft_l",
+          "name": "左后肩防卫小槽",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "energy",
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -27,
+            -16
+          ],
+          "mount_angle_deg": -115.0,
+          "arc_deg": 210.0,
+          "default_weapon": "laser_point",
+          "default_group": 2
+        },
+        {
+          "id": "m_aft_r",
+          "name": "右后肩防卫小槽",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "energy",
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -27,
+            16
+          ],
+          "mount_angle_deg": 115.0,
+          "arc_deg": 210.0,
+          "default_weapon": "laser_point",
+          "default_group": 2
+        }
+      ]
+    },
+    "pirate_sledgehead": {
+      "id": "pirate_sledgehead",
+      "name": "爆槌级",
+      "faction": "corsair",
+      "can_strafe": false,
+      "ram_damage_mult": 2.35,
+      "ram_self_dmg_mult": 0.42,
+      "ai_tactic": "desperate_ram",
+      "ship_class": "small",
+      "role": "海盗破阵撞角艇",
+      "base_power_score": 8,
+      "base_deployment_cost": 11,
+      "base_power": 125.0,
+      "base_weight": 112.0,
+      "total_energy": 44,
+      "max_manual_energy_ratio": 0.4,
+      "mass": 112.0,
+      "max_speed": 242.0,
+      "thrust_accel": 235.0,
+      "zero_flux_speed_bonus": 55.0,
+      "turn_rate_deg": 66.0,
+      "angular_drag": 3.2,
+      "linear_drag": 0.34,
+      "radius": 24.9,
+      "optical_range": 671.0,
+      "hull_max": 2650.0,
+      "supply_max": 920.0,
+      "supply_repair_per_sec": 2.0,
+      "weapon_group_limit": 2,
+      "default_manual_group": 1,
+      "manual_slot_limit": 1,
+      "flux_max": 780.0,
+      "flux_decay": 155.0,
+      "shield_efficiency": 0.85,
+      "shield_upkeep_per_sec": 8.0,
+      "overload_base_sec": 2.6,
+      "auto_vent_mult": 2.3,
+      "repair_rate": 24.0,
+      "active_system": {
+        "id": "vector_surge",
+        "name": "液压破阵冲撞",
+        "desc": "0.75s 三联化学尾推超载突进 +270 航速（配锻钢撞锤极低反伤）",
+        "max_charges": 2,
+        "cooldown": 9.5,
+        "duration": 0.75,
+        "post_damp_sec": 0.55,
+        "instant_flux": 55.0,
+        "upkeep_flux": 0.0,
+        "speed_bonus": 270.0,
+        "accel_mult": 5.0,
+        "lock_shields": true
+      },
+      "hull_polygon": [
+        [
+          29.0,
+          -0.5
+        ],
+        [
+          24.6,
+          -11.8
+        ],
+        [
+          20.2,
+          -17.8
+        ],
+        [
+          15.5,
+          -18.7
+        ],
+        [
+          11.1,
+          -19.0
+        ],
+        [
+          6.7,
+          -8.6
+        ],
+        [
+          2.4,
+          -7.7
+        ],
+        [
+          -2.4,
+          -7.7
+        ],
+        [
+          -6.7,
+          -8.0
+        ],
+        [
+          -11.1,
+          -12.7
+        ],
+        [
+          -15.5,
+          -12.4
+        ],
+        [
+          -20.2,
+          -12.1
+        ],
+        [
+          -24.6,
+          -11.5
+        ],
+        [
+          -29.0,
+          -2.4
+        ],
+        [
+          -29.0,
+          2.4
+        ],
+        [
+          -24.6,
+          11.5
+        ],
+        [
+          -20.2,
+          12.1
+        ],
+        [
+          -15.5,
+          12.4
+        ],
+        [
+          -11.1,
+          12.7
+        ],
+        [
+          -6.7,
+          8.0
+        ],
+        [
+          -2.4,
+          7.4
+        ],
+        [
+          2.4,
+          7.7
+        ],
+        [
+          6.7,
+          8.6
+        ],
+        [
+          11.1,
+          18.7
+        ],
+        [
+          15.5,
+          18.7
+        ],
+        [
+          20.2,
+          17.8
+        ],
+        [
+          24.6,
+          12.1
+        ]
+      ],
+      "armor_plates": [
+        {
+          "id": "bow_armor",
+          "name": "锻钢破岩撞锤甲",
+          "hp": 1050.0,
+          "base_thickness": 10.5,
+          "default_material": "heavy_steel",
+          "center_angle_deg": 0.0,
+          "arc_deg": 74.0,
+          "radius_offset": 4.4
+        },
+        {
+          "id": "port_armor",
+          "name": "左腰铆接甲",
+          "hp": 400.0,
+          "base_thickness": 4.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": -96.0,
+          "arc_deg": 98.0,
+          "radius_offset": 3.6
+        },
+        {
+          "id": "stbd_armor",
+          "name": "右腰铆接甲",
+          "hp": 400.0,
+          "base_thickness": 4.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 96.0,
+          "arc_deg": 98.0,
+          "radius_offset": 3.6
+        }
+      ],
+      "engines": [
+        {
+          "id": "eng_l",
+          "name": "左化学助推喷口",
+          "hp": 135.0,
+          "local_pos": [
+            -27.8,
+            -9.4
+          ],
+          "hit_radius": 7.8
+        },
+        {
+          "id": "eng_c",
+          "name": "中轴超载喷口",
+          "hp": 145.0,
+          "local_pos": [
+            -27.8,
+            0.0
+          ],
+          "hit_radius": 8.0
+        },
+        {
+          "id": "eng_r",
+          "name": "右化学助推喷口",
+          "hp": 135.0,
+          "local_pos": [
+            -27.8,
+            9.4
+          ],
+          "hit_radius": 7.8
+        }
+      ],
+      "shields": [
+        {
+          "id": "sh_ram",
+          "name": "极窄前向固定盾",
+          "deploy_time": 0.4,
+          "coverage_deg": 75.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            8,
+            0
+          ],
+          "radius": 36.0,
+          "default_angle_deg": 0.0
+        }
+      ],
+      "subsystems": [
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "近距撞击雷达",
+          "hp": 120.0,
+          "local_pos": [
+            12,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "前向铁架盾核",
+          "hp": 180.0,
+          "local_pos": [
+            -6,
+            0
+          ]
+        }
+      ],
+      "system_slots": [
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -6,
+            0
+          ],
+          "default_system": "shield_builtin_sledgehead"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "推进/侦察槽",
+          "allowed_system_types": [
+            "radar",
+            "propulsion",
+            "flux_vent",
+            "fire_control"
+          ],
+          "builtin": false,
+          "local_pos": [
+            12,
+            0
+          ],
+          "default_system": "radar_light"
+        }
+      ],
+      "ops_rooms": [
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 1,
+          "default_system": "radar_light"
+        }
+      ],
+      "weapon_mounts": [
+        {
+          "id": "m_waist_l",
+          "name": "左腰轻炮槽",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "missile",
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            -7
+          ],
+          "mount_angle_deg": -25.0,
+          "arc_deg": 120.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 1
+        },
+        {
+          "id": "m_waist_r",
+          "name": "右腰轻炮槽",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "missile",
+            "point_defense"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            7
+          ],
+          "mount_angle_deg": 25.0,
+          "arc_deg": 120.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 1
+        }
+      ]
+    },
+    "pirate_ironrib": {
+      "id": "pirate_ironrib",
+      "name": "铁肋级",
+      "faction": "corsair",
+      "can_strafe": false,
+      "ram_damage_mult": 1.2,
+      "ram_self_dmg_mult": 0.9,
+      "ai_tactic": "broadside_orbit",
+      "ship_class": "medium",
+      "role": "海盗宽腹双舷炮舰",
+      "base_power_score": 15,
+      "base_deployment_cost": 22,
+      "base_power": 265.0,
+      "base_weight": 285.0,
+      "total_energy": 112,
+      "max_manual_energy_ratio": 0.4,
+      "mass": 285.0,
+      "max_speed": 138.0,
+      "thrust_accel": 105.0,
+      "zero_flux_speed_bonus": 32.0,
+      "turn_rate_deg": 36.0,
+      "angular_drag": 2.3,
+      "linear_drag": 0.26,
+      "radius": 41.3,
+      "optical_range": 685.0,
+      "hull_max": 7200.0,
+      "supply_max": 2240.0,
+      "supply_repair_per_sec": 3.2,
+      "weapon_group_limit": 3,
+      "default_manual_group": 1,
+      "manual_slot_limit": 1,
+      "flux_max": 1950.0,
+      "flux_decay": 310.0,
+      "shield_efficiency": 0.88,
+      "shield_upkeep_per_sec": 16.0,
+      "overload_base_sec": 4.4,
+      "auto_vent_mult": 2.3,
+      "repair_rate": 40.0,
+      "active_system": {
+        "id": "weapon_overdrive",
+        "name": "双舷装弹超压",
+        "desc": "5.0s 全舰实弹炮廊射速 +40%（产热同步提升，配合高逸散速射齐轰）",
+        "max_charges": 2,
+        "cooldown": 12.5,
+        "duration": 5.0,
+        "post_damp_sec": 0.0,
+        "instant_flux": 80.0,
+        "upkeep_flux": 0.0,
+        "fire_rate_mult": 1.4,
+        "weapon_flux_mult": 1.35,
+        "lock_shields": false
+      },
+      "hull_polygon": [
+        [
+          48.0,
+          -4.9
+        ],
+        [
+          41.7,
+          -13.3
+        ],
+        [
+          35.1,
+          -16.8
+        ],
+        [
+          28.8,
+          -17.9
+        ],
+        [
+          22.5,
+          -21.7
+        ],
+        [
+          15.9,
+          -26.3
+        ],
+        [
+          9.6,
+          -25.2
+        ],
+        [
+          3.3,
+          -25.6
+        ],
+        [
+          -3.3,
+          -25.2
+        ],
+        [
+          -9.6,
+          -25.2
+        ],
+        [
+          -15.9,
+          -26.3
+        ],
+        [
+          -22.5,
+          -21.4
+        ],
+        [
+          -28.8,
+          -18.9
+        ],
+        [
+          -35.1,
+          -18.2
+        ],
+        [
+          -41.7,
+          -17.5
+        ],
+        [
+          -48.0,
+          -9.5
+        ],
+        [
+          -48.0,
+          9.5
+        ],
+        [
+          -41.7,
+          17.5
+        ],
+        [
+          -35.1,
+          18.6
+        ],
+        [
+          -28.8,
+          19.3
+        ],
+        [
+          -22.5,
+          21.4
+        ],
+        [
+          -15.9,
+          26.3
+        ],
+        [
+          -9.6,
+          25.6
+        ],
+        [
+          -3.3,
+          25.6
+        ],
+        [
+          3.3,
+          25.6
+        ],
+        [
+          9.6,
+          25.2
+        ],
+        [
+          15.9,
+          26.3
+        ],
+        [
+          22.5,
+          21.7
+        ],
+        [
+          28.8,
+          17.9
+        ],
+        [
+          35.1,
+          16.8
+        ],
+        [
+          41.7,
+          13.3
+        ],
+        [
+          48.0,
+          4.9
+        ]
+      ],
+      "armor_plates": [
+        {
+          "id": "bow_armor",
+          "name": "钝头铆接船首甲",
+          "hp": 1050.0,
+          "base_thickness": 10.5,
+          "default_material": "composite_standard",
+          "center_angle_deg": 0.0,
+          "arc_deg": 52.0,
+          "radius_offset": 5.0
+        },
+        {
+          "id": "port_armor",
+          "name": "左舷超厚铁肋壁",
+          "hp": 1750.0,
+          "base_thickness": 17.5,
+          "default_material": "heavy_steel",
+          "center_angle_deg": -88.0,
+          "arc_deg": 114.0,
+          "radius_offset": 5.6
+        },
+        {
+          "id": "stbd_armor",
+          "name": "右舷超厚铁肋壁",
+          "hp": 1750.0,
+          "base_thickness": 17.5,
+          "default_material": "heavy_steel",
+          "center_angle_deg": 88.0,
+          "arc_deg": 114.0,
+          "radius_offset": 5.6
+        }
+      ],
+      "engines": [
+        {
+          "id": "eng_l",
+          "name": "左重型宽喉尾推",
+          "hp": 240.0,
+          "local_pos": [
+            -47.0,
+            -6.8
+          ],
+          "hit_radius": 9.8
+        },
+        {
+          "id": "eng_r",
+          "name": "右重型宽喉尾推",
+          "hp": 240.0,
+          "local_pos": [
+            -47.0,
+            6.8
+          ],
+          "hit_radius": 9.8
+        }
+      ],
+      "shields": [
+        {
+          "id": "sh_fore",
+          "name": "前向固定铁架盾",
+          "deploy_time": 0.65,
+          "coverage_deg": 95.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            10,
+            0
+          ],
+          "radius": 52.0,
+          "default_angle_deg": 0.0
+        },
+        {
+          "id": "sh_aft",
+          "name": "后向固定铁架盾",
+          "deploy_time": 0.65,
+          "coverage_deg": 95.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            -10,
+            0
+          ],
+          "radius": 52.0,
+          "default_angle_deg": 180.0
+        }
+      ],
+      "subsystems": [
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "舷侧火控雷达",
+          "hp": 220.0,
+          "local_pos": [
+            26,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "前后铁架盾核",
+          "hp": 340.0,
+          "local_pos": [
+            -24,
+            0
+          ]
+        }
+      ],
+      "system_slots": [
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -24,
+            0
+          ],
+          "default_system": "shield_builtin_ironrib"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "雷达/情报槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            26,
+            0
+          ],
+          "default_system": "radar_medium"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "实弹火控/排热槽",
+          "allowed_system_types": [
+            "fire_control",
+            "flux_vent",
+            "propulsion"
+          ],
+          "builtin": false,
+          "local_pos": [
+            0,
+            0
+          ],
+          "default_system": "fc_ballistic"
+        }
+      ],
+      "ops_rooms": [
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 2,
+          "default_system": "radar_medium"
+        }
+      ],
+      "weapon_mounts": [
+        {
+          "id": "m_port_aft",
+          "name": "左舷后炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "high_explosive",
+            "armor_piercing",
+            "missile"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -11,
+            -17
+          ],
+          "mount_angle_deg": -90.0,
+          "arc_deg": 135.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 1
+        },
+        {
+          "id": "m_port_mid",
+          "name": "左舷中炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "high_explosive",
+            "armor_piercing",
+            "missile"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            -17
+          ],
+          "mount_angle_deg": -90.0,
+          "arc_deg": 135.0,
+          "default_weapon": "he_cannon",
+          "default_group": 1
+        },
+        {
+          "id": "m_port_fore",
+          "name": "左舷前炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "high_explosive",
+            "armor_piercing",
+            "missile"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            11,
+            -17
+          ],
+          "mount_angle_deg": -90.0,
+          "arc_deg": 135.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 1
+        },
+        {
+          "id": "m_stbd_aft",
+          "name": "右舷后炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "high_explosive",
+            "armor_piercing",
+            "missile"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -11,
+            17
+          ],
+          "mount_angle_deg": 90.0,
+          "arc_deg": 135.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_stbd_mid",
+          "name": "右舷中炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "high_explosive",
+            "armor_piercing",
+            "missile"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            17
+          ],
+          "mount_angle_deg": 90.0,
+          "arc_deg": 135.0,
+          "default_weapon": "he_cannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_stbd_fore",
+          "name": "右舷前炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "kinetic",
+            "high_explosive",
+            "armor_piercing",
+            "missile"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            11,
+            17
+          ],
+          "mount_angle_deg": 90.0,
+          "arc_deg": 135.0,
+          "default_weapon": "kinetic_autocannon",
+          "default_group": 2
+        }
+      ]
+    },
+    "pirate_blacksail": {
+      "id": "pirate_blacksail",
+      "name": "黑帆级",
+      "faction": "corsair",
+      "can_strafe": false,
+      "ram_damage_mult": 1.8,
+      "ram_self_dmg_mult": 0.6,
+      "ai_tactic": "broadside_orbit",
+      "ship_class": "large",
+      "role": "海盗三甲板重舷战列舰",
+      "max_manual_energy_ratio": 0.4,
+      "base_power_score": 22,
+      "base_deployment_cost": 40,
+      "base_power": 610.0,
+      "base_weight": 640.0,
+      "total_energy": 185,
+      "max_speed": 84.0,
+      "thrust_accel": 54.0,
+      "zero_flux_speed_bonus": 24.0,
+      "turn_rate_deg": 14.0,
+      "angular_drag": 1.7,
+      "linear_drag": 0.2,
+      "optical_range": 704.5,
+      "hull_max": 17500.0,
+      "supply_max": 4160.0,
+      "supply_repair_per_sec": 4.8,
+      "weapon_group_limit": 4,
+      "default_manual_group": 1,
+      "manual_slot_limit": 2,
+      "flux_max": 4600.0,
+      "flux_decay": 420.0,
+      "shield_efficiency": 0.92,
+      "shield_upkeep_per_sec": 28.0,
+      "overload_base_sec": 6.4,
+      "auto_vent_mult": 2.3,
+      "repair_rate": 60.0,
+      "mass": 640.0,
+      "radius": 63.6,
+      "hull_polygon": [
+        [
+          74.0,
+          -9.8
+        ],
+        [
+          65.4,
+          -10.2
+        ],
+        [
+          56.8,
+          -14.3
+        ],
+        [
+          47.8,
+          -16.6
+        ],
+        [
+          39.2,
+          -15.8
+        ],
+        [
+          30.5,
+          -21.4
+        ],
+        [
+          21.9,
+          -22.6
+        ],
+        [
+          12.9,
+          -22.6
+        ],
+        [
+          4.3,
+          -20.7
+        ],
+        [
+          -4.3,
+          -22.6
+        ],
+        [
+          -12.9,
+          -22.6
+        ],
+        [
+          -21.9,
+          -19.9
+        ],
+        [
+          -30.5,
+          -24.1
+        ],
+        [
+          -39.2,
+          -26.3
+        ],
+        [
+          -47.8,
+          -28.2
+        ],
+        [
+          -56.8,
+          -26.3
+        ],
+        [
+          -65.4,
+          -23.7
+        ],
+        [
+          -74.0,
+          -21.1
+        ],
+        [
+          -74.0,
+          19.2
+        ],
+        [
+          -65.4,
+          23.7
+        ],
+        [
+          -56.8,
+          26.3
+        ],
+        [
+          -47.8,
+          28.2
+        ],
+        [
+          -39.2,
+          26.3
+        ],
+        [
+          -30.5,
+          24.1
+        ],
+        [
+          -21.9,
+          19.9
+        ],
+        [
+          -12.9,
+          22.6
+        ],
+        [
+          -4.3,
+          22.6
+        ],
+        [
+          4.3,
+          20.7
+        ],
+        [
+          12.9,
+          22.6
+        ],
+        [
+          21.9,
+          22.6
+        ],
+        [
+          30.5,
+          21.1
+        ],
+        [
+          39.2,
+          15.4
+        ],
+        [
+          47.8,
+          16.6
+        ],
+        [
+          56.8,
+          14.3
+        ],
+        [
+          65.4,
+          10.2
+        ],
+        [
+          74.0,
+          9.8
+        ]
+      ],
+      "active_system": {
+        "id": "damper_field",
+        "name": "铁壁对轰阻尼",
+        "desc": "4.0s 锁盾，全装甲/船体减伤 50%（侧舷对轰或冲撞搏命）",
+        "max_charges": 2,
+        "cooldown": 16.0,
+        "duration": 4.0,
+        "post_damp_sec": 0.0,
+        "instant_flux": 100.0,
+        "upkeep_flux": 0.0,
+        "damage_taken_mult": 0.5,
+        "lock_shields": true
+      },
+      "armor_plates": [
+        {
+          "id": "bow_armor",
+          "name": "液压破城撞锤甲",
+          "hp": 2600.0,
+          "base_thickness": 26.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": 0.0,
+          "arc_deg": 32.0,
+          "radius_offset": 7.0
+        },
+        {
+          "id": "port_fore_armor",
+          "name": "左前舷残骸厚甲",
+          "hp": 2000.0,
+          "base_thickness": 20.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": -44.0,
+          "arc_deg": 50.0,
+          "radius_offset": 6.6
+        },
+        {
+          "id": "stbd_fore_armor",
+          "name": "右前舷残骸厚甲",
+          "hp": 2000.0,
+          "base_thickness": 20.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": 44.0,
+          "arc_deg": 50.0,
+          "radius_offset": 6.6
+        },
+        {
+          "id": "port_aft_armor",
+          "name": "左后舷阶梯侧壁",
+          "hp": 2400.0,
+          "base_thickness": 24.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": -115.0,
+          "arc_deg": 84.0,
+          "radius_offset": 6.8
+        },
+        {
+          "id": "stbd_aft_armor",
+          "name": "右后舷阶梯侧壁",
+          "hp": 2400.0,
+          "base_thickness": 24.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": 115.0,
+          "arc_deg": 84.0,
+          "radius_offset": 6.8
+        }
+      ],
+      "engines": [
+        {
+          "id": "eng_1",
+          "name": "左外巨尾推",
+          "hp": 300.0,
+          "local_pos": [
+            -71.0,
+            -19.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_2",
+          "name": "左内巨尾推",
+          "hp": 300.0,
+          "local_pos": [
+            -71.0,
+            -6.4
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_3",
+          "name": "右内巨尾推",
+          "hp": 300.0,
+          "local_pos": [
+            -71.0,
+            6.2
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_4",
+          "name": "右外巨尾推",
+          "hp": 300.0,
+          "local_pos": [
+            -71.0,
+            18.8
+          ],
+          "hit_radius": 10.5
+        }
+      ],
+      "shields": [
+        {
+          "id": "sh_bow",
+          "name": "舰首固定盾塔",
+          "deploy_time": 1.0,
+          "coverage_deg": 90.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            30,
+            0
+          ],
+          "radius": 82.0,
+          "default_angle_deg": 0.0
+        },
+        {
+          "id": "sh_port",
+          "name": "左舷固定盾塔",
+          "deploy_time": 1.0,
+          "coverage_deg": 90.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            -10,
+            -10
+          ],
+          "radius": 82.0,
+          "default_angle_deg": -100.0
+        },
+        {
+          "id": "sh_stbd",
+          "name": "右舷固定盾塔",
+          "deploy_time": 1.0,
+          "coverage_deg": 90.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            -10,
+            10
+          ],
+          "radius": 82.0,
+          "default_angle_deg": 100.0
+        }
+      ],
+      "subsystems": [
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "舷侧火控雷达",
+          "hp": 420.0,
+          "local_pos": [
+            40,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "三塔铁架盾核",
+          "hp": 700.0,
+          "local_pos": [
+            -30,
+            0
+          ]
+        }
+      ],
+      "system_slots": [
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -30,
+            0
+          ],
+          "default_system": "shield_builtin_blacksail"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "雷达/情报槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            40,
+            0
+          ],
+          "default_system": "radar_medium"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "实弹火控/排热槽",
+          "allowed_system_types": [
+            "fire_control",
+            "flux_vent",
+            "propulsion"
+          ],
+          "builtin": false,
+          "local_pos": [
+            0,
+            0
+          ],
+          "default_system": "fc_ballistic"
+        }
+      ],
+      "ops_rooms": [
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 2,
+          "default_system": "radar_medium"
+        }
+      ],
+      "weapon_mounts": [
+        {
+          "id": "m_bow",
+          "name": "舰首重炮座",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            52,
+            0
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 90.0,
+          "default_weapon": "ap_railgun",
+          "default_group": 1
+        },
+        {
+          "id": "m_big_l",
+          "name": "左舷大型炮廊",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -20,
+            -18
+          ],
+          "mount_angle_deg": -90.0,
+          "arc_deg": 150.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 1
+        },
+        {
+          "id": "m_big_r",
+          "name": "右舷大型炮廊",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -20,
+            18
+          ],
+          "mount_angle_deg": 90.0,
+          "arc_deg": 150.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 1
+        },
+        {
+          "id": "m_fore_l",
+          "name": "左前中炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            20,
+            -17
+          ],
+          "mount_angle_deg": -80.0,
+          "arc_deg": 140.0,
+          "default_weapon": "he_cannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_fore_r",
+          "name": "右前中炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            20,
+            17
+          ],
+          "mount_angle_deg": 80.0,
+          "arc_deg": 140.0,
+          "default_weapon": "he_cannon",
+          "default_group": 2
+        },
+        {
+          "id": "m_aft_l",
+          "name": "左后中炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -50,
+            -20
+          ],
+          "mount_angle_deg": -100.0,
+          "arc_deg": 140.0,
+          "default_weapon": "he_cannon",
+          "default_group": 3
+        },
+        {
+          "id": "m_aft_r",
+          "name": "右后中炮廊",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -50,
+            20
+          ],
+          "mount_angle_deg": 100.0,
+          "arc_deg": 140.0,
+          "default_weapon": "he_cannon",
+          "default_group": 3
+        }
+      ]
+    },
+    "pirate_iron_leviathan": {
+      "id": "pirate_iron_leviathan",
+      "name": "骸鲸级",
+      "faction": "corsair",
+      "can_strafe": false,
+      "ram_damage_mult": 2.0,
+      "ram_self_dmg_mult": 0.55,
+      "ai_tactic": "broadside_orbit",
+      "ship_class": "large",
+      "role": "海盗双残骸不对称旗舰",
+      "max_manual_energy_ratio": 0.4,
+      "base_power_score": 36,
+      "base_deployment_cost": 65,
+      "base_power": 920.0,
+      "base_weight": 1000.0,
+      "total_energy": 280,
+      "max_speed": 60.0,
+      "thrust_accel": 38.0,
+      "zero_flux_speed_bonus": 18.0,
+      "turn_rate_deg": 8.5,
+      "angular_drag": 1.5,
+      "linear_drag": 0.18,
+      "optical_range": 740.0,
+      "hull_max": 29500.0,
+      "supply_max": 6200.0,
+      "supply_repair_per_sec": 5.5,
+      "weapon_group_limit": 4,
+      "default_manual_group": 1,
+      "manual_slot_limit": 2,
+      "flux_max": 7000.0,
+      "flux_decay": 620.0,
+      "shield_efficiency": 0.95,
+      "shield_upkeep_per_sec": 40.0,
+      "overload_base_sec": 7.5,
+      "auto_vent_mult": 2.3,
+      "repair_rate": 72.0,
+      "mass": 1000.0,
+      "radius": 84.3,
+      "hull_polygon": [
+        [
+          87.6,
+          -11.7
+        ],
+        [
+          77.3,
+          -12.9
+        ],
+        [
+          66.9,
+          -19.8
+        ],
+        [
+          56.6,
+          -20.2
+        ],
+        [
+          46.6,
+          -23.6
+        ],
+        [
+          36.2,
+          -26.3
+        ],
+        [
+          25.9,
+          -49.0
+        ],
+        [
+          15.5,
+          -25.2
+        ],
+        [
+          5.2,
+          -24.8
+        ],
+        [
+          -5.2,
+          -54.0
+        ],
+        [
+          -15.5,
+          -28.6
+        ],
+        [
+          -25.9,
+          -37.8
+        ],
+        [
+          -36.2,
+          -55.9
+        ],
+        [
+          -46.6,
+          -32.8
+        ],
+        [
+          -56.6,
+          -47.8
+        ],
+        [
+          -66.9,
+          -44.7
+        ],
+        [
+          -77.3,
+          -30.2
+        ],
+        [
+          -87.6,
+          -30.9
+        ],
+        [
+          -98.0,
+          -16.3
+        ],
+        [
+          -98.0,
+          -1.7
+        ],
+        [
+          -87.6,
+          22.1
+        ],
+        [
+          -77.3,
+          34.0
+        ],
+        [
+          -66.9,
+          37.4
+        ],
+        [
+          -56.6,
+          48.2
+        ],
+        [
+          -46.6,
+          56.7
+        ],
+        [
+          -36.2,
+          52.8
+        ],
+        [
+          -25.9,
+          49.0
+        ],
+        [
+          -15.5,
+          41.7
+        ],
+        [
+          -5.2,
+          39.4
+        ],
+        [
+          5.2,
+          35.1
+        ],
+        [
+          15.5,
+          31.7
+        ],
+        [
+          25.9,
+          30.2
+        ],
+        [
+          36.2,
+          27.8
+        ],
+        [
+          46.6,
+          28.2
+        ],
+        [
+          56.6,
+          24.4
+        ],
+        [
+          66.9,
+          24.0
+        ],
+        [
+          77.3,
+          17.1
+        ],
+        [
+          87.6,
+          15.9
+        ]
+      ],
+      "active_system": {
+        "id": "damper_field",
+        "name": "攻城钳铁壁阻尼",
+        "desc": "4.5s 锁盾，全舰减伤 50%（双叉攻城钳冲撞搏杀）",
+        "max_charges": 2,
+        "cooldown": 17.0,
+        "duration": 4.5,
+        "post_damp_sec": 0.0,
+        "instant_flux": 100.0,
+        "upkeep_flux": 0.0,
+        "damage_taken_mult": 0.5,
+        "lock_shields": true
+      },
+      "armor_plates": [
+        {
+          "id": "bow_armor",
+          "name": "双叉攻城钳甲",
+          "hp": 2500.0,
+          "base_thickness": 25.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": 0.0,
+          "arc_deg": 29.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "port_bow_armor",
+          "name": "左首矿船铁壁",
+          "hp": 2500.0,
+          "base_thickness": 25.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": -34.0,
+          "arc_deg": 35.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "stbd_bow_armor",
+          "name": "右首巡洋叠层甲",
+          "hp": 2200.0,
+          "base_thickness": 22.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 34.0,
+          "arc_deg": 35.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "port_mid_armor",
+          "name": "左舷堡垒长廊",
+          "hp": 2800.0,
+          "base_thickness": 28.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": -87.5,
+          "arc_deg": 65.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "stbd_mid_armor",
+          "name": "右舷阶梯炮台甲",
+          "hp": 2200.0,
+          "base_thickness": 22.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 87.5,
+          "arc_deg": 65.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "port_aft_armor",
+          "name": "左后拼接重甲",
+          "hp": 2400.0,
+          "base_thickness": 24.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": -138.0,
+          "arc_deg": 26.0,
+          "radius_offset": 7.5
+        },
+        {
+          "id": "stbd_aft_armor",
+          "name": "右后拼接重甲",
+          "hp": 2200.0,
+          "base_thickness": 22.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 138.0,
+          "arc_deg": 26.0,
+          "radius_offset": 7.5
+        }
+      ],
+      "engines": [
+        {
+          "id": "eng_1",
+          "name": "左外错落巨推",
+          "hp": 260.0,
+          "local_pos": [
+            -84.0,
+            -28.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_2",
+          "name": "左中错落巨推",
+          "hp": 260.0,
+          "local_pos": [
+            -92.0,
+            -14.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_3",
+          "name": "左内错落巨推",
+          "hp": 260.0,
+          "local_pos": [
+            -95.0,
+            -5.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_4",
+          "name": "右内错落巨推",
+          "hp": 260.0,
+          "local_pos": [
+            -92.0,
+            6.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_5",
+          "name": "右中错落巨推",
+          "hp": 260.0,
+          "local_pos": [
+            -86.0,
+            15.0
+          ],
+          "hit_radius": 10.5
+        },
+        {
+          "id": "eng_6",
+          "name": "右外错落巨推",
+          "hp": 260.0,
+          "local_pos": [
+            -80.0,
+            26.0
+          ],
+          "hit_radius": 10.5
+        }
+      ],
+      "shields": [
+        {
+          "id": "sh_bow",
+          "name": "舰首高耸盾塔",
+          "deploy_time": 1.1,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            20,
+            0
+          ],
+          "radius": 112.0,
+          "default_angle_deg": 0.0
+        },
+        {
+          "id": "sh_port",
+          "name": "左舷高耸盾塔",
+          "deploy_time": 1.1,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            -10,
+            -14
+          ],
+          "radius": 112.0,
+          "default_angle_deg": -115.0
+        },
+        {
+          "id": "sh_stbd",
+          "name": "右舷高耸盾塔",
+          "deploy_time": 1.1,
+          "coverage_deg": 100.0,
+          "can_rotate": false,
+          "rotate_range_deg": 0.0,
+          "turn_rate_deg": 0.0,
+          "local_offset": [
+            -10,
+            14
+          ],
+          "radius": 112.0,
+          "default_angle_deg": 115.0
+        }
+      ],
+      "subsystems": [
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "炼钢塔阵列雷达",
+          "hp": 560.0,
+          "local_pos": [
+            40,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "三塔盾核",
+          "hp": 900.0,
+          "local_pos": [
+            -20,
+            0
+          ]
+        },
+        {
+          "id": "pd_core",
+          "type": "pd",
+          "name": "近防火控",
+          "hp": 420.0,
+          "local_pos": [
+            -50,
+            0
+          ]
+        }
+      ],
+      "system_slots": [
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -20,
+            0
+          ],
+          "default_system": "shield_builtin_leviathan"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "雷达/情报槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            40,
+            0
+          ],
+          "default_system": "radar_heavy"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "火控槽",
+          "allowed_system_types": [
+            "fire_control",
+            "flux_vent",
+            "propulsion"
+          ],
+          "builtin": false,
+          "local_pos": [
+            0,
+            0
+          ],
+          "default_system": "fc_ballistic"
+        },
+        {
+          "id": "sys_tactical_2",
+          "name": "排热槽",
+          "allowed_system_types": [
+            "fire_control",
+            "flux_vent",
+            "propulsion"
+          ],
+          "builtin": false,
+          "local_pos": [
+            -50,
+            0
+          ],
+          "default_system": "vent_cryo_manifold"
+        }
+      ],
+      "ops_rooms": [
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 3,
+          "default_system": "radar_heavy"
+        }
+      ],
+      "weapon_mounts": [
+        {
+          "id": "m_cap_l",
+          "name": "左首超大型主炮",
+          "slot_size": "capital",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            32,
+            -14
+          ],
+          "mount_angle_deg": -20.0,
+          "arc_deg": 60.0,
+          "default_weapon": "capital_siege_railgun",
+          "default_group": 1
+        },
+        {
+          "id": "m_cap_r",
+          "name": "右首超大型主炮",
+          "slot_size": "capital",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            32,
+            14
+          ],
+          "mount_angle_deg": 20.0,
+          "arc_deg": 60.0,
+          "default_weapon": "capital_siege_railgun",
+          "default_group": 1
+        },
+        {
+          "id": "m_big_l",
+          "name": "左舷大型炮廊",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -30,
+            -32
+          ],
+          "mount_angle_deg": -90.0,
+          "arc_deg": 150.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 2
+        },
+        {
+          "id": "m_big_r",
+          "name": "右舷大型炮廊",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -30,
+            32
+          ],
+          "mount_angle_deg": 90.0,
+          "arc_deg": 150.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 2
+        },
+        {
+          "id": "m_mid_l1",
+          "name": "左舷前中炮",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            -20
+          ],
+          "mount_angle_deg": -80.0,
+          "arc_deg": 140.0,
+          "default_weapon": "he_cannon",
+          "default_group": 3
+        },
+        {
+          "id": "m_mid_r1",
+          "name": "右舷前中炮",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            20
+          ],
+          "mount_angle_deg": 80.0,
+          "arc_deg": 140.0,
+          "default_weapon": "he_cannon",
+          "default_group": 3
+        },
+        {
+          "id": "m_mid_l2",
+          "name": "左舷后中炮",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -60,
+            -36
+          ],
+          "mount_angle_deg": -110.0,
+          "arc_deg": 140.0,
+          "default_weapon": "he_cannon",
+          "default_group": 3
+        },
+        {
+          "id": "m_mid_r2",
+          "name": "右舷后中炮",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "missile"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -60,
+            36
+          ],
+          "mount_angle_deg": 110.0,
+          "arc_deg": 140.0,
+          "default_weapon": "he_cannon",
+          "default_group": 3
+        },
+        {
+          "id": "m_pd_l",
+          "name": "左尾近防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            -78,
+            -22
+          ],
+          "mount_angle_deg": -135.0,
+          "arc_deg": 210.0,
+          "default_weapon": "pd_flak",
+          "default_group": 4
+        },
+        {
+          "id": "m_pd_r",
+          "name": "右尾近防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": true,
+          "local_pos": [
+            -78,
+            18
+          ],
+          "mount_angle_deg": 135.0,
+          "arc_deg": 210.0,
+          "default_weapon": "pd_flak",
+          "default_group": 4
+        }
+      ]
+    },
+    "aegis_egret": {
+      "id": "aegis_egret",
+      "name": "白鹭级",
+      "faction": "aegis",
+      "can_strafe": true,
+      "ram_damage_mult": 1.0,
+      "ram_self_dmg_mult": 1.0,
+      "ai_tactic": "standard",
+      "ship_class": "small",
+      "role": "防空反导护航舰",
+      "max_manual_energy_ratio": 0.4,
+      "base_power_score": 7,
+      "base_deployment_cost": 10,
+      "base_power": 100.0,
+      "base_weight": 96.0,
+      "total_energy": 52,
+      "max_speed": 214.0,
+      "thrust_accel": 180.0,
+      "zero_flux_speed_bonus": 45.0,
+      "turn_rate_deg": 62.0,
+      "angular_drag": 3.4,
+      "linear_drag": 0.36,
+      "optical_range": 690.0,
+      "hull_max": 2200.0,
+      "supply_max": 960.0,
+      "supply_repair_per_sec": 2.0,
+      "weapon_group_limit": 2,
+      "default_manual_group": 1,
+      "manual_slot_limit": 1,
+      "flux_max": 1150.0,
+      "flux_decay": 115.0,
+      "shield_efficiency": 0.65,
+      "shield_upkeep_per_sec": 10.0,
+      "overload_base_sec": 3.0,
+      "auto_vent_mult": 2.0,
+      "repair_rate": 24.0,
+      "mass": 96.0,
+      "radius": 23.5,
+      "hull_polygon": [
+        [
+          26.0,
+          -1.8
+        ],
+        [
+          22.1,
+          -11.9
+        ],
+        [
+          18.0,
+          -16.3
+        ],
+        [
+          14.1,
+          -18.7
+        ],
+        [
+          10.0,
+          -20.5
+        ],
+        [
+          6.1,
+          -21.4
+        ],
+        [
+          1.9,
+          -22.0
+        ],
+        [
+          -1.9,
+          -22.0
+        ],
+        [
+          -6.1,
+          -24.1
+        ],
+        [
+          -10.0,
+          -25.8
+        ],
+        [
+          -14.1,
+          -27.0
+        ],
+        [
+          -18.0,
+          -27.0
+        ],
+        [
+          -22.1,
+          -27.0
+        ],
+        [
+          -26.0,
+          -8.0
+        ],
+        [
+          -26.0,
+          8.0
+        ],
+        [
+          -22.1,
+          26.7
+        ],
+        [
+          -18.0,
+          26.7
+        ],
+        [
+          -14.1,
+          26.7
+        ],
+        [
+          -10.0,
+          25.5
+        ],
+        [
+          -6.1,
+          23.8
+        ],
+        [
+          -1.9,
+          21.7
+        ],
+        [
+          1.9,
+          21.7
+        ],
+        [
+          6.1,
+          21.4
+        ],
+        [
+          10.0,
+          20.5
+        ],
+        [
+          14.1,
+          18.7
+        ],
+        [
+          18.0,
+          16.0
+        ],
+        [
+          22.1,
+          11.6
+        ],
+        [
+          26.0,
+          1.8
+        ]
+      ],
+      "active_system": {
+        "id": "vector_surge",
+        "name": "矢量护航跃迁",
+        "desc": "0.6s 爆发 +200 航速护航补位（期间禁盾）",
+        "max_charges": 2,
+        "cooldown": 10.0,
+        "duration": 0.6,
+        "post_damp_sec": 0.6,
+        "instant_flux": 60.0,
+        "upkeep_flux": 0.0,
+        "speed_bonus": 200.0,
+        "accel_mult": 4.5,
+        "lock_shields": true
+      },
+      "armor_plates": [
+        {
+          "id": "bow_armor",
+          "name": "圆盘前缘甲",
+          "hp": 600.0,
+          "base_thickness": 6.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 0.0,
+          "arc_deg": 100.0,
+          "radius_offset": 3.8
+        },
+        {
+          "id": "port_armor",
+          "name": "左翼稳定甲",
+          "hp": 500.0,
+          "base_thickness": 5.0,
+          "default_material": "alloy_light",
+          "center_angle_deg": -102.0,
+          "arc_deg": 96.0,
+          "radius_offset": 3.6
+        },
+        {
+          "id": "stbd_armor",
+          "name": "右翼稳定甲",
+          "hp": 500.0,
+          "base_thickness": 5.0,
+          "default_material": "alloy_light",
+          "center_angle_deg": 102.0,
+          "arc_deg": 96.0,
+          "radius_offset": 3.6
+        }
+      ],
+      "engines": [
+        {
+          "id": "eng_l",
+          "name": "左离子尾推",
+          "hp": 110.0,
+          "local_pos": [
+            -24.0,
+            -5.8
+          ],
+          "hit_radius": 7.5
+        },
+        {
+          "id": "eng_r",
+          "name": "右离子尾推",
+          "hp": 110.0,
+          "local_pos": [
+            -24.0,
+            5.5
+          ],
+          "hit_radius": 7.5
+        }
+      ],
+      "shields": [
+        {
+          "id": "sh_main",
+          "name": "广角可转弧盾",
+          "deploy_time": 0.4,
+          "coverage_deg": 170.0,
+          "can_rotate": true,
+          "rotate_range_deg": 360.0,
+          "turn_rate_deg": 220.0,
+          "local_offset": [
+            0,
+            0
+          ],
+          "radius": 44.0,
+          "default_angle_deg": 0.0
+        }
+      ],
+      "subsystems": [
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "圆盘预警雷达",
+          "hp": 140.0,
+          "local_pos": [
+            4,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "广角盾核",
+          "hp": 170.0,
+          "local_pos": [
+            -8,
+            0
+          ]
+        }
+      ],
+      "system_slots": [
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -8,
+            0
+          ],
+          "default_system": "shield_builtin_egret"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "雷达/情报槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            4,
+            0
+          ],
+          "default_system": "radar_light"
+        }
+      ],
+      "ops_rooms": [
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 1,
+          "default_system": "radar_light"
+        }
+      ],
+      "weapon_mounts": [
+        {
+          "id": "m_rim_fl",
+          "name": "左前环形点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            12,
+            -12
+          ],
+          "mount_angle_deg": -45.0,
+          "arc_deg": 300.0,
+          "default_weapon": "laser_point",
+          "default_group": 1
+        },
+        {
+          "id": "m_rim_fr",
+          "name": "右前环形点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            12,
+            12
+          ],
+          "mount_angle_deg": 45.0,
+          "arc_deg": 300.0,
+          "default_weapon": "laser_point",
+          "default_group": 1
+        },
+        {
+          "id": "m_rim_al",
+          "name": "左后环形点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -12,
+            -16
+          ],
+          "mount_angle_deg": -135.0,
+          "arc_deg": 300.0,
+          "default_weapon": "pd_flak",
+          "default_group": 2
+        },
+        {
+          "id": "m_rim_ar",
+          "name": "右后环形点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -12,
+            16
+          ],
+          "mount_angle_deg": 135.0,
+          "arc_deg": 300.0,
+          "default_weapon": "pd_flak",
+          "default_group": 2
+        }
+      ]
+    },
+    "aegis_spectre": {
+      "id": "aegis_spectre",
+      "name": "幽影级",
+      "faction": "aegis",
+      "can_strafe": true,
+      "ram_damage_mult": 1.0,
+      "ram_self_dmg_mult": 1.0,
+      "ai_tactic": "standard",
+      "ship_class": "small",
+      "role": "隐身电子战特勤艇",
+      "max_manual_energy_ratio": 0.4,
+      "base_power_score": 7,
+      "base_deployment_cost": 10,
+      "base_power": 104.0,
+      "base_weight": 82.0,
+      "total_energy": 54,
+      "max_speed": 236.0,
+      "thrust_accel": 205.0,
+      "zero_flux_speed_bonus": 50.0,
+      "turn_rate_deg": 66.0,
+      "angular_drag": 3.5,
+      "linear_drag": 0.36,
+      "optical_range": 671.0,
+      "hull_max": 1850.0,
+      "supply_max": 900.0,
+      "supply_repair_per_sec": 2.0,
+      "weapon_group_limit": 2,
+      "default_manual_group": 1,
+      "manual_slot_limit": 1,
+      "flux_max": 1050.0,
+      "flux_decay": 120.0,
+      "shield_efficiency": 0.7,
+      "shield_upkeep_per_sec": 9.0,
+      "overload_base_sec": 3.0,
+      "auto_vent_mult": 2.0,
+      "repair_rate": 24.0,
+      "mass": 82.0,
+      "radius": 24.9,
+      "hull_polygon": [
+        [
+          29.0,
+          0.0
+        ],
+        [
+          24.6,
+          -1.9
+        ],
+        [
+          20.2,
+          -3.5
+        ],
+        [
+          15.5,
+          -5.0
+        ],
+        [
+          11.1,
+          -6.0
+        ],
+        [
+          6.7,
+          -8.5
+        ],
+        [
+          2.4,
+          -12.3
+        ],
+        [
+          -2.4,
+          -15.1
+        ],
+        [
+          -6.7,
+          -15.7
+        ],
+        [
+          -11.1,
+          -18.9
+        ],
+        [
+          -15.5,
+          -9.4
+        ],
+        [
+          -20.2,
+          -7.2
+        ],
+        [
+          -24.6,
+          -6.3
+        ],
+        [
+          -29.0,
+          -5.3
+        ],
+        [
+          -29.0,
+          5.3
+        ],
+        [
+          -24.6,
+          6.3
+        ],
+        [
+          -20.2,
+          7.2
+        ],
+        [
+          -15.5,
+          9.4
+        ],
+        [
+          -11.1,
+          18.9
+        ],
+        [
+          -6.7,
+          15.7
+        ],
+        [
+          -2.4,
+          15.1
+        ],
+        [
+          2.4,
+          12.6
+        ],
+        [
+          6.7,
+          8.5
+        ],
+        [
+          11.1,
+          6.3
+        ],
+        [
+          15.5,
+          5.0
+        ],
+        [
+          20.2,
+          3.8
+        ],
+        [
+          24.6,
+          1.9
+        ]
+      ],
+      "active_system": {
+        "id": "vector_surge",
+        "name": "隐身矢量切入",
+        "desc": "0.6s 爆发 +240 航速隐蔽切入（期间禁盾）",
+        "max_charges": 2,
+        "cooldown": 9.5,
+        "duration": 0.6,
+        "post_damp_sec": 0.6,
+        "instant_flux": 60.0,
+        "upkeep_flux": 0.0,
+        "speed_bonus": 240.0,
+        "accel_mult": 4.5,
+        "lock_shields": true
+      },
+      "armor_plates": [
+        {
+          "id": "bow_armor",
+          "name": "针形吸波前甲",
+          "hp": 450.0,
+          "base_thickness": 4.5,
+          "default_material": "alloy_light",
+          "center_angle_deg": 0.0,
+          "arc_deg": 66.0,
+          "radius_offset": 3.4
+        },
+        {
+          "id": "port_armor",
+          "name": "左翼吸波甲",
+          "hp": 350.0,
+          "base_thickness": 3.5,
+          "default_material": "alloy_light",
+          "center_angle_deg": -92.0,
+          "arc_deg": 110.0,
+          "radius_offset": 3.2
+        },
+        {
+          "id": "stbd_armor",
+          "name": "右翼吸波甲",
+          "hp": 350.0,
+          "base_thickness": 3.5,
+          "default_material": "alloy_light",
+          "center_angle_deg": 92.0,
+          "arc_deg": 110.0,
+          "radius_offset": 3.2
+        }
+      ],
+      "engines": [
+        {
+          "id": "eng_l",
+          "name": "左隐身矢量喷口",
+          "hp": 100.0,
+          "local_pos": [
+            -27.0,
+            -4.9
+          ],
+          "hit_radius": 7.0
+        },
+        {
+          "id": "eng_r",
+          "name": "右隐身矢量喷口",
+          "hp": 100.0,
+          "local_pos": [
+            -27.0,
+            4.9
+          ],
+          "hit_radius": 7.0
+        }
+      ],
+      "shields": [
+        {
+          "id": "sh_main",
+          "name": "轻量可转弧盾",
+          "deploy_time": 0.35,
+          "coverage_deg": 110.0,
+          "can_rotate": true,
+          "rotate_range_deg": 360.0,
+          "turn_rate_deg": 230.0,
+          "local_offset": [
+            0,
+            0
+          ],
+          "radius": 40.0,
+          "default_angle_deg": 0.0
+        }
+      ],
+      "subsystems": [
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "被动侦察阵列",
+          "hp": 110.0,
+          "local_pos": [
+            8,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "轻盾核",
+          "hp": 150.0,
+          "local_pos": [
+            -8,
+            0
+          ]
+        },
+        {
+          "id": "ew_core",
+          "type": "ew",
+          "name": "EMP电容核心",
+          "hp": 140.0,
+          "local_pos": [
+            -2,
+            0
+          ]
+        }
+      ],
+      "system_slots": [
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -8,
+            0
+          ],
+          "default_system": "shield_builtin_spectre"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "雷达/电子战槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            8,
+            0
+          ],
+          "default_system": "radar_light"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "隐身/电子战槽",
+          "allowed_system_types": [
+            "intel_ew",
+            "propulsion"
+          ],
+          "builtin": false,
+          "local_pos": [
+            -2,
+            0
+          ],
+          "default_system": "stealth_coating"
+        }
+      ],
+      "ops_rooms": [
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 1,
+          "default_system": "radar_light"
+        },
+        {
+          "id": "ew_1",
+          "room_type": "ew",
+          "max_level": 2,
+          "default_system": "stealth_coating"
+        }
+      ],
+      "weapon_mounts": [
+        {
+          "id": "m_fore_l",
+          "name": "左前隐藏炮台",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            8,
+            -6
+          ],
+          "mount_angle_deg": -15.0,
+          "arc_deg": 120.0,
+          "default_weapon": "emp_disruptor",
+          "default_group": 1
+        },
+        {
+          "id": "m_fore_r",
+          "name": "右前隐藏炮台",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            8,
+            6
+          ],
+          "mount_angle_deg": 15.0,
+          "arc_deg": 120.0,
+          "default_weapon": "laser_point",
+          "default_group": 1
+        }
+      ]
+    },
+    "aegis_bulwark": {
+      "id": "aegis_bulwark",
+      "name": "壁垒级",
+      "faction": "aegis",
+      "can_strafe": true,
+      "ram_damage_mult": 1.0,
+      "ram_self_dmg_mult": 1.0,
+      "ai_tactic": "standard",
+      "ship_class": "medium",
+      "role": "布雷与反冲撞控场舰",
+      "max_manual_energy_ratio": 0.4,
+      "base_power_score": 15,
+      "base_deployment_cost": 22,
+      "base_power": 270.0,
+      "base_weight": 300.0,
+      "total_energy": 112,
+      "max_speed": 128.0,
+      "thrust_accel": 96.0,
+      "zero_flux_speed_bonus": 30.0,
+      "turn_rate_deg": 30.0,
+      "angular_drag": 2.4,
+      "linear_drag": 0.27,
+      "optical_range": 690.0,
+      "hull_max": 7000.0,
+      "supply_max": 2300.0,
+      "supply_repair_per_sec": 3.2,
+      "weapon_group_limit": 3,
+      "default_manual_group": 1,
+      "manual_slot_limit": 1,
+      "flux_max": 2900.0,
+      "flux_decay": 190.0,
+      "shield_efficiency": 0.7,
+      "shield_upkeep_per_sec": 20.0,
+      "overload_base_sec": 5.0,
+      "auto_vent_mult": 2.0,
+      "repair_rate": 40.0,
+      "mass": 300.0,
+      "radius": 37.8,
+      "hull_polygon": [
+        [
+          44.0,
+          -2.7
+        ],
+        [
+          38.0,
+          -14.4
+        ],
+        [
+          32.3,
+          -16.8
+        ],
+        [
+          26.3,
+          -19.5
+        ],
+        [
+          20.6,
+          -21.8
+        ],
+        [
+          14.6,
+          -23.8
+        ],
+        [
+          8.9,
+          -17.8
+        ],
+        [
+          2.8,
+          -18.8
+        ],
+        [
+          -2.8,
+          -19.5
+        ],
+        [
+          -8.9,
+          -21.1
+        ],
+        [
+          -14.6,
+          -26.8
+        ],
+        [
+          -20.6,
+          -26.8
+        ],
+        [
+          -26.3,
+          -26.5
+        ],
+        [
+          -32.3,
+          -19.1
+        ],
+        [
+          -38.0,
+          -15.8
+        ],
+        [
+          -44.0,
+          -3.7
+        ],
+        [
+          -44.0,
+          3.7
+        ],
+        [
+          -38.0,
+          15.8
+        ],
+        [
+          -32.3,
+          19.1
+        ],
+        [
+          -26.3,
+          26.8
+        ],
+        [
+          -20.6,
+          26.8
+        ],
+        [
+          -14.6,
+          26.8
+        ],
+        [
+          -8.9,
+          21.1
+        ],
+        [
+          -2.8,
+          19.1
+        ],
+        [
+          2.8,
+          18.4
+        ],
+        [
+          8.9,
+          17.8
+        ],
+        [
+          14.6,
+          23.8
+        ],
+        [
+          20.6,
+          21.8
+        ],
+        [
+          26.3,
+          19.5
+        ],
+        [
+          32.3,
+          17.1
+        ],
+        [
+          38.0,
+          14.4
+        ],
+        [
+          44.0,
+          9.7
+        ]
+      ],
+      "active_system": {
+        "id": "damper_field",
+        "name": "壁垒稳态力场",
+        "desc": "4.0s 锁盾，全舰减伤 50%（正面截停冲撞）",
+        "max_charges": 2,
+        "cooldown": 15.0,
+        "duration": 4.0,
+        "post_damp_sec": 0.0,
+        "instant_flux": 100.0,
+        "upkeep_flux": 0.0,
+        "damage_taken_mult": 0.5,
+        "lock_shields": true
+      },
+      "armor_plates": [
+        {
+          "id": "port_bow_armor",
+          "name": "左首平头重甲",
+          "hp": 1600.0,
+          "base_thickness": 16.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": -34.0,
+          "arc_deg": 62.0,
+          "radius_offset": 5.6
+        },
+        {
+          "id": "stbd_bow_armor",
+          "name": "右首平头重甲",
+          "hp": 1600.0,
+          "base_thickness": 16.0,
+          "default_material": "heavy_steel",
+          "center_angle_deg": 34.0,
+          "arc_deg": 62.0,
+          "radius_offset": 5.6
+        },
+        {
+          "id": "port_aft_armor",
+          "name": "左后六边甲",
+          "hp": 1100.0,
+          "base_thickness": 11.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": -108.0,
+          "arc_deg": 78.0,
+          "radius_offset": 5.0
+        },
+        {
+          "id": "stbd_aft_armor",
+          "name": "右后六边甲",
+          "hp": 1100.0,
+          "base_thickness": 11.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 108.0,
+          "arc_deg": 78.0,
+          "radius_offset": 5.0
+        }
+      ],
+      "engines": [
+        {
+          "id": "eng_l",
+          "name": "左重装尾推",
+          "hp": 220.0,
+          "local_pos": [
+            -42.0,
+            -11.4
+          ],
+          "hit_radius": 9.0
+        },
+        {
+          "id": "eng_c",
+          "name": "中重装尾推",
+          "hp": 230.0,
+          "local_pos": [
+            -42.0,
+            0.0
+          ],
+          "hit_radius": 9.0
+        },
+        {
+          "id": "eng_r",
+          "name": "右重装尾推",
+          "hp": 220.0,
+          "local_pos": [
+            -42.0,
+            11.6
+          ],
+          "hit_radius": 9.0
+        }
+      ],
+      "shields": [
+        {
+          "id": "sh_main",
+          "name": "超大弧度重盾",
+          "deploy_time": 0.7,
+          "coverage_deg": 200.0,
+          "can_rotate": true,
+          "rotate_range_deg": 360.0,
+          "turn_rate_deg": 120.0,
+          "local_offset": [
+            4,
+            0
+          ],
+          "radius": 60.0,
+          "default_angle_deg": 0.0
+        }
+      ],
+      "subsystems": [
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "控场雷达",
+          "hp": 230.0,
+          "local_pos": [
+            22,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "中舱盾核穹顶",
+          "hp": 420.0,
+          "local_pos": [
+            -4,
+            0
+          ]
+        }
+      ],
+      "system_slots": [
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -4,
+            0
+          ],
+          "default_system": "shield_builtin_bulwark"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "雷达/情报槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            22,
+            0
+          ],
+          "default_system": "radar_medium"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "战术槽",
+          "allowed_system_types": [
+            "fire_control",
+            "energy_conv",
+            "flux_vent",
+            "propulsion"
+          ],
+          "builtin": false,
+          "local_pos": [
+            -24,
+            0
+          ],
+          "default_system": "vent_cryo_manifold"
+        }
+      ],
+      "ops_rooms": [
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 2,
+          "default_system": "radar_medium"
+        }
+      ],
+      "weapon_mounts": [
+        {
+          "id": "m_shoulder_l",
+          "name": "左肩特种槽",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            10,
+            -14
+          ],
+          "mount_angle_deg": -30.0,
+          "arc_deg": 150.0,
+          "default_weapon": "special_shockwave",
+          "default_group": 1
+        },
+        {
+          "id": "m_shoulder_r",
+          "name": "右肩特种槽",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            10,
+            14
+          ],
+          "mount_angle_deg": 30.0,
+          "arc_deg": 150.0,
+          "default_weapon": "special_minelayer",
+          "default_group": 1
+        },
+        {
+          "id": "m_aft_l",
+          "name": "左后点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -25,
+            -18
+          ],
+          "mount_angle_deg": -120.0,
+          "arc_deg": 200.0,
+          "default_weapon": "pd_flak",
+          "default_group": 2
+        },
+        {
+          "id": "m_aft_r",
+          "name": "右后点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -25,
+            18
+          ],
+          "mount_angle_deg": 120.0,
+          "arc_deg": 200.0,
+          "default_weapon": "pd_flak",
+          "default_group": 2
+        }
+      ]
+    },
+    "aegis_arbiter": {
+      "id": "aegis_arbiter",
+      "name": "裁决级",
+      "faction": "aegis",
+      "can_strafe": true,
+      "ram_damage_mult": 1.0,
+      "ram_self_dmg_mult": 1.0,
+      "ai_tactic": "standard",
+      "ship_class": "large",
+      "role": "高速长矛穿甲战列巡洋舰",
+      "max_manual_energy_ratio": 0.4,
+      "base_power_score": 22,
+      "base_deployment_cost": 40,
+      "base_power": 640.0,
+      "base_weight": 520.0,
+      "total_energy": 180,
+      "max_speed": 112.0,
+      "thrust_accel": 74.0,
+      "zero_flux_speed_bonus": 30.0,
+      "turn_rate_deg": 17.0,
+      "angular_drag": 1.8,
+      "linear_drag": 0.2,
+      "optical_range": 720.0,
+      "hull_max": 12500.0,
+      "supply_max": 4000.0,
+      "supply_repair_per_sec": 4.6,
+      "weapon_group_limit": 4,
+      "default_manual_group": 1,
+      "manual_slot_limit": 2,
+      "flux_max": 5600.0,
+      "flux_decay": 290.0,
+      "shield_efficiency": 0.75,
+      "shield_upkeep_per_sec": 26.0,
+      "overload_base_sec": 6.5,
+      "auto_vent_mult": 2.0,
+      "repair_rate": 55.0,
+      "mass": 520.0,
+      "radius": 67.1,
+      "hull_polygon": [
+        [
+          78.0,
+          -4.3
+        ],
+        [
+          69.0,
+          -7.4
+        ],
+        [
+          59.6,
+          -8.9
+        ],
+        [
+          50.6,
+          -10.4
+        ],
+        [
+          41.2,
+          -11.9
+        ],
+        [
+          32.1,
+          -13.4
+        ],
+        [
+          23.1,
+          -14.9
+        ],
+        [
+          13.7,
+          -16.4
+        ],
+        [
+          4.7,
+          -18.0
+        ],
+        [
+          -4.7,
+          -10.8
+        ],
+        [
+          -13.7,
+          -11.9
+        ],
+        [
+          -23.1,
+          -12.7
+        ],
+        [
+          -32.1,
+          -9.3
+        ],
+        [
+          -41.2,
+          -18.3
+        ],
+        [
+          -50.6,
+          -22.5
+        ],
+        [
+          -59.6,
+          -21.7
+        ],
+        [
+          -69.0,
+          -15.7
+        ],
+        [
+          -78.0,
+          -14.9
+        ],
+        [
+          -78.0,
+          15.3
+        ],
+        [
+          -69.0,
+          16.1
+        ],
+        [
+          -59.6,
+          22.1
+        ],
+        [
+          -50.6,
+          22.5
+        ],
+        [
+          -41.2,
+          18.7
+        ],
+        [
+          -32.1,
+          9.6
+        ],
+        [
+          -23.1,
+          13.0
+        ],
+        [
+          -13.7,
+          12.3
+        ],
+        [
+          -4.7,
+          10.8
+        ],
+        [
+          4.7,
+          18.3
+        ],
+        [
+          13.7,
+          16.8
+        ],
+        [
+          23.1,
+          15.3
+        ],
+        [
+          32.1,
+          14.2
+        ],
+        [
+          41.2,
+          12.7
+        ],
+        [
+          50.6,
+          11.2
+        ],
+        [
+          59.6,
+          9.6
+        ],
+        [
+          69.0,
+          7.8
+        ],
+        [
+          78.0,
+          4.7
+        ]
+      ],
+      "active_system": {
+        "id": "vector_surge",
+        "name": "长矛矢量冲刺",
+        "desc": "0.6s 爆发 +170 航速抢占狙击位（期间禁盾）",
+        "max_charges": 2,
+        "cooldown": 12.0,
+        "duration": 0.6,
+        "post_damp_sec": 0.6,
+        "instant_flux": 60.0,
+        "upkeep_flux": 0.0,
+        "speed_bonus": 170.0,
+        "accel_mult": 4.5,
+        "lock_shields": true
+      },
+      "armor_plates": [
+        {
+          "id": "bow_armor",
+          "name": "箭头长矛前甲",
+          "hp": 1800.0,
+          "base_thickness": 18.0,
+          "default_material": "reactive_reflective",
+          "center_angle_deg": 0.0,
+          "arc_deg": 28.0,
+          "radius_offset": 6.0
+        },
+        {
+          "id": "port_fore_armor",
+          "name": "左前翼流线甲",
+          "hp": 1200.0,
+          "base_thickness": 12.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": -42.0,
+          "arc_deg": 50.0,
+          "radius_offset": 5.4
+        },
+        {
+          "id": "stbd_fore_armor",
+          "name": "右前翼流线甲",
+          "hp": 1200.0,
+          "base_thickness": 12.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 42.0,
+          "arc_deg": 50.0,
+          "radius_offset": 5.4
+        },
+        {
+          "id": "port_aft_armor",
+          "name": "左后舷流线甲",
+          "hp": 1300.0,
+          "base_thickness": 13.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": -116.0,
+          "arc_deg": 86.0,
+          "radius_offset": 5.6
+        },
+        {
+          "id": "stbd_aft_armor",
+          "name": "右后舷流线甲",
+          "hp": 1300.0,
+          "base_thickness": 13.0,
+          "default_material": "composite_standard",
+          "center_angle_deg": 116.0,
+          "arc_deg": 86.0,
+          "radius_offset": 5.6
+        }
+      ],
+      "engines": [
+        {
+          "id": "eng_1",
+          "name": "左外矢量主推",
+          "hp": 240.0,
+          "local_pos": [
+            -75.0,
+            -12.7
+          ],
+          "hit_radius": 9.0
+        },
+        {
+          "id": "eng_2",
+          "name": "左内矢量主推",
+          "hp": 240.0,
+          "local_pos": [
+            -75.0,
+            -5.7
+          ],
+          "hit_radius": 9.0
+        },
+        {
+          "id": "eng_3",
+          "name": "右内矢量主推",
+          "hp": 240.0,
+          "local_pos": [
+            -75.0,
+            6.2
+          ],
+          "hit_radius": 9.0
+        },
+        {
+          "id": "eng_4",
+          "name": "右外矢量主推",
+          "hp": 240.0,
+          "local_pos": [
+            -75.0,
+            13.0
+          ],
+          "hit_radius": 9.0
+        }
+      ],
+      "shields": [
+        {
+          "id": "sh_main",
+          "name": "精锐高速前盾",
+          "deploy_time": 0.8,
+          "coverage_deg": 120.0,
+          "can_rotate": true,
+          "rotate_range_deg": 200.0,
+          "turn_rate_deg": 140.0,
+          "local_offset": [
+            20,
+            0
+          ],
+          "radius": 84.0,
+          "default_angle_deg": 0.0
+        }
+      ],
+      "subsystems": [
+        {
+          "id": "radar",
+          "type": "radar",
+          "name": "狙击测距雷达",
+          "hp": 380.0,
+          "local_pos": [
+            40,
+            0
+          ]
+        },
+        {
+          "id": "shield_gen",
+          "type": "shield_gen",
+          "name": "前盾核",
+          "hp": 600.0,
+          "local_pos": [
+            -10,
+            0
+          ]
+        }
+      ],
+      "system_slots": [
+        {
+          "id": "sys_shield",
+          "name": "护盾系统槽",
+          "allowed_system_types": [
+            "shield"
+          ],
+          "builtin": true,
+          "local_pos": [
+            -10,
+            0
+          ],
+          "default_system": "shield_builtin_arbiter"
+        },
+        {
+          "id": "sys_intel_1",
+          "name": "雷达/情报槽",
+          "allowed_system_types": [
+            "radar",
+            "intel_ew"
+          ],
+          "builtin": false,
+          "local_pos": [
+            40,
+            0
+          ],
+          "default_system": "radar_medium"
+        },
+        {
+          "id": "sys_tactical_1",
+          "name": "火控槽",
+          "allowed_system_types": [
+            "fire_control",
+            "energy_conv",
+            "flux_vent",
+            "propulsion"
+          ],
+          "builtin": false,
+          "local_pos": [
+            10,
+            0
+          ],
+          "default_system": "fc_ballistic"
+        }
+      ],
+      "ops_rooms": [
+        {
+          "id": "intel_1",
+          "room_type": "intel",
+          "max_level": 2,
+          "default_system": "radar_medium"
+        }
+      ],
+      "weapon_mounts": [
+        {
+          "id": "m_spear_l",
+          "name": "左前大型轨炮座",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            35,
+            -9
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 40.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 1
+        },
+        {
+          "id": "m_spear_r",
+          "name": "右前大型轨炮座",
+          "slot_size": "large",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            35,
+            9
+          ],
+          "mount_angle_deg": 0.0,
+          "arc_deg": 40.0,
+          "default_weapon": "heavy_manual_ap",
+          "default_group": 1
+        },
+        {
+          "id": "m_flank_l",
+          "name": "左舷中型炮座",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            -9
+          ],
+          "mount_angle_deg": -60.0,
+          "arc_deg": 140.0,
+          "default_weapon": "ap_railgun",
+          "default_group": 2
+        },
+        {
+          "id": "m_flank_r",
+          "name": "右舷中型炮座",
+          "slot_size": "medium",
+          "allowed_slot_types": [
+            "ballistic",
+            "energy",
+            "missile",
+            "special"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            0,
+            9
+          ],
+          "mount_angle_deg": 60.0,
+          "arc_deg": 140.0,
+          "default_weapon": "ap_railgun",
+          "default_group": 2
+        },
+        {
+          "id": "m_rear_l",
+          "name": "左尾点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -50,
+            -17
+          ],
+          "mount_angle_deg": -130.0,
+          "arc_deg": 200.0,
+          "default_weapon": "pd_flak",
+          "default_group": 3
+        },
+        {
+          "id": "m_rear_r",
+          "name": "右尾点防",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "manual": false,
+          "builtin": false,
+          "local_pos": [
+            -50,
+            17
+          ],
+          "mount_angle_deg": 130.0,
+          "arc_deg": 200.0,
+          "default_weapon": "pd_flak",
+          "default_group": 3
+        }
       ]
     }
   }

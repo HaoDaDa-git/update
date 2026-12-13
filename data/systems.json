@@ -70,6 +70,26 @@
       "power_score": 0,
       "desc": "棱镜级内置前向超窄高能效可转向护盾（0.60 盾效）"
     },
+    "shield_builtin_sledgehead": {
+      "id": "shield_builtin_sledgehead",
+      "name": "破阵极窄前向固定盾",
+      "short_name": "撞盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "爆槌级内置极窄前向固定古早护盾（冲锋抗伤，不可转向）"
+    },
+    "shield_builtin_ironrib": {
+      "id": "shield_builtin_ironrib",
+      "name": "前后双塔固定铁架盾",
+      "short_name": "双固盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "铁肋级内置前后双联固定铁架护盾（保护船首尾，双舷靠厚甲硬扛）"
+    },
     "radar_light": {
       "id": "radar_light",
       "name": "轻型侦察雷达",
@@ -205,6 +225,66 @@
       "vent_mult_bonus": 0.45,
       "power_score": 2,
       "desc": "主动/自动排放散热倍率 +0.45（如 2.0x → 2.45x）"
+    },
+    "shield_builtin_blacksail": {
+      "id": "shield_builtin_blacksail",
+      "name": "三塔古早固定盾阵",
+      "short_name": "三固盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "黑帆级内置前/左/右三向固定铁架护盾塔（不可转向）"
+    },
+    "shield_builtin_leviathan": {
+      "id": "shield_builtin_leviathan",
+      "name": "骸鲸高耸固定盾塔",
+      "short_name": "鲸盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "骸鲸级内置三座高耸固定铁架护盾塔（不可转向）"
+    },
+    "shield_builtin_egret": {
+      "id": "shield_builtin_egret",
+      "name": "广角全向弧盾",
+      "short_name": "广角盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "白鹭级内置广角可转向防空弧盾"
+    },
+    "shield_builtin_spectre": {
+      "id": "shield_builtin_spectre",
+      "name": "轻量隐身弧盾",
+      "short_name": "轻盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "幽影级内置轻量可转向弧盾"
+    },
+    "shield_builtin_bulwark": {
+      "id": "shield_builtin_bulwark",
+      "name": "超大弧度重型盾",
+      "short_name": "壁垒盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "壁垒级内置超大弧度重型可转向护盾"
+    },
+    "shield_builtin_arbiter": {
+      "id": "shield_builtin_arbiter",
+      "name": "精锐高速前盾",
+      "short_name": "锋盾",
+      "system_type": "shield",
+      "builtin_only": true,
+      "energy_cost": 0,
+      "power_score": 0,
+      "desc": "裁决级内置精锐高速可转向前盾"
     }
   }
 }
