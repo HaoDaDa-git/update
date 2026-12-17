@@ -60,6 +60,32 @@
       "short_name": "解析",
       "system_type": "intel_ew"
     },
+    "prop_afterburner_direct": {
+      "desc": "前向推进倍率 +0.18，倒车与横移倍率各 -0.10，强化突击冲锋",
+      "energy_cost": 8.0,
+      "engine_backward_ratio_add": -0.1,
+      "engine_forward_ratio_add": 0.18,
+      "engine_strafe_ratio_add": -0.1,
+      "id": "prop_afterburner_direct",
+      "name": "直喷加力喷管",
+      "power_score": 2.0,
+      "propulsion_power_mult": 1.12,
+      "short_name": "加力",
+      "system_type": "propulsion"
+    },
+    "prop_omni_nozzle": {
+      "desc": "横移与倒车推力比例提升（横移+0.25/保底0.35，倒车+0.15），强化侧移与阻尼稳定",
+      "energy_cost": 8.0,
+      "engine_backward_ratio_add": 0.15,
+      "engine_lateral_drag_mult": 1.15,
+      "engine_strafe_ratio_add": 0.25,
+      "engine_strafe_ratio_min": 0.35,
+      "id": "prop_omni_nozzle",
+      "name": "全向矢量喷口组件",
+      "power_score": 2.0,
+      "short_name": "全向",
+      "system_type": "propulsion"
+    },
     "prop_vector_drive": {
       "desc": "战舰总动力 +18%，提升推重比与综合机动",
       "energy_cost": 9.0,

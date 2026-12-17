@@ -3452,6 +3452,225 @@
       ],
       "zero_flux_speed_bonus": 50.0
     },
+    "aegis_valkyrie": {
+      "active_system": {
+        "accel_mult": 7.0,
+        "cooldown": 5.0,
+        "desc": "0.32s 微距全向矢量闪避 +260 航速（多充能，不锁盾）",
+        "duration": 0.32,
+        "id": "vector_surge",
+        "instant_flux": 25.0,
+        "lock_shields": false,
+        "max_charges": 3.0,
+        "name": "微距全向闪避",
+        "post_damp_sec": 0.25,
+        "speed_bonus": 260.0,
+        "upkeep_flux": 0.0
+      },
+      "affiliation": {
+        "counts_for_fleet_score": true,
+        "initial_team": "blue",
+        "kill_score_reward": 0.0,
+        "neutral_hostility": "passive"
+      },
+      "ai_tactic": "standard",
+      "angular_drag": 5.2,
+      "armor_plates": [
+        {
+          "arc_deg": 58.0,
+          "base_thickness": 14.0,
+          "center_angle_deg": 0.0,
+          "default_material": "heavy_steel",
+          "hp": 760.0,
+          "id": "front_physical_shield",
+          "name": "正面复合实体防盾",
+          "radius_offset": 3.0,
+          "shape_mode": "hull_sector"
+        }
+      ],
+      "auto_vent_mult": 2.0,
+      "base_deployment_cost": 4.0,
+      "base_power": 52.0,
+      "base_power_score": 4.0,
+      "base_weight": 24.0,
+      "can_strafe": true,
+      "collision": {
+        "hull_polygon": [
+          [13.0, -2.0], [11.2, -3.8], [9.6, -4.3], [7.8, -4.8],
+          [6.1, -5.3], [4.3, -5.8], [2.5, -5.5], [0.9, -7.9],
+          [-0.9, -10.1], [-2.5, -10.6], [-4.3, -10.6], [-6.1, -7.9],
+          [-7.8, -6.0], [-9.6, -7.1], [-11.2, -7.1], [-13.0, -3.2],
+          [-13.0, 2.5], [-11.2, 6.3], [-9.6, 6.3], [-7.8, 8.3],
+          [-6.1, 9.7], [-4.3, 10.4], [-2.5, 10.4], [-0.9, 10.1],
+          [0.9, 8.8], [2.5, 8.8], [4.3, 5.2], [6.1, 4.7],
+          [7.8, 4.2], [9.6, 3.5], [11.2, 3.2], [13.0, 1.2]
+        ],
+        "jam_radius": 0.0,
+        "radius": 11.2,
+        "shape_type": "polygon"
+      },
+      "combat_flags": {
+        "attackable": true,
+        "blocks_beams": true,
+        "blocks_movement": true,
+        "blocks_projectiles": true,
+        "blocks_sight": false,
+        "can_be_locked_by_player": true,
+        "can_be_targeted_by_auto_weapon": true,
+        "destructible_components_only": false,
+        "has_health": true,
+        "on_destroy": "respawn",
+        "rebuild_blocks_capture": false,
+        "respawn_time_sec": 3.0
+      },
+      "default_manual_group": 1.0,
+      "engine_profile": {
+        "backward_ratio": 1.0,
+        "forward_ratio": 1.0,
+        "lateral_drift_drag": 2.4,
+        "strafe_ratio": 1.0
+      },
+      "engines": [
+        {
+          "hit_radius": 4.0,
+          "hp": 70.0,
+          "id": "eng_l",
+          "local_pos": [-12.5, -2.3],
+          "name": "左全向微推",
+          "nozzle_angle_deg": 180.0,
+          "thrust_weight": 1.0
+        },
+        {
+          "hit_radius": 4.0,
+          "hp": 70.0,
+          "id": "eng_r",
+          "local_pos": [-12.5, 1.7],
+          "name": "右全向微推",
+          "nozzle_angle_deg": 180.0,
+          "thrust_weight": 1.0
+        }
+      ],
+      "faction": "aegis",
+      "flux_decay": 115.0,
+      "flux_max": 720.0,
+      "hull_max": 480.0,
+      "hull_polygon": [
+        [13.0, -2.0], [11.2, -3.8], [9.6, -4.3], [7.8, -4.8],
+        [6.1, -5.3], [4.3, -5.8], [2.5, -5.5], [0.9, -7.9],
+        [-0.9, -10.1], [-2.5, -10.6], [-4.3, -10.6], [-6.1, -7.9],
+        [-7.8, -6.0], [-9.6, -7.1], [-11.2, -7.1], [-13.0, -3.2],
+        [-13.0, 2.5], [-11.2, 6.3], [-9.6, 6.3], [-7.8, 8.3],
+        [-6.1, 9.7], [-4.3, 10.4], [-2.5, 10.4], [-0.9, 10.1],
+        [0.9, 8.8], [2.5, 8.8], [4.3, 5.2], [6.1, 4.7],
+        [7.8, 4.2], [9.6, 3.5], [11.2, 3.2], [13.0, 1.2]
+      ],
+      "id": "aegis_valkyrie",
+      "linear_drag": 0.42,
+      "manual_slot_limit": 1.0,
+      "mass": 24.0,
+      "max_manual_energy_ratio": 0.4,
+      "max_speed": 320.0,
+      "mobility": {
+        "can_rotate": true,
+        "can_strafe": true,
+        "is_immobile": false,
+        "mass": 24.0,
+        "max_speed": 320.0,
+        "passive_spin_deg_per_sec": 0.0,
+        "thrust_accel": 460.0,
+        "turn_rate_deg": 210.0
+      },
+      "name": "女武神级",
+      "ops_rooms": [
+        {
+          "default_system": "radar_light",
+          "id": "intel_1",
+          "max_level": 1.0,
+          "room_type": "intel"
+        }
+      ],
+      "optical_range": 460.0,
+      "overload_base_sec": 2.4,
+      "playable_ship": true,
+      "plume_defaults": {
+        "template_ref": "plume_aegis_ion",
+        "width_px": 5.5
+      },
+      "radius": 11.2,
+      "ram_damage_mult": 1.0,
+      "ram_self_dmg_mult": 1.0,
+      "repair_rate": 16.0,
+      "role": "全向盾刃战术机甲",
+      "schema_version": 2.0,
+      "shield_efficiency": 1.0,
+      "shield_upkeep_per_sec": 0.0,
+      "shields": [],
+      "ship_class": "tiny",
+      "subsystems": [
+        {
+          "hp": 90.0,
+          "id": "radar",
+          "local_pos": [2.0, 0.0],
+          "name": "近距战术观瞄",
+          "type": "radar"
+        }
+      ],
+      "supply_max": 520.0,
+      "supply_repair_per_sec": 2.0,
+      "system_slots": [
+        {
+          "default_system": "radar_light",
+          "id": "sys_intel_1",
+          "local_pos": [2.0, 0.0],
+          "name": "雷达/情报槽",
+          "template_ref": "sslot_tpl_2"
+        }
+      ],
+      "thrust_accel": 460.0,
+      "total_energy": 28.0,
+      "turn_rate_deg": 210.0,
+      "unit_kind": "ship",
+      "visual": {
+        "draw_rect": [-13.0, -10.55, 26.0, 21.1],
+        "fallback_shape": "polygon",
+        "neutral_color": "#b4d0ec",
+        "sprite_path": "res://assets/sprites/ships/aegis_valkyrie.png",
+        "sprite_rotation_deg": 0.0,
+        "tint_by_team": true
+      },
+      "weapon_group_limit": 2.0,
+      "weapon_mounts": [
+        {
+          "allowed_categories": ["all"],
+          "allowed_slot_types": ["energy"],
+          "arc_deg": 120.0,
+          "builtin": true,
+          "default_group": 1.0,
+          "default_weapon": "melee_plasma_saber",
+          "fixed": false,
+          "id": "m_saber",
+          "local_pos": [3.9, 7.8],
+          "mount_angle_deg": 0.0,
+          "name": "右舷光刃荚舱(内置)",
+          "slot_size": "small"
+        },
+        {
+          "allowed_categories": ["all"],
+          "allowed_slot_types": ["energy", "ballistic"],
+          "arc_deg": 110.0,
+          "builtin": false,
+          "default_group": 2.0,
+          "default_weapon": "laser_point",
+          "fixed": false,
+          "id": "m_rifle",
+          "local_pos": [10.7, -0.3],
+          "mount_angle_deg": 0.0,
+          "name": "机首轻型射束槽",
+          "slot_size": "small"
+        }
+      ],
+      "zero_flux_speed_bonus": 60.0
+    },
     "asteroid": {
       "affiliation": {
         "counts_for_fleet_score": false,
@@ -8579,6 +8798,213 @@
         }
       ],
       "zero_flux_speed_bonus": 55.0
+    },
+    "pirate_stinger": {
+      "active_system": {
+        "accel_mult": 6.5,
+        "cooldown": 8.0,
+        "desc": "0.75s 紧急加力脱离 +300 航速（单向高速掠袭）",
+        "duration": 0.75,
+        "id": "vector_surge",
+        "instant_flux": 35.0,
+        "lock_shields": true,
+        "max_charges": 2.0,
+        "name": "紧急加力脱离",
+        "post_damp_sec": 0.45,
+        "speed_bonus": 300.0,
+        "upkeep_flux": 0.0
+      },
+      "affiliation": {
+        "counts_for_fleet_score": true,
+        "initial_team": "blue",
+        "kill_score_reward": 0.0,
+        "neutral_hostility": "passive"
+      },
+      "ai_tactic": "hit_and_run",
+      "angular_drag": 4.4,
+      "armor_plates": [],
+      "auto_vent_mult": 2.0,
+      "base_deployment_cost": 4.0,
+      "base_power": 50.0,
+      "base_power_score": 4.0,
+      "base_weight": 20.0,
+      "can_strafe": false,
+      "collision": {
+        "hull_polygon": [
+          [12.5, -1.2], [10.8, -2.8], [9.2, -3.1], [7.5, -3.7],
+          [5.9, -4.3], [4.2, -4.2], [2.4, -8.7], [0.9, -8.9],
+          [-0.9, -10.0], [-2.4, -10.1], [-4.2, -13.0], [-5.9, -13.0],
+          [-7.5, -13.0], [-9.2, -12.5], [-10.8, -7.0], [-12.5, -3.2],
+          [-12.5, 3.1], [-10.8, 7.0], [-9.2, 12.5], [-7.5, 13.0],
+          [-5.9, 13.0], [-4.2, 13.0], [-2.4, 10.3], [-0.9, 10.0],
+          [0.9, 8.9], [2.4, 8.7], [4.2, 4.2], [5.9, 4.2],
+          [7.5, 3.7], [9.2, 3.1], [10.8, 2.8], [12.5, 1.2]
+        ],
+        "jam_radius": 0.0,
+        "radius": 11.3,
+        "shape_type": "polygon"
+      },
+      "combat_flags": {
+        "attackable": true,
+        "blocks_beams": true,
+        "blocks_movement": true,
+        "blocks_projectiles": true,
+        "blocks_sight": false,
+        "can_be_locked_by_player": true,
+        "can_be_targeted_by_auto_weapon": true,
+        "destructible_components_only": false,
+        "has_health": true,
+        "on_destroy": "respawn",
+        "rebuild_blocks_capture": false,
+        "respawn_time_sec": 3.0
+      },
+      "default_manual_group": 1.0,
+      "engine_profile": {
+        "backward_ratio": 0.0,
+        "forward_ratio": 1.0,
+        "lateral_drift_drag": 0.75,
+        "strafe_ratio": 0.0
+      },
+      "engines": [
+        {
+          "hit_radius": 4.0,
+          "hp": 60.0,
+          "id": "eng_l",
+          "local_pos": [-11.8, -2.3],
+          "name": "左超大加力喷口",
+          "nozzle_angle_deg": 180.0,
+          "thrust_weight": 1.0
+        },
+        {
+          "hit_radius": 4.0,
+          "hp": 60.0,
+          "id": "eng_r",
+          "local_pos": [-11.8, 2.1],
+          "name": "右超大加力喷口",
+          "nozzle_angle_deg": 180.0,
+          "thrust_weight": 1.0
+        }
+      ],
+      "faction": "corsair",
+      "flux_decay": 95.0,
+      "flux_max": 620.0,
+      "hull_max": 360.0,
+      "hull_polygon": [
+        [12.5, -1.2], [10.8, -2.8], [9.2, -3.1], [7.5, -3.7],
+        [5.9, -4.3], [4.2, -4.2], [2.4, -8.7], [0.9, -8.9],
+        [-0.9, -10.0], [-2.4, -10.1], [-4.2, -13.0], [-5.9, -13.0],
+        [-7.5, -13.0], [-9.2, -12.5], [-10.8, -7.0], [-12.5, -3.2],
+        [-12.5, 3.1], [-10.8, 7.0], [-9.2, 12.5], [-7.5, 13.0],
+        [-5.9, 13.0], [-4.2, 13.0], [-2.4, 10.3], [-0.9, 10.0],
+        [0.9, 8.9], [2.4, 8.7], [4.2, 4.2], [5.9, 4.2],
+        [7.5, 3.7], [9.2, 3.1], [10.8, 2.8], [12.5, 1.2]
+      ],
+      "id": "pirate_stinger",
+      "linear_drag": 0.28,
+      "manual_slot_limit": 1.0,
+      "mass": 20.0,
+      "max_manual_energy_ratio": 0.4,
+      "max_speed": 375.0,
+      "mobility": {
+        "can_rotate": true,
+        "can_strafe": false,
+        "is_immobile": false,
+        "mass": 20.0,
+        "max_speed": 375.0,
+        "passive_spin_deg_per_sec": 0.0,
+        "thrust_accel": 390.0,
+        "turn_rate_deg": 185.0
+      },
+      "name": "毒刺级",
+      "ops_rooms": [
+        {
+          "default_system": "radar_light",
+          "id": "intel_1",
+          "max_level": 1.0,
+          "room_type": "intel"
+        }
+      ],
+      "optical_range": 480.0,
+      "overload_base_sec": 2.6,
+      "playable_ship": true,
+      "plume_defaults": {
+        "template_ref": "plume_corsair_amber",
+        "width_px": 6.0
+      },
+      "radius": 11.3,
+      "ram_damage_mult": 1.1,
+      "ram_self_dmg_mult": 1.0,
+      "repair_rate": 14.0,
+      "role": "单向重装鱼雷轰炸机",
+      "schema_version": 2.0,
+      "shield_efficiency": 1.0,
+      "shield_upkeep_per_sec": 0.0,
+      "shields": [],
+      "ship_class": "tiny",
+      "subsystems": [
+        {
+          "hp": 80.0,
+          "id": "radar",
+          "local_pos": [2.0, 0.0],
+          "name": "掠袭预警雷达",
+          "type": "radar"
+        }
+      ],
+      "supply_max": 480.0,
+      "supply_repair_per_sec": 2.0,
+      "system_slots": [
+        {
+          "default_system": "radar_light",
+          "id": "sys_intel_1",
+          "local_pos": [2.0, 0.0],
+          "name": "雷达/情报槽",
+          "template_ref": "sslot_tpl_2"
+        }
+      ],
+      "thrust_accel": 390.0,
+      "total_energy": 26.0,
+      "turn_rate_deg": 185.0,
+      "unit_kind": "ship",
+      "visual": {
+        "draw_rect": [-12.5, -13.15, 25.0, 26.3],
+        "fallback_shape": "polygon",
+        "neutral_color": "#cc6b49",
+        "sprite_path": "res://assets/sprites/ships/pirate_stinger.png",
+        "sprite_rotation_deg": 0.0,
+        "tint_by_team": true
+      },
+      "weapon_group_limit": 2.0,
+      "weapon_mounts": [
+        {
+          "allowed_categories": ["all"],
+          "allowed_slot_types": ["missile"],
+          "arc_deg": 40.0,
+          "builtin": false,
+          "default_group": 1.0,
+          "default_weapon": "torpedo_heavy_aphe",
+          "fixed": false,
+          "id": "m_torp",
+          "local_pos": [3.8, -6.5],
+          "mount_angle_deg": 0.0,
+          "name": "翼下重型鱼雷挂架",
+          "slot_size": "small"
+        },
+        {
+          "allowed_categories": ["all"],
+          "allowed_slot_types": ["ballistic", "energy"],
+          "arc_deg": 140.0,
+          "builtin": false,
+          "default_group": 2.0,
+          "default_weapon": "pd_flak",
+          "fixed": false,
+          "id": "m_pd",
+          "local_pos": [-0.5, 9.7],
+          "mount_angle_deg": 0.0,
+          "name": "翼缘防空副炮槽",
+          "slot_size": "small"
+        }
+      ],
+      "zero_flux_speed_bonus": 70.0
     },
     "planet_fortress_alpha": {
       "active_system": {},

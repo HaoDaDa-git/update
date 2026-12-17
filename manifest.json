@@ -1,7 +1,7 @@
 {
-  "patch_version": 4,
+  "patch_version": 5,
   "min_app_version": "2.3.0",
-  "notes": "单位与武装编辑器全量实装及三批次优化：统一武器尺寸前缀与四色规范、动态武器参数与试射沙盒护盾开关、系统/主动技能/基础属性完整编辑与最新数值配置",
+  "notes": "舰船操控与推进系统全量实装：五档体型与方向引擎极坐标包络图、反应堆武器并发供电与自动断电顶替、四级舰船差异化操控与弱点偏移锁定、微型机女武神/毒刺及近战扫掠光刃与破甲高爆鱼雷",
   "files": [
     {
       "path": "data/combat_rules.json",
@@ -12,14 +12,14 @@
     {
       "path": "data/weapons.json",
       "kind": "data",
-      "size": 21429,
-      "sha256": "381682b029252e153d2171697f52281c72939a2056b09c9a950f822b04d23103"
+      "size": 23807,
+      "sha256": "7115ba02dd3b1aadf1a4911db43541152368b2f6c7be154040fd6bfd415d3740"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
-      "size": 9188,
-      "sha256": "ffb81e48d7b9c6c8cb4ab8ad43eb27b3abb58ff237ad326e5f1c321ea772fc7f"
+      "size": 10177,
+      "sha256": "4a63bfca451dc97276b0f3dcc2f36b8b21837028746a425fc28f6fdc2bb01267"
     },
     {
       "path": "data/armors.json",
@@ -36,8 +36,8 @@
     {
       "path": "data/units.json",
       "kind": "data",
-      "size": 219765,
-      "sha256": "e87404f794600bcd878ab64e3f06557547548860ebebcca0e07b2d9cb2a01513"
+      "size": 232929,
+      "sha256": "3bf2aa5604d3936dff5ba40813ae3206741df5ba71496b91cf315f47091637d1"
     },
     {
       "path": "data/matchmaking.json",
@@ -46,10 +46,10 @@
       "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e"
     },
     {
-      "path": "pck/patch_v4.pck",
+      "path": "pck/patch_v5.pck",
       "kind": "pck",
-      "size": 2591572,
-      "sha256": "10d436824a3d3fd3e0289bfee2f0120fb83fe08065b13b2daedd49ee360d7aa3"
+      "size": 2785336,
+      "sha256": "f018fb57db71e61c1c12422076ac852f1e3ced549c996d68ab9ccab09d77097f"
     }
   ]
 }
