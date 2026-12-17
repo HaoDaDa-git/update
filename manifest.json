@@ -1,7 +1,7 @@
 {
-  "patch_version": 5,
+  "patch_version": 6,
   "min_app_version": "2.3.0",
-  "notes": "舰船操控与推进系统全量实装：五档体型与方向引擎极坐标包络图、反应堆武器并发供电与自动断电顶替、四级舰船差异化操控与弱点偏移锁定、微型机女武神/毒刺及近战扫掠光刃与破甲高爆鱼雷",
+  "notes": "修复热更新大文件下载超时(result=13)：PCK动态超时(90s+)、分片落盘实时进度、3次自动重试与jsDelivr镜像回退（含全量舰船操控与微型机内容）",
   "files": [
     {
       "path": "data/combat_rules.json",
@@ -46,10 +46,10 @@
       "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e"
     },
     {
-      "path": "pck/patch_v5.pck",
+      "path": "pck/patch_v6.pck",
       "kind": "pck",
-      "size": 2785336,
-      "sha256": "f018fb57db71e61c1c12422076ac852f1e3ced549c996d68ab9ccab09d77097f"
+      "size": 2807128,
+      "sha256": "9a223452e5da7fee890563ad38dbc910822797af41699b63b6de94e809637c1b"
     }
   ]
 }
