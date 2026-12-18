@@ -1,7 +1,7 @@
 {
-  "patch_version": 6,
+  "patch_version": 7,
   "min_app_version": "2.3.0",
-  "notes": "修复热更新大文件下载超时(result=13)：PCK动态超时(90s+)、分片落盘实时进度、3次自动重试与jsDelivr镜像回退（含全量舰船操控与微型机内容）",
+  "notes": "战斗瞄准、阻尼转向、局内手控武器组与独立炮塔追瞄准心",
   "files": [
     {
       "path": "data/combat_rules.json",
@@ -46,10 +46,10 @@
       "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e"
     },
     {
-      "path": "pck/patch_v6.pck",
+      "path": "pck/patch_v7.pck",
       "kind": "pck",
-      "size": 2807128,
-      "sha256": "9a223452e5da7fee890563ad38dbc910822797af41699b63b6de94e809637c1b"
+      "size": 2836364,
+      "sha256": "277a5946770b7fc232968c74660f2223f8349642e1fe889f3fb8d6b7f997a87b"
     }
   ]
 }
