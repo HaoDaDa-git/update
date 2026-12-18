@@ -1,13 +1,13 @@
 {
-  "patch_version": 8,
+  "patch_version": 9,
   "min_app_version": "2.3.0",
-  "notes": "转角扇区跟随船体与残影修复、武器组图形化能源/指示灯、空白区拖屏镜头与数值化EMP",
+  "notes": "微小舰船调优、隐藏武器槽、新版操作UI、大型4档/方向轮盘与小型模拟/吸附操控",
   "files": [
     {
       "path": "data/combat_rules.json",
       "kind": "data",
-      "size": 1808,
-      "sha256": "33cf6b5611235e74a87a26e96f643b5d13865bfb7290d5fc7f9a9773a7c779f3"
+      "size": 1918,
+      "sha256": "101030057b4ed265f18beeed7dc95a636ce032a2807788db1aa5b65c9f8d6b37"
     },
     {
       "path": "data/weapons.json",
@@ -46,10 +46,10 @@
       "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e"
     },
     {
-      "path": "pck/patch_v8.pck",
+      "path": "pck/patch_v9.pck",
       "kind": "pck",
-      "size": 2835356,
-      "sha256": "3b54afcd19820d2b78dbac45f2d3bb90a661e4b20586233e935e473560041f1c"
+      "size": 2842140,
+      "sha256": "74fec281890ebe10bda8bc5e89460ac0277d30257eb3ddb5614db3e8dbe86355"
     }
   ]
 }
