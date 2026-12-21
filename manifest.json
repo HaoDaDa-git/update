@@ -6,20 +6,20 @@
     {
       "path": "data/combat_rules.json",
       "kind": "data",
-      "size": 1977,
-      "sha256": "157689203c9c0aef2472b2cbe013ba2cd327d8208f4631d609f2c5c91349864e"
+      "size": 1918,
+      "sha256": "f4c8164d20a527232b19a0ccec1436b280fa629680e108ab36d5d08a727ffd3c"
     },
     {
       "path": "data/weapons.json",
       "kind": "data",
-      "size": 24663,
-      "sha256": "b51d89efc0af47ae577ef8f7a259110b0ed740c6eef4fea7146a1b9be24aca02"
+      "size": 23811,
+      "sha256": "f477518650e5673676583481849bbd6a26e429373af7262d51282b14bc9bb47c"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
-      "size": 10493,
-      "sha256": "624bb5dfb0a47c792d70018f6cf2ed2a1e5e0e3aa785a65393e0222de4ecd6b6"
+      "size": 10177,
+      "sha256": "4a63bfca451dc97276b0f3dcc2f36b8b21837028746a425fc28f6fdc2bb01267"
     },
     {
       "path": "data/armors.json",
@@ -36,8 +36,8 @@
     {
       "path": "data/units.json",
       "kind": "data",
-      "size": 243560,
-      "sha256": "118f30fc8e65330a4a2c03c57a7919e883bf9444e0da3b0d360798c193ec29cf"
+      "size": 232929,
+      "sha256": "3bf2aa5604d3936dff5ba40813ae3206741df5ba71496b91cf315f47091637d1"
     },
     {
       "path": "data/matchmaking.json",
