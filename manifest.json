@@ -1,25 +1,25 @@
 {
-  "patch_version": 9,
+  "patch_version": 10,
   "min_app_version": "2.3.0",
-  "notes": "微小舰船调优、隐藏武器槽、新版操作UI、大型4档/方向轮盘与小型模拟/吸附操控",
+  "notes": "战舰移速提升至70%、弹速提升至60%，并在游戏大厅新增倍率设置",
   "files": [
     {
       "path": "data/combat_rules.json",
       "kind": "data",
-      "size": 1918,
-      "sha256": "101030057b4ed265f18beeed7dc95a636ce032a2807788db1aa5b65c9f8d6b37"
+      "size": 1977,
+      "sha256": "157689203c9c0aef2472b2cbe013ba2cd327d8208f4631d609f2c5c91349864e"
     },
     {
       "path": "data/weapons.json",
       "kind": "data",
-      "size": 23811,
-      "sha256": "f477518650e5673676583481849bbd6a26e429373af7262d51282b14bc9bb47c"
+      "size": 24663,
+      "sha256": "b51d89efc0af47ae577ef8f7a259110b0ed740c6eef4fea7146a1b9be24aca02"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
-      "size": 10177,
-      "sha256": "4a63bfca451dc97276b0f3dcc2f36b8b21837028746a425fc28f6fdc2bb01267"
+      "size": 10493,
+      "sha256": "624bb5dfb0a47c792d70018f6cf2ed2a1e5e0e3aa785a65393e0222de4ecd6b6"
     },
     {
       "path": "data/armors.json",
@@ -36,8 +36,8 @@
     {
       "path": "data/units.json",
       "kind": "data",
-      "size": 232929,
-      "sha256": "3bf2aa5604d3936dff5ba40813ae3206741df5ba71496b91cf315f47091637d1"
+      "size": 243560,
+      "sha256": "118f30fc8e65330a4a2c03c57a7919e883bf9444e0da3b0d360798c193ec29cf"
     },
     {
       "path": "data/matchmaking.json",
@@ -46,10 +46,10 @@
       "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e"
     },
     {
-      "path": "pck/patch_v9.pck",
+      "path": "pck/patch_v10.pck",
       "kind": "pck",
-      "size": 2842140,
-      "sha256": "74fec281890ebe10bda8bc5e89460ac0277d30257eb3ddb5614db3e8dbe86355"
+      "size": 2868604,
+      "sha256": "162381d6b1aa11e64969867e0e63591740746821f176016c2b50d9fa5f674c91"
     }
   ]
 }
