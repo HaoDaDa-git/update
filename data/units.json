@@ -27,10 +27,10 @@
       "armor_plates": [
         {
           "arc_deg": 98.0,
-          "base_thickness": 25.0,
+          "base_thickness": 19.06,
           "center_angle_deg": 1.5,
           "default_material": "reactive_reflective",
-          "hp": 1800.0,
+          "hp": 1905.9,
           "id": "bow_armor",
           "name": "箭头长矛前甲",
           "radius_offset": 6.0,
@@ -38,10 +38,10 @@
         },
         {
           "arc_deg": 103.4,
-          "base_thickness": 12.0,
+          "base_thickness": 12.71,
           "center_angle_deg": -99.2,
           "default_material": "composite_standard",
-          "hp": 1200.0,
+          "hp": 1270.6,
           "id": "port_fore_armor",
           "name": "左前翼流线甲",
           "radius_offset": 5.4,
@@ -49,10 +49,10 @@
         },
         {
           "arc_deg": 102.2,
-          "base_thickness": 12.0,
+          "base_thickness": 12.71,
           "center_angle_deg": 101.6,
           "default_material": "composite_standard",
-          "hp": 1200.0,
+          "hp": 1270.6,
           "id": "stbd_fore_armor",
           "name": "右前翼流线甲",
           "radius_offset": 5.4,
@@ -60,10 +60,10 @@
         },
         {
           "arc_deg": 16.2,
-          "base_thickness": 13.0,
+          "base_thickness": 13.77,
           "center_angle_deg": -158.9,
           "default_material": "composite_standard",
-          "hp": 1300.0,
+          "hp": 1376.5,
           "id": "port_aft_armor",
           "name": "左后舷流线甲",
           "radius_offset": 5.6,
@@ -71,10 +71,10 @@
         },
         {
           "arc_deg": 14.0,
-          "base_thickness": 13.0,
+          "base_thickness": 13.77,
           "center_angle_deg": 160.0,
           "default_material": "composite_standard",
-          "hp": 1300.0,
+          "hp": 1376.5,
           "id": "stbd_aft_armor",
           "name": "右后舷流线甲",
           "radius_offset": 5.6,
@@ -336,9 +336,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 290.0,
-      "flux_max": 5600.0,
-      "hull_max": 12500.0,
+      "flux_decay": 330.0,
+      "flux_max": 5800.0,
+      "hull_max": 13200.0,
       "hull_polygon": [
         [
           78.0,
@@ -522,7 +522,7 @@
       "manual_slot_limit": 2.0,
       "mass": 520.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 112.0,
+      "max_speed": 82.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -542,7 +542,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 720.0,
+      "optical_range": 750.0,
       "overload_base_sec": 6.5,
       "playable_ship": true,
       "plume_defaults": {
@@ -555,7 +555,7 @@
       "repair_rate": 55.0,
       "role": "高速长矛穿甲战列巡洋舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.75,
+      "shield_efficiency": 0.72,
       "shield_upkeep_per_sec": 26.0,
       "shields": [
         {
@@ -627,9 +627,9 @@
           "template_ref": "sslot_tpl_3"
         }
       ],
-      "thrust_accel": 74.0,
+      "thrust_accel": 54.2,
       "total_energy": 180.0,
-      "turn_rate_deg": 17.0,
+      "turn_rate_deg": 19.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -746,7 +746,8 @@
           "slot_size": "capital"
         }
       ],
-      "zero_flux_speed_bonus": 30.0
+      "zero_flux_speed_bonus": 24.0,
+      "lock_range": 820.0
     },
     "aegis_bulwark": {
       "active_system": {
@@ -773,10 +774,10 @@
       "armor_plates": [
         {
           "arc_deg": 63.9,
-          "base_thickness": 16.0,
+          "base_thickness": 16.59,
           "center_angle_deg": -32.4,
           "default_material": "heavy_steel",
-          "hp": 1600.0,
+          "hp": 1659.3,
           "id": "port_bow_armor",
           "name": "左首平头重甲",
           "radius_offset": 5.6,
@@ -784,10 +785,10 @@
         },
         {
           "arc_deg": 63.7,
-          "base_thickness": 16.0,
+          "base_thickness": 16.59,
           "center_angle_deg": 31.7,
           "default_material": "heavy_steel",
-          "hp": 1600.0,
+          "hp": 1659.3,
           "id": "stbd_bow_armor",
           "name": "右首平头重甲",
           "radius_offset": 5.6,
@@ -795,10 +796,10 @@
         },
         {
           "arc_deg": 80.4,
-          "base_thickness": 11.0,
+          "base_thickness": 11.41,
           "center_angle_deg": -106.7,
           "default_material": "composite_standard",
-          "hp": 1100.0,
+          "hp": 1140.7,
           "id": "port_aft_armor",
           "name": "左后六边甲",
           "radius_offset": 5.0,
@@ -806,10 +807,10 @@
         },
         {
           "arc_deg": 83.8,
-          "base_thickness": 11.0,
+          "base_thickness": 11.41,
           "center_angle_deg": 105.3,
           "default_material": "composite_standard",
-          "hp": 1100.0,
+          "hp": 1140.7,
           "id": "stbd_aft_armor",
           "name": "右后六边甲",
           "radius_offset": 5.0,
@@ -963,9 +964,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 190.0,
-      "flux_max": 2900.0,
-      "hull_max": 7000.0,
+      "flux_decay": 220.0,
+      "flux_max": 3100.0,
+      "hull_max": 7400.0,
       "hull_polygon": [
         [
           43.2,
@@ -1053,7 +1054,7 @@
       "manual_slot_limit": 1.0,
       "mass": 300.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 128.0,
+      "max_speed": 92.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -1086,7 +1087,7 @@
       "repair_rate": 40.0,
       "role": "布雷与反冲撞控场舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.7,
+      "shield_efficiency": 0.68,
       "shield_upkeep_per_sec": 20.0,
       "shields": [
         {
@@ -1163,9 +1164,9 @@
           "template_ref": "sslot_tpl_3"
         }
       ],
-      "thrust_accel": 96.0,
+      "thrust_accel": 69.0,
       "total_energy": 112.0,
-      "turn_rate_deg": 30.0,
+      "turn_rate_deg": 28.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -1253,7 +1254,8 @@
           "template_ref": "wslot_tpl_3"
         }
       ],
-      "zero_flux_speed_bonus": 30.0
+      "zero_flux_speed_bonus": 24.0,
+      "lock_range": 680.0
     },
     "aegis_egret": {
       "active_system": {
@@ -1281,10 +1283,10 @@
       "armor_plates": [
         {
           "arc_deg": 113.1,
-          "base_thickness": 6.0,
+          "base_thickness": 5.62,
           "center_angle_deg": 0.5,
           "default_material": "composite_standard",
-          "hp": 600.0,
+          "hp": 562.5,
           "id": "bow_armor",
           "name": "圆盘前缘甲",
           "radius_offset": 3.8,
@@ -1292,10 +1294,10 @@
         },
         {
           "arc_deg": 93.9,
-          "base_thickness": 5.0,
+          "base_thickness": 4.69,
           "center_angle_deg": -102.9,
           "default_material": "alloy_light",
-          "hp": 500.0,
+          "hp": 468.8,
           "id": "port_armor",
           "name": "左翼稳定甲",
           "radius_offset": 3.6,
@@ -1303,10 +1305,10 @@
         },
         {
           "arc_deg": 93.2,
-          "base_thickness": 5.0,
+          "base_thickness": 4.69,
           "center_angle_deg": 103.6,
           "default_material": "alloy_light",
-          "hp": 500.0,
+          "hp": 468.8,
           "id": "stbd_armor",
           "name": "右翼稳定甲",
           "radius_offset": 3.6,
@@ -1520,9 +1522,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 115.0,
-      "flux_max": 1150.0,
-      "hull_max": 2200.0,
+      "flux_decay": 135.0,
+      "flux_max": 1250.0,
+      "hull_max": 2150.0,
       "hull_polygon": [
         [
           26.0,
@@ -1682,7 +1684,7 @@
       "manual_slot_limit": 1.0,
       "mass": 96.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 214.0,
+      "max_speed": 155.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -1777,9 +1779,9 @@
           "template_ref": "sslot_tpl_2"
         }
       ],
-      "thrust_accel": 180.0,
+      "thrust_accel": 130.4,
       "total_energy": 52.0,
-      "turn_rate_deg": 62.0,
+      "turn_rate_deg": 66.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -1869,7 +1871,8 @@
           "template_ref": "wslot_tpl_5"
         }
       ],
-      "zero_flux_speed_bonus": 45.0
+      "zero_flux_speed_bonus": 32.0,
+      "lock_range": 700.0
     },
     "aegis_prism": {
       "active_system": {
@@ -1897,10 +1900,10 @@
       "armor_plates": [
         {
           "arc_deg": 128.5,
-          "base_thickness": 11.8,
+          "base_thickness": 11.72,
           "center_angle_deg": 0.8,
           "default_material": "reactive_reflective",
-          "hp": 1180.0,
+          "hp": 1171.6,
           "id": "bow_armor",
           "name": "音叉导轨前甲",
           "radius_offset": 5.0,
@@ -1908,10 +1911,10 @@
         },
         {
           "arc_deg": 98.8,
-          "base_thickness": 8.2,
+          "base_thickness": 8.14,
           "center_angle_deg": -112.1,
           "default_material": "composite_standard",
-          "hp": 820.0,
+          "hp": 814.2,
           "id": "port_armor",
           "name": "左舷轻流线甲",
           "radius_offset": 4.8,
@@ -1919,10 +1922,10 @@
         },
         {
           "arc_deg": 95.9,
-          "base_thickness": 8.2,
+          "base_thickness": 8.14,
           "center_angle_deg": 114.1,
           "default_material": "composite_standard",
-          "hp": 820.0,
+          "hp": 814.2,
           "id": "stbd_armor",
           "name": "右舷轻流线甲",
           "radius_offset": 4.8,
@@ -2104,9 +2107,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 242.0,
-      "flux_max": 2850.0,
-      "hull_max": 5600.0,
+      "flux_decay": 260.0,
+      "flux_max": 3000.0,
+      "hull_max": 5500.0,
       "hull_polygon": [
         [
           49.3,
@@ -2222,7 +2225,7 @@
       "manual_slot_limit": 1.0,
       "mass": 240.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 158.0,
+      "max_speed": 114.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -2242,7 +2245,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 700.0,
+      "optical_range": 720.0,
       "overload_base_sec": 4.8,
       "playable_ship": true,
       "plume_defaults": {
@@ -2337,9 +2340,9 @@
           "template_ref": "sslot_tpl_3"
         }
       ],
-      "thrust_accel": 125.0,
+      "thrust_accel": 90.2,
       "total_energy": 122.0,
-      "turn_rate_deg": 35.0,
+      "turn_rate_deg": 36.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -2420,7 +2423,8 @@
           "template_ref": "wslot_tpl_6"
         }
       ],
-      "zero_flux_speed_bonus": 38.0
+      "zero_flux_speed_bonus": 30.0,
+      "lock_range": 760.0
     },
     "aegis_prism_copy": {
       "active_system": {
@@ -2448,10 +2452,10 @@
       "armor_plates": [
         {
           "arc_deg": 128.5,
-          "base_thickness": 11.8,
+          "base_thickness": 11.72,
           "center_angle_deg": 0.8,
           "default_material": "reactive_reflective",
-          "hp": 1180.0,
+          "hp": 1171.6,
           "id": "bow_armor",
           "name": "音叉导轨前甲",
           "radius_offset": 5.0,
@@ -2459,10 +2463,10 @@
         },
         {
           "arc_deg": 98.8,
-          "base_thickness": 8.2,
+          "base_thickness": 8.14,
           "center_angle_deg": -112.1,
           "default_material": "composite_standard",
-          "hp": 820.0,
+          "hp": 814.2,
           "id": "port_armor",
           "name": "左舷轻流线甲",
           "radius_offset": 4.8,
@@ -2470,10 +2474,10 @@
         },
         {
           "arc_deg": 95.9,
-          "base_thickness": 8.2,
+          "base_thickness": 8.14,
           "center_angle_deg": 114.1,
           "default_material": "composite_standard",
-          "hp": 820.0,
+          "hp": 814.2,
           "id": "stbd_armor",
           "name": "右舷轻流线甲",
           "radius_offset": 4.8,
@@ -2655,9 +2659,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 242.0,
-      "flux_max": 2850.0,
-      "hull_max": 5600.0,
+      "flux_decay": 260.0,
+      "flux_max": 3000.0,
+      "hull_max": 5500.0,
       "hull_polygon": [
         [
           49.3,
@@ -2773,7 +2777,7 @@
       "manual_slot_limit": 1.0,
       "mass": 240.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 158.0,
+      "max_speed": 114.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -2793,7 +2797,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 700.0,
+      "optical_range": 720.0,
       "overload_base_sec": 4.8,
       "playable_ship": true,
       "plume_defaults": {
@@ -2888,9 +2892,9 @@
           "template_ref": "sslot_tpl_3"
         }
       ],
-      "thrust_accel": 125.0,
+      "thrust_accel": 90.2,
       "total_energy": 122.0,
-      "turn_rate_deg": 35.0,
+      "turn_rate_deg": 36.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -2944,7 +2948,8 @@
           "template_ref": "wslot_tpl_7"
         }
       ],
-      "zero_flux_speed_bonus": 38.0
+      "zero_flux_speed_bonus": 30.0,
+      "lock_range": 760.0
     },
     "aegis_spectre": {
       "active_system": {
@@ -3167,8 +3172,8 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 120.0,
-      "flux_max": 1050.0,
+      "flux_decay": 130.0,
+      "flux_max": 1150.0,
       "hull_max": 1850.0,
       "hull_polygon": [
         [
@@ -3285,7 +3290,7 @@
       "manual_slot_limit": 1.0,
       "mass": 82.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 236.0,
+      "max_speed": 172.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -3311,7 +3316,7 @@
           "room_type": "ew"
         }
       ],
-      "optical_range": 671.0,
+      "optical_range": 700.0,
       "overload_base_sec": 3.0,
       "playable_ship": true,
       "plume_defaults": {
@@ -3324,7 +3329,7 @@
       "repair_rate": 24.0,
       "role": "隐身电子战特勤艇",
       "schema_version": 2.0,
-      "shield_efficiency": 0.7,
+      "shield_efficiency": 0.68,
       "shield_upkeep_per_sec": 9.0,
       "shields": [
         {
@@ -3406,9 +3411,9 @@
           "template_ref": "sslot_tpl_4"
         }
       ],
-      "thrust_accel": 205.0,
+      "thrust_accel": 149.4,
       "total_energy": 54.0,
-      "turn_rate_deg": 66.0,
+      "turn_rate_deg": 72.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -3450,7 +3455,8 @@
           "template_ref": "wslot_tpl_8"
         }
       ],
-      "zero_flux_speed_bonus": 50.0
+      "zero_flux_speed_bonus": 38.0,
+      "lock_range": 720.0
     },
     "aegis_valkyrie": {
       "active_system": {
@@ -3478,10 +3484,10 @@
       "armor_plates": [
         {
           "arc_deg": 58.0,
-          "base_thickness": 14.0,
+          "base_thickness": 6.4,
           "center_angle_deg": 0.0,
           "default_material": "heavy_steel",
-          "hp": 760.0,
+          "hp": 640.0,
           "id": "front_physical_shield",
           "name": "正面复合实体防盾",
           "radius_offset": 3.0,
@@ -3496,14 +3502,134 @@
       "can_strafe": true,
       "collision": {
         "hull_polygon": [
-          [13.0, -2.0], [11.2, -3.8], [9.6, -4.3], [7.8, -4.8],
-          [6.1, -5.3], [4.3, -5.8], [2.5, -5.5], [0.9, -7.9],
-          [-0.9, -10.1], [-2.5, -10.6], [-4.3, -10.6], [-6.1, -7.9],
-          [-7.8, -6.0], [-9.6, -7.1], [-11.2, -7.1], [-13.0, -3.2],
-          [-13.0, 2.5], [-11.2, 6.3], [-9.6, 6.3], [-7.8, 8.3],
-          [-6.1, 9.7], [-4.3, 10.4], [-2.5, 10.4], [-0.9, 10.1],
-          [0.9, 8.8], [2.5, 8.8], [4.3, 5.2], [6.1, 4.7],
-          [7.8, 4.2], [9.6, 3.5], [11.2, 3.2], [13.0, 1.2]
+          [
+            13.0,
+            -2.0
+          ],
+          [
+            11.2,
+            -3.8
+          ],
+          [
+            9.6,
+            -4.3
+          ],
+          [
+            7.8,
+            -4.8
+          ],
+          [
+            6.1,
+            -5.3
+          ],
+          [
+            4.3,
+            -5.8
+          ],
+          [
+            2.5,
+            -5.5
+          ],
+          [
+            0.9,
+            -7.9
+          ],
+          [
+            -0.9,
+            -10.1
+          ],
+          [
+            -2.5,
+            -10.6
+          ],
+          [
+            -4.3,
+            -10.6
+          ],
+          [
+            -6.1,
+            -7.9
+          ],
+          [
+            -7.8,
+            -6.0
+          ],
+          [
+            -9.6,
+            -7.1
+          ],
+          [
+            -11.2,
+            -7.1
+          ],
+          [
+            -13.0,
+            -3.2
+          ],
+          [
+            -13.0,
+            2.5
+          ],
+          [
+            -11.2,
+            6.3
+          ],
+          [
+            -9.6,
+            6.3
+          ],
+          [
+            -7.8,
+            8.3
+          ],
+          [
+            -6.1,
+            9.7
+          ],
+          [
+            -4.3,
+            10.4
+          ],
+          [
+            -2.5,
+            10.4
+          ],
+          [
+            -0.9,
+            10.1
+          ],
+          [
+            0.9,
+            8.8
+          ],
+          [
+            2.5,
+            8.8
+          ],
+          [
+            4.3,
+            5.2
+          ],
+          [
+            6.1,
+            4.7
+          ],
+          [
+            7.8,
+            4.2
+          ],
+          [
+            9.6,
+            3.5
+          ],
+          [
+            11.2,
+            3.2
+          ],
+          [
+            13.0,
+            1.2
+          ]
         ],
         "jam_radius": 0.0,
         "radius": 11.2,
@@ -3535,7 +3661,10 @@
           "hit_radius": 4.0,
           "hp": 70.0,
           "id": "eng_l",
-          "local_pos": [-12.5, -2.3],
+          "local_pos": [
+            -12.5,
+            -2.3
+          ],
           "name": "左全向微推",
           "nozzle_angle_deg": 180.0,
           "thrust_weight": 1.0
@@ -3544,32 +3673,155 @@
           "hit_radius": 4.0,
           "hp": 70.0,
           "id": "eng_r",
-          "local_pos": [-12.5, 1.7],
+          "local_pos": [
+            -12.5,
+            1.7
+          ],
           "name": "右全向微推",
           "nozzle_angle_deg": 180.0,
           "thrust_weight": 1.0
         }
       ],
       "faction": "aegis",
-      "flux_decay": 115.0,
-      "flux_max": 720.0,
-      "hull_max": 480.0,
+      "flux_decay": 110.0,
+      "flux_max": 680.0,
+      "hull_max": 460.0,
       "hull_polygon": [
-        [13.0, -2.0], [11.2, -3.8], [9.6, -4.3], [7.8, -4.8],
-        [6.1, -5.3], [4.3, -5.8], [2.5, -5.5], [0.9, -7.9],
-        [-0.9, -10.1], [-2.5, -10.6], [-4.3, -10.6], [-6.1, -7.9],
-        [-7.8, -6.0], [-9.6, -7.1], [-11.2, -7.1], [-13.0, -3.2],
-        [-13.0, 2.5], [-11.2, 6.3], [-9.6, 6.3], [-7.8, 8.3],
-        [-6.1, 9.7], [-4.3, 10.4], [-2.5, 10.4], [-0.9, 10.1],
-        [0.9, 8.8], [2.5, 8.8], [4.3, 5.2], [6.1, 4.7],
-        [7.8, 4.2], [9.6, 3.5], [11.2, 3.2], [13.0, 1.2]
+        [
+          13.0,
+          -2.0
+        ],
+        [
+          11.2,
+          -3.8
+        ],
+        [
+          9.6,
+          -4.3
+        ],
+        [
+          7.8,
+          -4.8
+        ],
+        [
+          6.1,
+          -5.3
+        ],
+        [
+          4.3,
+          -5.8
+        ],
+        [
+          2.5,
+          -5.5
+        ],
+        [
+          0.9,
+          -7.9
+        ],
+        [
+          -0.9,
+          -10.1
+        ],
+        [
+          -2.5,
+          -10.6
+        ],
+        [
+          -4.3,
+          -10.6
+        ],
+        [
+          -6.1,
+          -7.9
+        ],
+        [
+          -7.8,
+          -6.0
+        ],
+        [
+          -9.6,
+          -7.1
+        ],
+        [
+          -11.2,
+          -7.1
+        ],
+        [
+          -13.0,
+          -3.2
+        ],
+        [
+          -13.0,
+          2.5
+        ],
+        [
+          -11.2,
+          6.3
+        ],
+        [
+          -9.6,
+          6.3
+        ],
+        [
+          -7.8,
+          8.3
+        ],
+        [
+          -6.1,
+          9.7
+        ],
+        [
+          -4.3,
+          10.4
+        ],
+        [
+          -2.5,
+          10.4
+        ],
+        [
+          -0.9,
+          10.1
+        ],
+        [
+          0.9,
+          8.8
+        ],
+        [
+          2.5,
+          8.8
+        ],
+        [
+          4.3,
+          5.2
+        ],
+        [
+          6.1,
+          4.7
+        ],
+        [
+          7.8,
+          4.2
+        ],
+        [
+          9.6,
+          3.5
+        ],
+        [
+          11.2,
+          3.2
+        ],
+        [
+          13.0,
+          1.2
+        ]
       ],
       "id": "aegis_valkyrie",
       "linear_drag": 0.42,
       "manual_slot_limit": 1.0,
       "mass": 24.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 320.0,
+      "max_speed": 235.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -3589,7 +3841,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 460.0,
+      "optical_range": 480.0,
       "overload_base_sec": 2.4,
       "playable_ship": true,
       "plume_defaults": {
@@ -3602,7 +3854,7 @@
       "repair_rate": 16.0,
       "role": "全向盾刃战术机甲",
       "schema_version": 2.0,
-      "shield_efficiency": 1.0,
+      "shield_efficiency": 0.65,
       "shield_upkeep_per_sec": 0.0,
       "shields": [],
       "ship_class": "tiny",
@@ -3610,7 +3862,10 @@
         {
           "hp": 90.0,
           "id": "radar",
-          "local_pos": [2.0, 0.0],
+          "local_pos": [
+            2.0,
+            0.0
+          ],
           "name": "近距战术观瞄",
           "type": "radar"
         }
@@ -3621,17 +3876,25 @@
         {
           "default_system": "radar_light",
           "id": "sys_intel_1",
-          "local_pos": [2.0, 0.0],
+          "local_pos": [
+            2.0,
+            0.0
+          ],
           "name": "雷达/情报槽",
           "template_ref": "sslot_tpl_2"
         }
       ],
-      "thrust_accel": 460.0,
+      "thrust_accel": 337.8,
       "total_energy": 28.0,
-      "turn_rate_deg": 210.0,
+      "turn_rate_deg": 200.0,
       "unit_kind": "ship",
       "visual": {
-        "draw_rect": [-13.0, -10.55, 26.0, 21.1],
+        "draw_rect": [
+          -13.0,
+          -10.55,
+          26.0,
+          21.1
+        ],
         "fallback_shape": "polygon",
         "neutral_color": "#b4d0ec",
         "sprite_path": "res://assets/sprites/ships/aegis_valkyrie.png",
@@ -3641,35 +3904,51 @@
       "weapon_group_limit": 2.0,
       "weapon_mounts": [
         {
-          "allowed_categories": ["all"],
-          "allowed_slot_types": ["energy"],
+          "allowed_categories": [
+            "all"
+          ],
+          "allowed_slot_types": [
+            "energy"
+          ],
           "arc_deg": 120.0,
           "builtin": true,
           "default_group": 1.0,
           "default_weapon": "melee_plasma_saber",
           "fixed": false,
           "id": "m_saber",
-          "local_pos": [3.9, 7.8],
+          "local_pos": [
+            3.9,
+            7.8
+          ],
           "mount_angle_deg": 0.0,
           "name": "右舷光刃荚舱(内置)",
           "slot_size": "small"
         },
         {
-          "allowed_categories": ["all"],
-          "allowed_slot_types": ["energy", "ballistic"],
+          "allowed_categories": [
+            "all"
+          ],
+          "allowed_slot_types": [
+            "energy",
+            "ballistic"
+          ],
           "arc_deg": 110.0,
           "builtin": false,
           "default_group": 2.0,
           "default_weapon": "laser_point",
           "fixed": false,
           "id": "m_rifle",
-          "local_pos": [10.7, -0.3],
+          "local_pos": [
+            10.7,
+            -0.3
+          ],
           "mount_angle_deg": 0.0,
           "name": "机首轻型射束槽",
           "slot_size": "small"
         }
       ],
-      "zero_flux_speed_bonus": 60.0
+      "zero_flux_speed_bonus": 45.0,
+      "lock_range": 520.0
     },
     "asteroid": {
       "affiliation": {
@@ -3838,10 +4117,10 @@
       "armor_plates": [
         {
           "arc_deg": 29.0,
-          "base_thickness": 24.5,
+          "base_thickness": 25.0,
           "center_angle_deg": 0.0,
           "default_material": "composite_standard",
-          "hp": 2450.0,
+          "hp": 2500.0,
           "id": "bow_armor",
           "name": "舰首堡垒甲",
           "radius_offset": 7.5,
@@ -3849,10 +4128,10 @@
         },
         {
           "arc_deg": 35.0,
-          "base_thickness": 24.5,
+          "base_thickness": 25.0,
           "center_angle_deg": -34.0,
           "default_material": "composite_standard",
-          "hp": 2450.0,
+          "hp": 2500.0,
           "id": "port_bow_armor",
           "name": "左首斜甲",
           "radius_offset": 7.5,
@@ -3860,10 +4139,10 @@
         },
         {
           "arc_deg": 35.0,
-          "base_thickness": 24.5,
+          "base_thickness": 25.0,
           "center_angle_deg": 34.0,
           "default_material": "composite_standard",
-          "hp": 2450.0,
+          "hp": 2500.0,
           "id": "stbd_bow_armor",
           "name": "右首斜甲",
           "radius_offset": 7.5,
@@ -3871,10 +4150,10 @@
         },
         {
           "arc_deg": 65.0,
-          "base_thickness": 24.5,
+          "base_thickness": 25.0,
           "center_angle_deg": -87.5,
           "default_material": "composite_standard",
-          "hp": 2450.0,
+          "hp": 2500.0,
           "id": "port_mid_armor",
           "name": "左舷中甲",
           "radius_offset": 7.5,
@@ -3882,10 +4161,10 @@
         },
         {
           "arc_deg": 65.0,
-          "base_thickness": 24.5,
+          "base_thickness": 25.0,
           "center_angle_deg": 87.5,
           "default_material": "composite_standard",
-          "hp": 2450.0,
+          "hp": 2500.0,
           "id": "stbd_mid_armor",
           "name": "右舷中甲",
           "radius_offset": 7.5,
@@ -3893,10 +4172,10 @@
         },
         {
           "arc_deg": 26.0,
-          "base_thickness": 24.5,
+          "base_thickness": 25.0,
           "center_angle_deg": -138.0,
           "default_material": "composite_standard",
-          "hp": 2450.0,
+          "hp": 2500.0,
           "id": "port_aft_armor",
           "name": "左后重甲",
           "radius_offset": 7.5,
@@ -3904,10 +4183,10 @@
         },
         {
           "arc_deg": 26.0,
-          "base_thickness": 24.5,
+          "base_thickness": 25.0,
           "center_angle_deg": 138.0,
           "default_material": "composite_standard",
-          "hp": 2450.0,
+          "hp": 2500.0,
           "id": "stbd_aft_armor",
           "name": "右后重甲",
           "radius_offset": 7.5,
@@ -4161,8 +4440,8 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 440.0,
-      "flux_max": 9200.0,
+      "flux_decay": 480.0,
+      "flux_max": 9400.0,
       "hull_max": 28000.0,
       "hull_polygon": [
         [
@@ -4315,7 +4594,7 @@
       "manual_slot_limit": 2.0,
       "mass": 950.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 65.0,
+      "max_speed": 48.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -4341,7 +4620,7 @@
           "room_type": "ew"
         }
       ],
-      "optical_range": 740.0,
+      "optical_range": 780.0,
       "overload_base_sec": 7.5,
       "playable_ship": true,
       "plume_defaults": {
@@ -4354,7 +4633,7 @@
       "repair_rate": 72.0,
       "role": "超大型无畏舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.8,
+      "shield_efficiency": 0.78,
       "shield_upkeep_per_sec": 42.0,
       "shields": [
         {
@@ -4391,7 +4670,7 @@
           "template_ref": "sh_tpl_6"
         }
       ],
-      "ship_class": "large",
+      "ship_class": "capital",
       "subsystems": [
         {
           "hp": 580.0,
@@ -4478,9 +4757,9 @@
           "template_ref": "sslot_tpl_5"
         }
       ],
-      "thrust_accel": 42.0,
+      "thrust_accel": 31.0,
       "total_energy": 290.0,
-      "turn_rate_deg": 9.0,
+      "turn_rate_deg": 10.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -4618,7 +4897,8 @@
           "template_ref": "wslot_tpl_14"
         }
       ],
-      "zero_flux_speed_bonus": 20.0
+      "zero_flux_speed_bonus": 15.0,
+      "lock_range": 860.0
     },
     "falcon": {
       "active_system": {
@@ -4646,10 +4926,10 @@
       "armor_plates": [
         {
           "arc_deg": 152.0,
-          "base_thickness": 7.5,
+          "base_thickness": 7.07,
           "center_angle_deg": 0.0,
           "default_material": "composite_standard",
-          "hp": 750.0,
+          "hp": 707.1,
           "id": "front_armor",
           "name": "舰首装甲",
           "radius_offset": 3.8,
@@ -4657,10 +4937,10 @@
         },
         {
           "arc_deg": 76.0,
-          "base_thickness": 5.0,
+          "base_thickness": 4.71,
           "center_angle_deg": -116.0,
           "default_material": "composite_standard",
-          "hp": 500.0,
+          "hp": 471.4,
           "id": "port_aft_armor",
           "name": "左后装甲",
           "radius_offset": 3.8,
@@ -4668,10 +4948,10 @@
         },
         {
           "arc_deg": 76.0,
-          "base_thickness": 5.0,
+          "base_thickness": 4.71,
           "center_angle_deg": 116.0,
           "default_material": "composite_standard",
-          "hp": 500.0,
+          "hp": 471.4,
           "id": "stbd_aft_armor",
           "name": "右后装甲",
           "radius_offset": 3.8,
@@ -4805,9 +5085,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 110.0,
-      "flux_max": 1100.0,
-      "hull_max": 2400.0,
+      "flux_decay": 125.0,
+      "flux_max": 1200.0,
+      "hull_max": 2300.0,
       "hull_polygon": [
         [
           27.8,
@@ -4887,7 +5167,7 @@
       "manual_slot_limit": 1.0,
       "mass": 100.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 220.0,
+      "max_speed": 160.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -4907,7 +5187,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 671.0,
+      "optical_range": 670.0,
       "overload_base_sec": 3.0,
       "playable_ship": true,
       "plume_defaults": {
@@ -4982,9 +5262,9 @@
           "template_ref": "sslot_tpl_2"
         }
       ],
-      "thrust_accel": 185.0,
+      "thrust_accel": 134.5,
       "total_energy": 55.0,
-      "turn_rate_deg": 58.0,
+      "turn_rate_deg": 64.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -5050,7 +5330,8 @@
           "template_ref": "wslot_tpl_17"
         }
       ],
-      "zero_flux_speed_bonus": 45.0
+      "zero_flux_speed_bonus": 35.0,
+      "lock_range": 680.0
     },
     "pirate_blacksail": {
       "active_system": {
@@ -5077,10 +5358,10 @@
       "armor_plates": [
         {
           "arc_deg": 32.0,
-          "base_thickness": 26.0,
+          "base_thickness": 26.91,
           "center_angle_deg": 0.0,
           "default_material": "heavy_steel",
-          "hp": 2600.0,
+          "hp": 2691.2,
           "id": "bow_armor",
           "name": "液压破城撞锤甲",
           "radius_offset": 7.0,
@@ -5088,10 +5369,10 @@
         },
         {
           "arc_deg": 50.0,
-          "base_thickness": 20.0,
+          "base_thickness": 20.7,
           "center_angle_deg": -44.0,
           "default_material": "heavy_steel",
-          "hp": 2000.0,
+          "hp": 2070.2,
           "id": "port_fore_armor",
           "name": "左前舷残骸厚甲",
           "radius_offset": 6.6,
@@ -5099,10 +5380,10 @@
         },
         {
           "arc_deg": 50.0,
-          "base_thickness": 20.0,
+          "base_thickness": 20.7,
           "center_angle_deg": 44.0,
           "default_material": "heavy_steel",
-          "hp": 2000.0,
+          "hp": 2070.2,
           "id": "stbd_fore_armor",
           "name": "右前舷残骸厚甲",
           "radius_offset": 6.6,
@@ -5110,10 +5391,10 @@
         },
         {
           "arc_deg": 84.0,
-          "base_thickness": 24.0,
+          "base_thickness": 24.84,
           "center_angle_deg": -115.0,
           "default_material": "heavy_steel",
-          "hp": 2400.0,
+          "hp": 2484.2,
           "id": "port_aft_armor",
           "name": "左后舷阶梯侧壁",
           "radius_offset": 6.8,
@@ -5121,10 +5402,10 @@
         },
         {
           "arc_deg": 84.0,
-          "base_thickness": 24.0,
+          "base_thickness": 24.84,
           "center_angle_deg": 115.0,
           "default_material": "heavy_steel",
-          "hp": 2400.0,
+          "hp": 2484.2,
           "id": "stbd_aft_armor",
           "name": "右后舷阶梯侧壁",
           "radius_offset": 6.8,
@@ -5354,9 +5635,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 420.0,
-      "flux_max": 4600.0,
-      "hull_max": 17500.0,
+      "flux_decay": 440.0,
+      "flux_max": 4800.0,
+      "hull_max": 17800.0,
       "hull_polygon": [
         [
           74.0,
@@ -5508,7 +5789,7 @@
       "manual_slot_limit": 2.0,
       "mass": 640.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 84.0,
+      "max_speed": 62.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -5528,7 +5809,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 704.5,
+      "optical_range": 705.0,
       "overload_base_sec": 6.4,
       "playable_ship": true,
       "plume_defaults": {
@@ -5541,7 +5822,7 @@
       "repair_rate": 60.0,
       "role": "海盗三甲板重舷战列舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.92,
+      "shield_efficiency": 0.9,
       "shield_upkeep_per_sec": 28.0,
       "shields": [
         {
@@ -5635,9 +5916,9 @@
           "template_ref": "sslot_tpl_6"
         }
       ],
-      "thrust_accel": 54.0,
+      "thrust_accel": 39.9,
       "total_energy": 185.0,
-      "turn_rate_deg": 14.0,
+      "turn_rate_deg": 15.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -5739,7 +6020,8 @@
           "template_ref": "wslot_tpl_20"
         }
       ],
-      "zero_flux_speed_bonus": 24.0
+      "zero_flux_speed_bonus": 18.0,
+      "lock_range": 720.0
     },
     "pirate_cinderbelly": {
       "active_system": {
@@ -5767,10 +6049,10 @@
       "armor_plates": [
         {
           "arc_deg": 52.0,
-          "base_thickness": 7.6,
+          "base_thickness": 8.29,
           "center_angle_deg": 0.0,
           "default_material": "alloy_light",
-          "hp": 760.0,
+          "hp": 829.1,
           "id": "bow_armor",
           "name": "舰首轻焊甲",
           "radius_offset": 4.6,
@@ -5778,10 +6060,10 @@
         },
         {
           "arc_deg": 108.0,
-          "base_thickness": 7.2,
+          "base_thickness": 7.86,
           "center_angle_deg": -86.0,
           "default_material": "alloy_light",
-          "hp": 720.0,
+          "hp": 785.5,
           "id": "port_armor",
           "name": "左舷储罐护板",
           "radius_offset": 4.6,
@@ -5789,10 +6071,10 @@
         },
         {
           "arc_deg": 108.0,
-          "base_thickness": 7.2,
+          "base_thickness": 7.86,
           "center_angle_deg": 86.0,
           "default_material": "alloy_light",
-          "hp": 720.0,
+          "hp": 785.5,
           "id": "stbd_armor",
           "name": "右舷储罐护板",
           "radius_offset": 4.6,
@@ -5994,8 +6276,8 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 285.0,
-      "flux_max": 1850.0,
+      "flux_decay": 280.0,
+      "flux_max": 2000.0,
       "hull_max": 5200.0,
       "hull_polygon": [
         [
@@ -6132,7 +6414,7 @@
       "manual_slot_limit": 1.0,
       "mass": 215.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 174.0,
+      "max_speed": 124.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -6152,7 +6434,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 685.0,
+      "optical_range": 700.0,
       "overload_base_sec": 4.2,
       "playable_ship": true,
       "plume_defaults": {
@@ -6237,7 +6519,7 @@
           "template_ref": "sslot_tpl_7"
         }
       ],
-      "thrust_accel": 142.0,
+      "thrust_accel": 101.2,
       "total_energy": 98.0,
       "turn_rate_deg": 42.0,
       "unit_kind": "ship",
@@ -6317,7 +6599,8 @@
           "template_ref": "wslot_tpl_23"
         }
       ],
-      "zero_flux_speed_bonus": 40.0
+      "zero_flux_speed_bonus": 32.0,
+      "lock_range": 740.0
     },
     "pirate_hookjaw": {
       "active_system": {
@@ -6353,10 +6636,10 @@
       "armor_plates": [
         {
           "arc_deg": 86.5,
-          "base_thickness": 4.2,
+          "base_thickness": 4.28,
           "center_angle_deg": -2.2,
           "default_material": "composite_standard",
-          "hp": 420.0,
+          "hp": 427.8,
           "id": "bow_armor",
           "name": "钩爪舰首甲",
           "radius_offset": 3.8,
@@ -6364,10 +6647,10 @@
         },
         {
           "arc_deg": 111.4,
-          "base_thickness": 8.4,
+          "base_thickness": 8.56,
           "center_angle_deg": -101.2,
           "default_material": "heavy_steel",
-          "hp": 840.0,
+          "hp": 855.6,
           "id": "port_armor",
           "name": "左舷废钢盾墙",
           "radius_offset": 4.2,
@@ -6375,10 +6658,10 @@
         },
         {
           "arc_deg": 109.0,
-          "base_thickness": 3.6,
+          "base_thickness": 3.67,
           "center_angle_deg": 96.0,
           "default_material": "alloy_light",
-          "hp": 360.0,
+          "hp": 366.7,
           "id": "stbd_armor",
           "name": "右舷轻炮廊甲",
           "radius_offset": 3.6,
@@ -6588,8 +6871,8 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 148.0,
-      "flux_max": 860.0,
+      "flux_decay": 155.0,
+      "flux_max": 950.0,
       "hull_max": 2250.0,
       "hull_polygon": [
         [
@@ -6746,7 +7029,7 @@
       "manual_slot_limit": 1.0,
       "mass": 98.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 232.0,
+      "max_speed": 168.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -6766,7 +7049,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 671.0,
+      "optical_range": 650.0,
       "overload_base_sec": 2.8,
       "playable_ship": true,
       "plume_defaults": {
@@ -6842,7 +7125,7 @@
           "template_ref": "sslot_tpl_8"
         }
       ],
-      "thrust_accel": 210.0,
+      "thrust_accel": 152.1,
       "total_energy": 52.0,
       "turn_rate_deg": 74.0,
       "unit_kind": "ship",
@@ -6904,7 +7187,8 @@
           "template_ref": "wslot_tpl_26"
         }
       ],
-      "zero_flux_speed_bonus": 48.0
+      "zero_flux_speed_bonus": 36.0,
+      "lock_range": 660.0
     },
     "pirate_iron_leviathan": {
       "active_system": {
@@ -6931,10 +7215,10 @@
       "armor_plates": [
         {
           "arc_deg": 161.4,
-          "base_thickness": 40.0,
+          "base_thickness": 27.08,
           "center_angle_deg": -42.7,
           "default_material": "heavy_steel",
-          "hp": 2500.0,
+          "hp": 2708.3,
           "id": "bow_armor",
           "name": "双叉攻城钳甲",
           "radius_offset": 7.5,
@@ -6942,10 +7226,10 @@
         },
         {
           "arc_deg": 86.9,
-          "base_thickness": 25.0,
+          "base_thickness": 27.08,
           "center_angle_deg": -80.1,
           "default_material": "heavy_steel",
-          "hp": 2500.0,
+          "hp": 2708.3,
           "id": "port_bow_armor",
           "name": "左首矿船铁壁",
           "radius_offset": 7.5,
@@ -6953,10 +7237,10 @@
         },
         {
           "arc_deg": 57.6,
-          "base_thickness": 22.0,
+          "base_thickness": 23.83,
           "center_angle_deg": 66.8,
           "default_material": "composite_standard",
-          "hp": 2200.0,
+          "hp": 2383.3,
           "id": "stbd_bow_armor",
           "name": "右首巡洋叠层甲",
           "radius_offset": 7.5,
@@ -6964,10 +7248,10 @@
         },
         {
           "arc_deg": 21.7,
-          "base_thickness": 28.0,
+          "base_thickness": 30.33,
           "center_angle_deg": -134.3,
           "default_material": "heavy_steel",
-          "hp": 2800.0,
+          "hp": 3033.3,
           "id": "port_mid_armor",
           "name": "左舷堡垒长廊",
           "radius_offset": 7.5,
@@ -6975,10 +7259,10 @@
         },
         {
           "arc_deg": 34.7,
-          "base_thickness": 22.0,
+          "base_thickness": 23.83,
           "center_angle_deg": 112.4,
           "default_material": "composite_standard",
-          "hp": 2200.0,
+          "hp": 2383.3,
           "id": "stbd_mid_armor",
           "name": "右舷阶梯炮台甲",
           "radius_offset": 7.5,
@@ -6986,10 +7270,10 @@
         },
         {
           "arc_deg": 11.0,
-          "base_thickness": 22.0,
+          "base_thickness": 26.0,
           "center_angle_deg": -151.4,
           "default_material": "heavy_steel",
-          "hp": 2400.0,
+          "hp": 2600.0,
           "id": "port_aft_armor",
           "name": "左后拼接重甲",
           "radius_offset": 7.5,
@@ -6997,10 +7281,10 @@
         },
         {
           "arc_deg": 23.6,
-          "base_thickness": 22.0,
+          "base_thickness": 23.83,
           "center_angle_deg": 141.3,
           "default_material": "composite_standard",
-          "hp": 2200.0,
+          "hp": 2383.3,
           "id": "stbd_aft_armor",
           "name": "右后拼接重甲",
           "radius_offset": 7.5,
@@ -7250,9 +7534,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 620.0,
-      "flux_max": 7000.0,
-      "hull_max": 29500.0,
+      "flux_decay": 640.0,
+      "flux_max": 7400.0,
+      "hull_max": 30500.0,
       "hull_polygon": [
         [
           66.1,
@@ -7412,7 +7696,7 @@
       "manual_slot_limit": 2.0,
       "mass": 1000.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 60.0,
+      "max_speed": 45.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -7432,7 +7716,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 740.0,
+      "optical_range": 760.0,
       "overload_base_sec": 7.5,
       "playable_ship": true,
       "plume_defaults": {
@@ -7445,7 +7729,7 @@
       "repair_rate": 72.0,
       "role": "海盗双残骸不对称旗舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.95,
+      "shield_efficiency": 0.92,
       "shield_upkeep_per_sec": 40.0,
       "shields": [
         {
@@ -7488,7 +7772,7 @@
           "template_ref": "sh_tpl_11"
         }
       ],
-      "ship_class": "large",
+      "ship_class": "capital",
       "subsystems": [
         {
           "hp": 560.0,
@@ -7565,9 +7849,9 @@
           "template_ref": "sslot_tpl_6"
         }
       ],
-      "thrust_accel": 38.0,
+      "thrust_accel": 28.5,
       "total_energy": 280.0,
-      "turn_rate_deg": 8.5,
+      "turn_rate_deg": 9.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -7716,7 +8000,8 @@
           "template_ref": "wslot_tpl_20"
         }
       ],
-      "zero_flux_speed_bonus": 18.0
+      "zero_flux_speed_bonus": 14.0,
+      "lock_range": 820.0
     },
     "pirate_ironrib": {
       "active_system": {
@@ -7744,10 +8029,10 @@
       "armor_plates": [
         {
           "arc_deg": 52.0,
-          "base_thickness": 10.5,
+          "base_thickness": 11.08,
           "center_angle_deg": 0.0,
           "default_material": "composite_standard",
-          "hp": 1050.0,
+          "hp": 1107.7,
           "id": "bow_armor",
           "name": "钝头铆接船首甲",
           "radius_offset": 5.0,
@@ -7755,10 +8040,10 @@
         },
         {
           "arc_deg": 114.0,
-          "base_thickness": 17.5,
+          "base_thickness": 18.46,
           "center_angle_deg": -88.0,
           "default_material": "heavy_steel",
-          "hp": 1750.0,
+          "hp": 1846.2,
           "id": "port_armor",
           "name": "左舷超厚铁肋壁",
           "radius_offset": 5.6,
@@ -7766,10 +8051,10 @@
         },
         {
           "arc_deg": 114.0,
-          "base_thickness": 17.5,
+          "base_thickness": 18.46,
           "center_angle_deg": 88.0,
           "default_material": "heavy_steel",
-          "hp": 1750.0,
+          "hp": 1846.2,
           "id": "stbd_armor",
           "name": "右舷超厚铁肋壁",
           "radius_offset": 5.6,
@@ -7959,8 +8244,8 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 310.0,
-      "flux_max": 1950.0,
+      "flux_decay": 320.0,
+      "flux_max": 2200.0,
       "hull_max": 7200.0,
       "hull_polygon": [
         [
@@ -8097,7 +8382,7 @@
       "manual_slot_limit": 1.0,
       "mass": 285.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 138.0,
+      "max_speed": 98.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -8213,7 +8498,7 @@
           "template_ref": "sslot_tpl_6"
         }
       ],
-      "thrust_accel": 105.0,
+      "thrust_accel": 74.6,
       "total_energy": 112.0,
       "turn_rate_deg": 36.0,
       "unit_kind": "ship",
@@ -8305,7 +8590,8 @@
           "template_ref": "wslot_tpl_29"
         }
       ],
-      "zero_flux_speed_bonus": 32.0
+      "zero_flux_speed_bonus": 26.0,
+      "lock_range": 680.0
     },
     "pirate_sledgehead": {
       "active_system": {
@@ -8333,10 +8619,10 @@
       "armor_plates": [
         {
           "arc_deg": 74.0,
-          "base_thickness": 10.5,
+          "base_thickness": 11.92,
           "center_angle_deg": 0.0,
           "default_material": "heavy_steel",
-          "hp": 1050.0,
+          "hp": 1191.9,
           "id": "bow_armor",
           "name": "锻钢破岩撞锤甲",
           "radius_offset": 4.4,
@@ -8344,10 +8630,10 @@
         },
         {
           "arc_deg": 98.0,
-          "base_thickness": 4.0,
+          "base_thickness": 4.54,
           "center_angle_deg": -96.0,
           "default_material": "composite_standard",
-          "hp": 400.0,
+          "hp": 454.1,
           "id": "port_armor",
           "name": "左腰铆接甲",
           "radius_offset": 3.6,
@@ -8355,10 +8641,10 @@
         },
         {
           "arc_deg": 98.0,
-          "base_thickness": 4.0,
+          "base_thickness": 4.54,
           "center_angle_deg": 96.0,
           "default_material": "composite_standard",
-          "hp": 400.0,
+          "hp": 454.1,
           "id": "stbd_armor",
           "name": "右腰铆接甲",
           "radius_offset": 3.6,
@@ -8540,9 +8826,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 155.0,
-      "flux_max": 780.0,
-      "hull_max": 2650.0,
+      "flux_decay": 160.0,
+      "flux_max": 900.0,
+      "hull_max": 2700.0,
       "hull_polygon": [
         [
           29.0,
@@ -8658,7 +8944,7 @@
       "manual_slot_limit": 1.0,
       "mass": 112.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 242.0,
+      "max_speed": 178.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -8678,7 +8964,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 671.0,
+      "optical_range": 640.0,
       "overload_base_sec": 2.6,
       "playable_ship": true,
       "plume_defaults": {
@@ -8753,7 +9039,7 @@
           "template_ref": "sslot_tpl_9"
         }
       ],
-      "thrust_accel": 235.0,
+      "thrust_accel": 172.9,
       "total_energy": 44.0,
       "turn_rate_deg": 66.0,
       "unit_kind": "ship",
@@ -8797,7 +9083,8 @@
           "template_ref": "wslot_tpl_30"
         }
       ],
-      "zero_flux_speed_bonus": 55.0
+      "zero_flux_speed_bonus": 38.0,
+      "lock_range": 640.0
     },
     "pirate_stinger": {
       "active_system": {
@@ -8831,14 +9118,134 @@
       "can_strafe": false,
       "collision": {
         "hull_polygon": [
-          [12.5, -1.2], [10.8, -2.8], [9.2, -3.1], [7.5, -3.7],
-          [5.9, -4.3], [4.2, -4.2], [2.4, -8.7], [0.9, -8.9],
-          [-0.9, -10.0], [-2.4, -10.1], [-4.2, -13.0], [-5.9, -13.0],
-          [-7.5, -13.0], [-9.2, -12.5], [-10.8, -7.0], [-12.5, -3.2],
-          [-12.5, 3.1], [-10.8, 7.0], [-9.2, 12.5], [-7.5, 13.0],
-          [-5.9, 13.0], [-4.2, 13.0], [-2.4, 10.3], [-0.9, 10.0],
-          [0.9, 8.9], [2.4, 8.7], [4.2, 4.2], [5.9, 4.2],
-          [7.5, 3.7], [9.2, 3.1], [10.8, 2.8], [12.5, 1.2]
+          [
+            12.5,
+            -1.2
+          ],
+          [
+            10.8,
+            -2.8
+          ],
+          [
+            9.2,
+            -3.1
+          ],
+          [
+            7.5,
+            -3.7
+          ],
+          [
+            5.9,
+            -4.3
+          ],
+          [
+            4.2,
+            -4.2
+          ],
+          [
+            2.4,
+            -8.7
+          ],
+          [
+            0.9,
+            -8.9
+          ],
+          [
+            -0.9,
+            -10.0
+          ],
+          [
+            -2.4,
+            -10.1
+          ],
+          [
+            -4.2,
+            -13.0
+          ],
+          [
+            -5.9,
+            -13.0
+          ],
+          [
+            -7.5,
+            -13.0
+          ],
+          [
+            -9.2,
+            -12.5
+          ],
+          [
+            -10.8,
+            -7.0
+          ],
+          [
+            -12.5,
+            -3.2
+          ],
+          [
+            -12.5,
+            3.1
+          ],
+          [
+            -10.8,
+            7.0
+          ],
+          [
+            -9.2,
+            12.5
+          ],
+          [
+            -7.5,
+            13.0
+          ],
+          [
+            -5.9,
+            13.0
+          ],
+          [
+            -4.2,
+            13.0
+          ],
+          [
+            -2.4,
+            10.3
+          ],
+          [
+            -0.9,
+            10.0
+          ],
+          [
+            0.9,
+            8.9
+          ],
+          [
+            2.4,
+            8.7
+          ],
+          [
+            4.2,
+            4.2
+          ],
+          [
+            5.9,
+            4.2
+          ],
+          [
+            7.5,
+            3.7
+          ],
+          [
+            9.2,
+            3.1
+          ],
+          [
+            10.8,
+            2.8
+          ],
+          [
+            12.5,
+            1.2
+          ]
         ],
         "jam_radius": 0.0,
         "radius": 11.3,
@@ -8870,7 +9277,10 @@
           "hit_radius": 4.0,
           "hp": 60.0,
           "id": "eng_l",
-          "local_pos": [-11.8, -2.3],
+          "local_pos": [
+            -11.8,
+            -2.3
+          ],
           "name": "左超大加力喷口",
           "nozzle_angle_deg": 180.0,
           "thrust_weight": 1.0
@@ -8879,7 +9289,10 @@
           "hit_radius": 4.0,
           "hp": 60.0,
           "id": "eng_r",
-          "local_pos": [-11.8, 2.1],
+          "local_pos": [
+            -11.8,
+            2.1
+          ],
           "name": "右超大加力喷口",
           "nozzle_angle_deg": 180.0,
           "thrust_weight": 1.0
@@ -8887,24 +9300,144 @@
       ],
       "faction": "corsair",
       "flux_decay": 95.0,
-      "flux_max": 620.0,
-      "hull_max": 360.0,
+      "flux_max": 580.0,
+      "hull_max": 460.0,
       "hull_polygon": [
-        [12.5, -1.2], [10.8, -2.8], [9.2, -3.1], [7.5, -3.7],
-        [5.9, -4.3], [4.2, -4.2], [2.4, -8.7], [0.9, -8.9],
-        [-0.9, -10.0], [-2.4, -10.1], [-4.2, -13.0], [-5.9, -13.0],
-        [-7.5, -13.0], [-9.2, -12.5], [-10.8, -7.0], [-12.5, -3.2],
-        [-12.5, 3.1], [-10.8, 7.0], [-9.2, 12.5], [-7.5, 13.0],
-        [-5.9, 13.0], [-4.2, 13.0], [-2.4, 10.3], [-0.9, 10.0],
-        [0.9, 8.9], [2.4, 8.7], [4.2, 4.2], [5.9, 4.2],
-        [7.5, 3.7], [9.2, 3.1], [10.8, 2.8], [12.5, 1.2]
+        [
+          12.5,
+          -1.2
+        ],
+        [
+          10.8,
+          -2.8
+        ],
+        [
+          9.2,
+          -3.1
+        ],
+        [
+          7.5,
+          -3.7
+        ],
+        [
+          5.9,
+          -4.3
+        ],
+        [
+          4.2,
+          -4.2
+        ],
+        [
+          2.4,
+          -8.7
+        ],
+        [
+          0.9,
+          -8.9
+        ],
+        [
+          -0.9,
+          -10.0
+        ],
+        [
+          -2.4,
+          -10.1
+        ],
+        [
+          -4.2,
+          -13.0
+        ],
+        [
+          -5.9,
+          -13.0
+        ],
+        [
+          -7.5,
+          -13.0
+        ],
+        [
+          -9.2,
+          -12.5
+        ],
+        [
+          -10.8,
+          -7.0
+        ],
+        [
+          -12.5,
+          -3.2
+        ],
+        [
+          -12.5,
+          3.1
+        ],
+        [
+          -10.8,
+          7.0
+        ],
+        [
+          -9.2,
+          12.5
+        ],
+        [
+          -7.5,
+          13.0
+        ],
+        [
+          -5.9,
+          13.0
+        ],
+        [
+          -4.2,
+          13.0
+        ],
+        [
+          -2.4,
+          10.3
+        ],
+        [
+          -0.9,
+          10.0
+        ],
+        [
+          0.9,
+          8.9
+        ],
+        [
+          2.4,
+          8.7
+        ],
+        [
+          4.2,
+          4.2
+        ],
+        [
+          5.9,
+          4.2
+        ],
+        [
+          7.5,
+          3.7
+        ],
+        [
+          9.2,
+          3.1
+        ],
+        [
+          10.8,
+          2.8
+        ],
+        [
+          12.5,
+          1.2
+        ]
       ],
       "id": "pirate_stinger",
       "linear_drag": 0.28,
       "manual_slot_limit": 1.0,
       "mass": 20.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 375.0,
+      "max_speed": 265.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -8924,7 +9457,7 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 480.0,
+      "optical_range": 460.0,
       "overload_base_sec": 2.6,
       "playable_ship": true,
       "plume_defaults": {
@@ -8937,7 +9470,7 @@
       "repair_rate": 14.0,
       "role": "单向重装鱼雷轰炸机",
       "schema_version": 2.0,
-      "shield_efficiency": 1.0,
+      "shield_efficiency": 0.85,
       "shield_upkeep_per_sec": 0.0,
       "shields": [],
       "ship_class": "tiny",
@@ -8945,7 +9478,10 @@
         {
           "hp": 80.0,
           "id": "radar",
-          "local_pos": [2.0, 0.0],
+          "local_pos": [
+            2.0,
+            0.0
+          ],
           "name": "掠袭预警雷达",
           "type": "radar"
         }
@@ -8956,17 +9492,25 @@
         {
           "default_system": "radar_light",
           "id": "sys_intel_1",
-          "local_pos": [2.0, 0.0],
+          "local_pos": [
+            2.0,
+            0.0
+          ],
           "name": "雷达/情报槽",
           "template_ref": "sslot_tpl_2"
         }
       ],
-      "thrust_accel": 390.0,
+      "thrust_accel": 275.6,
       "total_energy": 26.0,
-      "turn_rate_deg": 185.0,
+      "turn_rate_deg": 180.0,
       "unit_kind": "ship",
       "visual": {
-        "draw_rect": [-12.5, -13.15, 25.0, 26.3],
+        "draw_rect": [
+          -12.5,
+          -13.15,
+          25.0,
+          26.3
+        ],
         "fallback_shape": "polygon",
         "neutral_color": "#cc6b49",
         "sprite_path": "res://assets/sprites/ships/pirate_stinger.png",
@@ -8976,35 +9520,51 @@
       "weapon_group_limit": 2.0,
       "weapon_mounts": [
         {
-          "allowed_categories": ["all"],
-          "allowed_slot_types": ["missile"],
+          "allowed_categories": [
+            "all"
+          ],
+          "allowed_slot_types": [
+            "missile"
+          ],
           "arc_deg": 40.0,
           "builtin": false,
           "default_group": 1.0,
           "default_weapon": "torpedo_heavy_aphe",
           "fixed": false,
           "id": "m_torp",
-          "local_pos": [3.8, -6.5],
+          "local_pos": [
+            3.8,
+            -6.5
+          ],
           "mount_angle_deg": 0.0,
           "name": "翼下重型鱼雷挂架",
           "slot_size": "small"
         },
         {
-          "allowed_categories": ["all"],
-          "allowed_slot_types": ["ballistic", "energy"],
+          "allowed_categories": [
+            "all"
+          ],
+          "allowed_slot_types": [
+            "ballistic",
+            "energy"
+          ],
           "arc_deg": 140.0,
           "builtin": false,
           "default_group": 2.0,
           "default_weapon": "pd_flak",
           "fixed": false,
           "id": "m_pd",
-          "local_pos": [-0.5, 9.7],
+          "local_pos": [
+            -0.5,
+            9.7
+          ],
           "mount_angle_deg": 0.0,
           "name": "翼缘防空副炮槽",
           "slot_size": "small"
         }
       ],
-      "zero_flux_speed_bonus": 70.0
+      "zero_flux_speed_bonus": 50.0,
+      "lock_range": 500.0
     },
     "planet_fortress_alpha": {
       "active_system": {},
@@ -9308,10 +9868,10 @@
       "armor_plates": [
         {
           "arc_deg": 58.0,
-          "base_thickness": 24.0,
+          "base_thickness": 23.0,
           "center_angle_deg": 0.0,
           "default_material": "composite_standard",
-          "hp": 2400.0,
+          "hp": 2300.0,
           "id": "bow_armor",
           "name": "前首重甲",
           "radius_offset": 6.6,
@@ -9319,10 +9879,10 @@
         },
         {
           "arc_deg": 58.0,
-          "base_thickness": 24.0,
+          "base_thickness": 23.0,
           "center_angle_deg": -60.0,
           "default_material": "composite_standard",
-          "hp": 2400.0,
+          "hp": 2300.0,
           "id": "port_fore_armor",
           "name": "左前重甲",
           "radius_offset": 6.6,
@@ -9330,10 +9890,10 @@
         },
         {
           "arc_deg": 58.0,
-          "base_thickness": 24.0,
+          "base_thickness": 23.0,
           "center_angle_deg": 60.0,
           "default_material": "composite_standard",
-          "hp": 2400.0,
+          "hp": 2300.0,
           "id": "stbd_fore_armor",
           "name": "右前重甲",
           "radius_offset": 6.6,
@@ -9341,10 +9901,10 @@
         },
         {
           "arc_deg": 58.0,
-          "base_thickness": 24.0,
+          "base_thickness": 23.0,
           "center_angle_deg": -120.0,
           "default_material": "composite_standard",
-          "hp": 2400.0,
+          "hp": 2300.0,
           "id": "port_aft_armor",
           "name": "左后重甲",
           "radius_offset": 6.6,
@@ -9352,10 +9912,10 @@
         },
         {
           "arc_deg": 58.0,
-          "base_thickness": 24.0,
+          "base_thickness": 23.0,
           "center_angle_deg": 120.0,
           "default_material": "composite_standard",
-          "hp": 2400.0,
+          "hp": 2300.0,
           "id": "stbd_aft_armor",
           "name": "右后重甲",
           "radius_offset": 6.6,
@@ -9549,7 +10109,7 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 300.0,
+      "flux_decay": 340.0,
       "flux_max": 6000.0,
       "hull_max": 16500.0,
       "hull_polygon": [
@@ -9691,7 +10251,7 @@
       "manual_slot_limit": 2.0,
       "mass": 600.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 90.0,
+      "max_speed": 68.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -9717,7 +10277,7 @@
           "room_type": "ew"
         }
       ],
-      "optical_range": 704.5,
+      "optical_range": 720.0,
       "overload_base_sec": 7.0,
       "playable_ship": true,
       "plume_defaults": {
@@ -9730,7 +10290,7 @@
       "repair_rate": 60.0,
       "role": "大型战列舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.85,
+      "shield_efficiency": 0.8,
       "shield_upkeep_per_sec": 30.0,
       "shields": [
         {
@@ -9854,9 +10414,9 @@
           "template_ref": "sslot_tpl_5"
         }
       ],
-      "thrust_accel": 58.0,
+      "thrust_accel": 43.8,
       "total_energy": 195.0,
-      "turn_rate_deg": 15.0,
+      "turn_rate_deg": 16.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -10006,7 +10566,8 @@
           "template_ref": "wslot_tpl_4"
         }
       ],
-      "zero_flux_speed_bonus": 25.0
+      "zero_flux_speed_bonus": 20.0,
+      "lock_range": 760.0
     },
     "warden": {
       "active_system": {
@@ -10035,10 +10596,10 @@
       "armor_plates": [
         {
           "arc_deg": 194.1,
-          "base_thickness": 13.5,
+          "base_thickness": 14.0,
           "center_angle_deg": 0.5,
           "default_material": "composite_standard",
-          "hp": 1350.0,
+          "hp": 1400.0,
           "id": "bow_armor",
           "name": "舰首装甲",
           "radius_offset": 5.0,
@@ -10046,10 +10607,10 @@
         },
         {
           "arc_deg": 69.9,
-          "base_thickness": 13.5,
+          "base_thickness": 14.0,
           "center_angle_deg": -131.5,
           "default_material": "composite_standard",
-          "hp": 1350.0,
+          "hp": 1400.0,
           "id": "port_armor",
           "name": "左舷装甲",
           "radius_offset": 5.0,
@@ -10057,10 +10618,10 @@
         },
         {
           "arc_deg": 69.7,
-          "base_thickness": 13.5,
+          "base_thickness": 14.0,
           "center_angle_deg": 132.3,
           "default_material": "composite_standard",
-          "hp": 1350.0,
+          "hp": 1400.0,
           "id": "stbd_armor",
           "name": "右舷装甲",
           "radius_offset": 5.0,
@@ -10210,9 +10771,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 182.0,
-      "flux_max": 2600.0,
-      "hull_max": 6600.0,
+      "flux_decay": 215.0,
+      "flux_max": 2700.0,
+      "hull_max": 6400.0,
       "hull_polygon": [
         [
           47.8,
@@ -10308,7 +10869,7 @@
       "manual_slot_limit": 1.0,
       "mass": 260.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 145.0,
+      "max_speed": 105.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -10334,7 +10895,7 @@
           "room_type": "ew"
         }
       ],
-      "optical_range": 685.0,
+      "optical_range": 690.0,
       "overload_base_sec": 5.0,
       "playable_ship": true,
       "plume_defaults": {
@@ -10347,7 +10908,7 @@
       "repair_rate": 38.0,
       "role": "中型巡洋舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.75,
+      "shield_efficiency": 0.72,
       "shield_upkeep_per_sec": 18.0,
       "shields": [
         {
@@ -10430,9 +10991,9 @@
           "template_ref": "sslot_tpl_2"
         }
       ],
-      "thrust_accel": 108.0,
+      "thrust_accel": 78.2,
       "total_energy": 105.0,
-      "turn_rate_deg": 32.0,
+      "turn_rate_deg": 34.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -10558,7 +11119,8 @@
           "template_ref": "wslot_tpl_37"
         }
       ],
-      "zero_flux_speed_bonus": 35.0
+      "zero_flux_speed_bonus": 28.0,
+      "lock_range": 700.0
     },
     "wreck": {
       "affiliation": {
