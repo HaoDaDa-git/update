@@ -1,63 +1,63 @@
 {
-  "patch_version": 16,
+  "patch_version": 17,
   "min_app_version": "2.3.0",
-  "notes": "17舰全套主动特技（开关充能池/爆发防空窗/长期协议）+ 碎星船坞·星门强袭三阶段战役地图与环境区",
+  "notes": "修复热更新清单CDN缓存滞后（自动优先低缓存源+陈旧复核）+ 17舰全套主动特技与碎星船坞三阶段战役地图",
   "files": [
     {
       "path": "data/combat_rules.json",
       "kind": "data",
       "size": 2135,
       "sha256": "f47cc3d4e96545751fd09c224a17ec49b576878a5ee2b77260fe1e743ffe7865",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v16-3ce4431e/data/combat_rules.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v17-c796e619/data/combat_rules.json"
     },
     {
       "path": "data/weapons.json",
       "kind": "data",
       "size": 26775,
       "sha256": "0f79ec305ba5180c220198d3ada6ab9b3020edc0f2059900742c708a1958482b",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v16-3ce4431e/data/weapons.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v17-c796e619/data/weapons.json"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
       "size": 10177,
       "sha256": "4a63bfca451dc97276b0f3dcc2f36b8b21837028746a425fc28f6fdc2bb01267",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v16-3ce4431e/data/systems.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v17-c796e619/data/systems.json"
     },
     {
       "path": "data/armors.json",
       "kind": "data",
       "size": 1434,
       "sha256": "8d345f8138d49abeb7cdd2402cf917847c261ccd69bf649d8f60184a1f3fa3e7",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v16-3ce4431e/data/armors.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v17-c796e619/data/armors.json"
     },
     {
       "path": "data/slot_templates.json",
       "kind": "data",
       "size": 17968,
       "sha256": "e9be7444835f2f80eb0e44f894fd1f3e8c83f7c624294b0c03146cae8ca6c2fa",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v16-3ce4431e/data/slot_templates.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v17-c796e619/data/slot_templates.json"
     },
     {
       "path": "data/units.json",
       "kind": "data",
       "size": 265790,
       "sha256": "330cd82603dafa946a1338569488725cd9923c691646770e26a01045d5e94a21",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v16-3ce4431e/data/units.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v17-c796e619/data/units.json"
     },
     {
       "path": "data/matchmaking.json",
       "kind": "data",
       "size": 12950,
       "sha256": "1acf8876ad6cd2cd94760f16afbf1ef72c488dc455b41ef9943a0752c5081d41",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v16-3ce4431e/data/matchmaking.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v17-c796e619/data/matchmaking.json"
     },
     {
-      "path": "pck/patch_v16.pck",
+      "path": "pck/patch_v17.pck",
       "kind": "pck",
-      "size": 3373216,
-      "sha256": "545df4b75fd75c25b4a659f8da6bbfcd5bb5fc57e20be07336b62058d7e19676",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v16-3ce4431e/pck/patch_v16.pck"
+      "size": 3409216,
+      "sha256": "f0a49acdc6abf4a79fb6d108f06fabc6e5d3e618e75592b988ca667399d0f56a",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v17-c796e619/pck/patch_v17.pck"
     }
   ]
 }
