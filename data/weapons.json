@@ -78,7 +78,8 @@
       "turn_rate_deg": 24.0,
       "turret_sprite": "turret_c_beam",
       "recoil_px": 2.0,
-      "sfx_fire": "fire_laser_loop",
+      "sfx_fire": "fire_wide_beam_start",
+      "sfx_fire_loop": "fire_wide_beam_loop",
       "vfx_muzzle": "laser"
     },
     "capital_nova_beam_copy": {
@@ -122,7 +123,8 @@
       "turn_rate_deg": 20.0,
       "turret_sprite": "turret_c_beam",
       "recoil_px": 2.0,
-      "sfx_fire": "fire_laser_loop",
+      "sfx_fire": "fire_wide_beam_start",
+      "sfx_fire_loop": "fire_wide_beam_loop",
       "vfx_muzzle": "laser"
     },
     "capital_siege_railgun": {
@@ -436,7 +438,8 @@
       "turn_rate_deg": 90.0,
       "turret_sprite": "turret_m_beam",
       "recoil_px": 1.0,
-      "sfx_fire": "fire_laser_loop",
+      "sfx_fire": "fire_beam_start",
+      "sfx_fire_loop": "fire_laser_loop",
       "vfx_muzzle": "laser"
     },
     "laser_point": {
@@ -521,7 +524,8 @@
       "turn_rate_deg": 55.0,
       "turret_sprite": "turret_l_wide_laser",
       "recoil_px": 1.5,
-      "sfx_fire": "fire_laser_loop",
+      "sfx_fire": "fire_wide_beam_start",
+      "sfx_fire_loop": "fire_wide_beam_loop",
       "vfx_muzzle": "laser"
     },
     "missile_cluster_emp": {

@@ -1,63 +1,63 @@
 {
-  "patch_version": 12,
+  "patch_version": 13,
   "min_app_version": "2.3.0",
-  "notes": "炮塔16套贴图与后坐力特效、战斗音效系统、小型舰锁敌跟首操控、全战舰与武器数值重平衡",
+  "notes": "写实科幻全套音效重做、持续激光起射与循环音分离、4类武器彩色单点射界指示、导弹命中护盾触发爆炸特效与溅射",
   "files": [
     {
       "path": "data/combat_rules.json",
       "kind": "data",
       "size": 1996,
       "sha256": "88c1026c0baa0dc9931f5cf5ccd4e1c78c758f810b3b7f15905a9c92a147fe53",
-      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v12-206d76e0/data/combat_rules.json"
+      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v13-73565774/data/combat_rules.json"
     },
     {
       "path": "data/weapons.json",
       "kind": "data",
-      "size": 26580,
-      "sha256": "62dd84d6a02660456d3f21001f877db3200e36615555a2afc6c09076e675e58e",
-      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v12-206d76e0/data/weapons.json"
+      "size": 26775,
+      "sha256": "0f79ec305ba5180c220198d3ada6ab9b3020edc0f2059900742c708a1958482b",
+      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v13-73565774/data/weapons.json"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
       "size": 10177,
       "sha256": "4a63bfca451dc97276b0f3dcc2f36b8b21837028746a425fc28f6fdc2bb01267",
-      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v12-206d76e0/data/systems.json"
+      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v13-73565774/data/systems.json"
     },
     {
       "path": "data/armors.json",
       "kind": "data",
       "size": 1434,
       "sha256": "8d345f8138d49abeb7cdd2402cf917847c261ccd69bf649d8f60184a1f3fa3e7",
-      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v12-206d76e0/data/armors.json"
+      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v13-73565774/data/armors.json"
     },
     {
       "path": "data/slot_templates.json",
       "kind": "data",
       "size": 17968,
       "sha256": "e9be7444835f2f80eb0e44f894fd1f3e8c83f7c624294b0c03146cae8ca6c2fa",
-      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v12-206d76e0/data/slot_templates.json"
+      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v13-73565774/data/slot_templates.json"
     },
     {
       "path": "data/units.json",
       "kind": "data",
       "size": 239293,
       "sha256": "99281d764dc4bb5fcab285a6622d3f8184584a86e5af1070738a460cf762ef03",
-      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v12-206d76e0/data/units.json"
+      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v13-73565774/data/units.json"
     },
     {
       "path": "data/matchmaking.json",
       "kind": "data",
       "size": 5444,
       "sha256": "6640a3bad6cb8d98180928c733ff480396453e83f1f39bb81ce56179d5a0f33e",
-      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v12-206d76e0/data/matchmaking.json"
+      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v13-73565774/data/matchmaking.json"
     },
     {
-      "path": "pck/patch_v12.pck",
+      "path": "pck/patch_v13.pck",
       "kind": "pck",
-      "size": 3141612,
-      "sha256": "c6b86588cc2c6b2896abd6725d25ce5a2625f5f9cc3527f0e9549650be230b0b",
-      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v12-206d76e0/pck/patch_v12.pck"
+      "size": 3197100,
+      "sha256": "7b8fadf32d2a1f3ef53ca964ebb18b9072b886123221d9c4a645bf713c43b43c",
+      "url": "https://cdn.jsdelivr.net/gh/HaoDaDa-git/update@patch-v13-73565774/pck/patch_v13.pck"
     }
   ]
 }
