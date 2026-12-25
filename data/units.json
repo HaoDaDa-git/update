@@ -3,18 +3,25 @@
   "units": {
     "aegis_arbiter": {
       "active_system": {
-        "accel_mult": 4.5,
-        "cooldown": 12.0,
-        "desc": "0.6s 爆发 +170 航速抢占狙击位（期间禁盾）",
-        "duration": 0.6,
-        "id": "vector_surge",
-        "instant_flux": 60.0,
-        "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "长矛矢量冲刺",
-        "post_damp_sec": 0.6,
-        "speed_bonus": 170.0,
-        "upkeep_flux": 0.0
+        "id": "slipstream_calibrator",
+        "name": "滑流狙击校准",
+        "desc": "不锁盾 0.9s 高速滑流拉距，随即 6.5s 超距校准（光束冷却压至≤0.35s、射程+25%、伤害+28%、弱点解析额外+25%贯穿，支持提前取消）",
+        "control_mode": "charge_burst",
+        "max_charges": 2,
+        "cooldown": 26.0,
+        "duration": 7.4,
+        "allow_early_cancel": true,
+        "min_cancel_elapsed_sec": 0.9,
+        "early_cancel_refund_max": 0.25,
+        "instant_flux": 240.0,
+        "upkeep_flux": 0.0,
+        "lock_shields": false,
+        "post_damp_sec": 0.4,
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/slipstream_calibrator_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -751,17 +758,30 @@
     },
     "aegis_bulwark": {
       "active_system": {
-        "cooldown": 15.0,
-        "damage_taken_mult": 0.5,
-        "desc": "4.0s 锁盾，全舰减伤 50%（正面截停冲撞）",
-        "duration": 4.0,
-        "id": "damper_field",
-        "instant_flux": 100.0,
-        "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "壁垒稳态力场",
-        "post_damp_sec": 0.0,
-        "upkeep_flux": 0.0
+        "id": "repulsor_bulwark",
+        "name": "斥力壁垒脉冲",
+        "desc": "280px 全向斥力波弹飞敌舰与残骸、清扫导弹并压缩震荡/EMP炮 60% 冷却；随后 5.5s 护盾能耗-28%、抗撞反伤-60%",
+        "control_mode": "charge_burst",
+        "max_charges": 2,
+        "cooldown": 24.0,
+        "duration": 5.5,
+        "instant_flux": 0.0,
+        "instant_hard_flux": 240.0,
+        "upkeep_flux": 0.0,
+        "lock_shields": false,
+        "anti_whiff_trim": {
+          "mode": "trim_ratio",
+          "trim_ratio": 0.6,
+          "filter_categories": [
+            "special",
+            "emp"
+          ]
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/repulsor_bulwark_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -1259,18 +1279,22 @@
     },
     "aegis_egret": {
       "active_system": {
-        "accel_mult": 4.5,
-        "cooldown": 10.0,
-        "desc": "0.6s 爆发 +200 航速护航补位（期间禁盾）",
-        "duration": 0.6,
-        "id": "vector_surge",
-        "instant_flux": 60.0,
-        "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "矢量护航跃迁",
-        "post_damp_sec": 0.6,
-        "speed_bonus": 200.0,
-        "upkeep_flux": 0.0
+        "id": "aegis_dome_net",
+        "name": "穹顶协同防空网",
+        "desc": "手动开关充能池：260px 防空力场削弱并减速来袭导弹/鱼雷，圈内友舰软负荷散热+20%，自身轻炮转速+30%（移速-18%）",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 10.0,
+        "full_recharge": 34.0,
+        "recharge_delay": 2.0,
+        "min_activate_energy": 20.0,
+        "upkeep_flux": 42.0,
+        "lock_shields": false,
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/aegis_dome_net_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -1876,18 +1900,29 @@
     },
     "aegis_prism": {
       "active_system": {
-        "cooldown": 12.0,
-        "desc": "5.0s 激光/能量武器输出倍率提升 +35%（产热同步上升）",
-        "duration": 5.0,
-        "fire_rate_mult": 1.35,
-        "id": "weapon_overdrive",
-        "instant_flux": 80.0,
+        "id": "prism_overfocus",
+        "name": "棱镜过聚焦光路",
+        "desc": "手动开关充能池：压缩能量武器 70% 冷却，开启期宽激光与能量武器射程+30%、伤害+35%且免除照射转速惩罚（船体转向-30%）",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 10.0,
+        "full_recharge": 42.0,
+        "recharge_delay": 2.5,
+        "min_activate_energy": 25.0,
+        "upkeep_flux": 85.0,
         "lock_shields": false,
-        "max_charges": 2.0,
-        "name": "光学聚焦超频",
-        "post_damp_sec": 0.0,
-        "upkeep_flux": 0.0,
-        "weapon_flux_mult": 1.35
+        "anti_whiff_trim": {
+          "mode": "trim_ratio",
+          "trim_ratio": 0.7,
+          "filter_slot_types": [
+            "energy"
+          ]
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/prism_overfocus_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -2428,18 +2463,29 @@
     },
     "aegis_prism_copy": {
       "active_system": {
-        "cooldown": 12.0,
-        "desc": "5.0s 激光/能量武器输出倍率提升 +35%（产热同步上升）",
-        "duration": 5.0,
-        "fire_rate_mult": 1.35,
-        "id": "weapon_overdrive",
-        "instant_flux": 80.0,
+        "id": "prism_overfocus",
+        "name": "棱镜过聚焦光路",
+        "desc": "手动开关充能池：压缩能量武器 70% 冷却，开启期宽激光与能量武器射程+30%、伤害+35%且免除照射转速惩罚（船体转向-30%）",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 10.0,
+        "full_recharge": 42.0,
+        "recharge_delay": 2.5,
+        "min_activate_energy": 25.0,
+        "upkeep_flux": 85.0,
         "lock_shields": false,
-        "max_charges": 2.0,
-        "name": "光学聚焦超频",
-        "post_damp_sec": 0.0,
-        "upkeep_flux": 0.0,
-        "weapon_flux_mult": 1.35
+        "anti_whiff_trim": {
+          "mode": "trim_ratio",
+          "trim_ratio": 0.7,
+          "filter_slot_types": [
+            "energy"
+          ]
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/prism_overfocus_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -2953,18 +2999,22 @@
     },
     "aegis_spectre": {
       "active_system": {
-        "accel_mult": 4.5,
-        "cooldown": 9.5,
-        "desc": "0.6s 爆发 +240 航速隐蔽切入（期间禁盾）",
-        "duration": 0.6,
-        "id": "vector_surge",
-        "instant_flux": 60.0,
+        "id": "optical_cloak_ambush",
+        "name": "光学折跃隐匿",
+        "desc": "手动开关充能池：锁盾并获得 88% 雷达隐蔽（150px 光学可见）与航速+32%；破隐或关隐后清零武器冷却、3.5s 射速+35% 且首轮保底 +120 EMP",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 9.0,
+        "full_recharge": 36.0,
+        "recharge_delay": 2.5,
+        "min_activate_energy": 20.0,
+        "upkeep_flux": 32.0,
         "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "隐身矢量切入",
-        "post_damp_sec": 0.6,
-        "speed_bonus": 240.0,
-        "upkeep_flux": 0.0
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/optical_cloak_ambush_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -3460,18 +3510,21 @@
     },
     "aegis_valkyrie": {
       "active_system": {
-        "accel_mult": 7.0,
-        "cooldown": 5.0,
-        "desc": "0.32s 微距全向矢量闪避 +260 航速（多充能，不锁盾）",
-        "duration": 0.32,
-        "id": "vector_surge",
-        "instant_flux": 25.0,
+        "id": "phase_blade_step",
+        "name": "相位瞬步·过载光刃",
+        "desc": "0.32s 瞬步闪避非光束弹道，随后 3.0s 航速+25% 并清零光刃冷却、保底强化下一次光刃（+55%伤/+25%范围/硬负荷）",
+        "control_mode": "charge_burst",
+        "max_charges": 3,
+        "cooldown": 14.0,
+        "duration": 3.32,
+        "instant_flux": 55.0,
+        "upkeep_flux": 0.0,
         "lock_shields": false,
-        "max_charges": 3.0,
-        "name": "微距全向闪避",
-        "post_damp_sec": 0.25,
-        "speed_bonus": 260.0,
-        "upkeep_flux": 0.0
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/phase_blade_step_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -4094,17 +4147,32 @@
     },
     "dreadnought": {
       "active_system": {
-        "cooldown": 16.0,
-        "damage_taken_mult": 0.5,
-        "desc": "4.0s 锁盾但全装甲/船体/设备减伤 50%（无持续产热）",
-        "duration": 4.0,
-        "id": "damper_field",
-        "instant_flux": 120.0,
-        "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "重型阻尼力场",
-        "post_damp_sec": 0.0,
-        "upkeep_flux": 0.0
+        "id": "flagship_overclock",
+        "name": "旗舰总闸超频协议",
+        "desc": "14s 旗舰决战协议（支持提前中止返冷）：压缩主炮 65% 冷却，脊轴光矛冷减半伤+35%，超大型主炮射速+40%，炮塔转速+60%，要塞盾维持归零",
+        "control_mode": "long_protocol",
+        "max_charges": 1,
+        "cooldown": 55.0,
+        "duration": 14.0,
+        "allow_early_cancel": true,
+        "early_cancel_refund_max": 0.35,
+        "instant_flux": 0.0,
+        "upkeep_flux": 165.0,
+        "lock_shields": false,
+        "anti_whiff_trim": {
+          "mode": "trim_ratio",
+          "trim_ratio": 0.65,
+          "filter_weapon_ids": [
+            "dreadnought_spinal_lance",
+            "capital_siege_railgun",
+            "capital_nova_beam"
+          ]
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/flagship_overclock_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -4902,18 +4970,23 @@
     },
     "falcon": {
       "active_system": {
-        "accel_mult": 4.5,
-        "cooldown": 10.0,
-        "desc": "0.6s 爆发 +220 航速并急停变向（期间禁盾）",
-        "duration": 0.6,
-        "id": "vector_surge",
-        "instant_flux": 60.0,
-        "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "矢量爆裂推进",
+        "id": "vector_brake_hunt",
+        "name": "矢量急停变轨",
+        "desc": "消除 85% 侧滑并 0.85s 爆发变轨（锁盾/+245速/转向+70%），随即转入 2.6s 猎杀稳态（压缩70%冷却、射速+45%、炮塔转速+65%、产热-35%）",
+        "control_mode": "charge_burst",
+        "max_charges": 2,
+        "cooldown": 16.0,
+        "duration": 3.45,
+        "lock_shields": false,
+        "lock_shields_phase_sec": 0.85,
+        "instant_flux": 90.0,
+        "upkeep_flux": 0.0,
         "post_damp_sec": 0.6,
-        "speed_bonus": 220.0,
-        "upkeep_flux": 0.0
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/vector_brake_hunt_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -5335,17 +5408,26 @@
     },
     "pirate_blacksail": {
       "active_system": {
-        "cooldown": 16.0,
-        "damage_taken_mult": 0.5,
-        "desc": "4.0s 锁盾，全装甲/船体减伤 50%（侧舷对轰或冲撞搏命）",
-        "duration": 4.0,
-        "id": "damper_field",
-        "instant_flux": 100.0,
+        "id": "blood_furnace",
+        "name": "海盗血燃炉",
+        "desc": "手动开关充能池：锁盾并每秒自损 1.2% 船体（保底15%），换取 42% 减伤、2.2× 软硬散热、航速+30% 及按损血 +18%~+42% 武器伤害",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 12.0,
+        "full_recharge": 46.0,
+        "recharge_delay": 3.0,
+        "min_activate_energy": 25.0,
+        "upkeep_flux": 0.0,
         "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "铁壁对轰阻尼",
-        "post_damp_sec": 0.0,
-        "upkeep_flux": 0.0
+        "anti_whiff_trim": {
+          "mode": "trim_ratio",
+          "trim_ratio": 0.5
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/blood_furnace_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -6025,18 +6107,30 @@
     },
     "pirate_cinderbelly": {
       "active_system": {
-        "accel_mult": 4.0,
-        "cooldown": 11.0,
-        "desc": "0.7s 三联火箭喷口满功率推射 +190 航速（期间禁盾）",
-        "duration": 0.7,
-        "id": "vector_surge",
-        "instant_flux": 90.0,
-        "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "燃囊逃逸推进",
-        "post_damp_sec": 0.6,
-        "speed_bonus": 190.0,
-        "upkeep_flux": 0.0
+        "id": "cinder_salvo_dump",
+        "name": "燃囊紧急齐射",
+        "desc": "立即清零全部导弹/鱼雷冷却，4.5s 内导弹/鱼雷射速翻倍、初速+30%、追踪+40%，并同步触发 1.1s 反向逃逸推力（支持提前中止）",
+        "control_mode": "long_protocol",
+        "max_charges": 1,
+        "cooldown": 34.0,
+        "duration": 4.5,
+        "allow_early_cancel": true,
+        "early_cancel_refund_max": 0.35,
+        "instant_flux": 0.0,
+        "instant_hard_flux": 280.0,
+        "upkeep_flux": 0.0,
+        "lock_shields": false,
+        "anti_whiff_trim": {
+          "mode": "zero",
+          "filter_categories": [
+            "missile"
+          ]
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/cinder_salvo_dump_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -6604,26 +6698,25 @@
     },
     "pirate_hookjaw": {
       "active_system": {
-        "accel_mult": 4.6,
-        "behaviors": [
-          {
-            "actions": [],
-            "id": "rule_1",
-            "once": true,
-            "trigger": "on_skill_activate"
-          }
-        ],
-        "cooldown": 9.5,
-        "desc": "0.6s 化学尾推超载爆发 +230 航速（期间禁盾，无侧移）",
-        "duration": 1.0,
-        "id": "vector_surge",
-        "instant_flux": 55.0,
+        "id": "anchor_drift_barrage",
+        "name": "甩尾锚链喷口",
+        "desc": "2.4s 锁盾甩尾绕后：转向角速度×2.4、推力+210，立即清零全武器冷却并赋予射速+85%、弹速+25%、产热-40%",
+        "control_mode": "charge_burst",
+        "max_charges": 2,
+        "cooldown": 18.0,
+        "duration": 2.4,
+        "instant_flux": 110.0,
+        "upkeep_flux": 0.0,
         "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "超载化学加力",
-        "post_damp_sec": 0.55,
-        "speed_bonus": 230.0,
-        "upkeep_flux": 0.0
+        "post_damp_sec": 0.45,
+        "anti_whiff_trim": {
+          "mode": "zero"
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/anchor_drift_barrage_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -7192,17 +7285,29 @@
     },
     "pirate_iron_leviathan": {
       "active_system": {
-        "cooldown": 17.0,
-        "damage_taken_mult": 0.5,
-        "desc": "4.5s 锁盾，全舰减伤 50%（双叉攻城钳冲撞搏杀）",
-        "duration": 4.5,
-        "id": "damper_field",
-        "instant_flux": 100.0,
-        "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "攻城钳铁壁阻尼",
-        "post_damp_sec": 0.0,
-        "upkeep_flux": 0.0
+        "id": "gravity_siege_maw",
+        "name": "工业引力拖曳钳",
+        "desc": "手动开关充能池：舰首 480px×±30° 引力拖束牵引敌舰（减速35%）与残骸；吸入残骸当场碾爆 360° 碎片高爆冲击并修复 10% 装甲",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 12.0,
+        "full_recharge": 52.0,
+        "recharge_delay": 3.0,
+        "min_activate_energy": 25.0,
+        "upkeep_flux": 140.0,
+        "lock_shields": false,
+        "anti_whiff_trim": {
+          "mode": "trim_ratio",
+          "trim_ratio": 0.5,
+          "filter_categories": [
+            "high_explosive"
+          ]
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/gravity_siege_maw_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -8005,18 +8110,29 @@
     },
     "pirate_ironrib": {
       "active_system": {
-        "cooldown": 12.5,
-        "desc": "5.0s 全舰实弹炮廊射速 +40%（产热同步提升，配合高逸散速射齐轰）",
-        "duration": 5.0,
-        "fire_rate_mult": 1.4,
-        "id": "weapon_overdrive",
-        "instant_flux": 80.0,
+        "id": "broadside_overpressure",
+        "name": "双舷火药超压",
+        "desc": "手动开关充能池：压缩实弹炮廊 60% 冷却，开启期实弹射速+55%、弹速+28%、对装甲与残骸伤害+25%、转速+40%；换舷时可随时关停省热",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 11.0,
+        "full_recharge": 38.0,
+        "recharge_delay": 2.5,
+        "min_activate_energy": 20.0,
+        "upkeep_flux": 95.0,
         "lock_shields": false,
-        "max_charges": 2.0,
-        "name": "双舷装弹超压",
-        "post_damp_sec": 0.0,
-        "upkeep_flux": 0.0,
-        "weapon_flux_mult": 1.35
+        "anti_whiff_trim": {
+          "mode": "trim_ratio",
+          "trim_ratio": 0.6,
+          "filter_slot_types": [
+            "ballistic"
+          ]
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/broadside_overpressure_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -8595,18 +8711,24 @@
     },
     "pirate_sledgehead": {
       "active_system": {
-        "accel_mult": 5.0,
-        "cooldown": 9.5,
-        "desc": "0.75s 三联化学尾推超载突进 +270 航速（配锻钢撞锤极低反伤）",
-        "duration": 0.75,
-        "id": "vector_surge",
-        "instant_flux": 55.0,
+        "id": "hydraulic_siege_ram",
+        "name": "液压攻城撞锤",
+        "desc": "2.6s 直线冲锋（支持提前刹停返冷）：+300速、撞击×2.8、自伤12%；撞舰+160 EMP，撞碎残骸不减速化散弹，撞击或刹停刷新双腰炮并 2.5s 射速+50%",
+        "control_mode": "long_protocol",
+        "max_charges": 1,
+        "cooldown": 26.0,
+        "duration": 2.6,
+        "allow_early_cancel": true,
+        "early_cancel_refund_max": 0.35,
+        "instant_flux": 130.0,
+        "upkeep_flux": 0.0,
         "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "液压破阵冲撞",
-        "post_damp_sec": 0.55,
-        "speed_bonus": 270.0,
-        "upkeep_flux": 0.0
+        "post_damp_sec": 0.5,
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/hydraulic_siege_ram_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -9088,18 +9210,28 @@
     },
     "pirate_stinger": {
       "active_system": {
-        "accel_mult": 6.5,
-        "cooldown": 8.0,
-        "desc": "0.75s 紧急加力脱离 +300 航速（单向高速掠袭）",
-        "duration": 0.75,
-        "id": "vector_surge",
-        "instant_flux": 35.0,
-        "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "紧急加力脱离",
-        "post_damp_sec": 0.45,
-        "speed_bonus": 300.0,
-        "upkeep_flux": 0.0
+        "id": "lox_overdrive_run",
+        "name": "液氧过载掠袭",
+        "desc": "1.8s 前向极速+285并免疫减速；清零鱼雷冷却并保底赋予下轮鱼雷 1.55×初速、0.9s 免点防拦截与伤害+20%",
+        "control_mode": "charge_burst",
+        "max_charges": 2,
+        "cooldown": 16.0,
+        "duration": 1.8,
+        "instant_flux": 70.0,
+        "upkeep_flux": 0.0,
+        "lock_shields": false,
+        "post_damp_sec": 0.5,
+        "anti_whiff_trim": {
+          "mode": "zero",
+          "filter_categories": [
+            "missile"
+          ]
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/lox_overdrive_run_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -9845,17 +9977,22 @@
     },
     "titan": {
       "active_system": {
-        "cooldown": 15.0,
-        "damage_taken_mult": 0.5,
-        "desc": "3.5s 锁盾但全装甲/船体/设备减伤 50%（无持续产热）",
-        "duration": 3.5,
-        "id": "damper_field",
-        "instant_flux": 100.0,
+        "id": "flux_transfer_damper",
+        "name": "负荷转移阻尼场",
+        "desc": "手动开关充能池：锁盾并获得 52% 全结构减伤，同时以 1.8× 散热速率直接排空硬负荷；可随时手动关闭立即举盾",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 10.0,
+        "full_recharge": 44.0,
+        "recharge_delay": 3.0,
+        "min_activate_energy": 25.0,
+        "upkeep_flux": 0.0,
         "lock_shields": true,
-        "max_charges": 2.0,
-        "name": "阻尼力场",
-        "post_damp_sec": 0.0,
-        "upkeep_flux": 0.0
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/flux_transfer_damper_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -10571,19 +10708,26 @@
     },
     "warden": {
       "active_system": {
-        "cooldown": 14.0,
-        "desc": "4.0s 射速+45% / 转速+30% / 产热-30%",
-        "duration": 4.0,
-        "fire_rate_mult": 1.45,
-        "flux_cost_mult": 0.7,
-        "id": "weapon_overdrive",
-        "instant_flux": 0.0,
+        "id": "dual_bus_dispatch",
+        "name": "双总线能量调度",
+        "desc": "手动开关充能池：压缩全武器 50% 冷却；开盾时护盾转速+70%且受击吸收 30% 转化为武器加速冷却；关盾时射速+45%、产热-35%",
+        "control_mode": "toggle_pool",
+        "energy_max": 100.0,
+        "full_duration": 11.0,
+        "full_recharge": 38.0,
+        "recharge_delay": 2.5,
+        "min_activate_energy": 20.0,
+        "upkeep_flux": 48.0,
         "lock_shields": false,
-        "max_charges": 1.0,
-        "name": "武器超频馈送",
-        "post_damp_sec": 0.0,
-        "turn_rate_mult": 1.3,
-        "upkeep_flux": 45.0
+        "anti_whiff_trim": {
+          "mode": "trim_ratio",
+          "trim_ratio": 0.5
+        },
+        "effect_script": {
+          "enabled": true,
+          "script_path": "res://sim/effects/skills/dual_bus_dispatch_effect.gd",
+          "params": {}
+        }
       },
       "affiliation": {
         "counts_for_fleet_score": true,
@@ -11188,6 +11332,758 @@
         "tint_by_team": false
       },
       "weapon_mounts": []
+    },
+    "campaign_frontier_fortress": {
+      "active_system": {},
+      "affiliation": {
+        "counts_for_fleet_score": false,
+        "initial_team": "neutral",
+        "kill_score_reward": 450.0,
+        "neutral_hostility": "passive"
+      },
+      "armor_plates": [
+        {
+          "arc_deg": 86.0,
+          "center_angle_deg": 0.0,
+          "id": "fort_east",
+          "name": "东向要塞装甲",
+          "template_ref": "ap_fortress_bastion"
+        },
+        {
+          "arc_deg": 86.0,
+          "center_angle_deg": 90.0,
+          "id": "fort_south",
+          "name": "南向要塞装甲",
+          "template_ref": "ap_fortress_bastion"
+        },
+        {
+          "arc_deg": 86.0,
+          "center_angle_deg": 180.0,
+          "id": "fort_west",
+          "name": "西向要塞装甲",
+          "template_ref": "ap_fortress_bastion"
+        },
+        {
+          "arc_deg": 86.0,
+          "center_angle_deg": -90.0,
+          "id": "fort_north",
+          "name": "北向要塞装甲",
+          "template_ref": "ap_fortress_bastion"
+        }
+      ],
+      "auto_vent_mult": 2.0,
+      "base_deployment_cost": 0.0,
+      "base_power_score": 45.0,
+      "capture": {
+        "capturable": false,
+        "capture_radius": 340.0,
+        "capture_score_per_sec": 2.0,
+        "capture_time_sec": 10.0,
+        "contested_blocks_weapons": false,
+        "on_capture": {
+          "activate_shields": true,
+          "activate_weapons": true,
+          "repair_components_ratio": 0.5,
+          "restore_armor_ratio": 0.5,
+          "share_radar": true
+        },
+        "require_neutralize_first": true
+      },
+      "collision": {
+        "hull_polygon": [],
+        "jam_radius": 0.0,
+        "radius": 112.0,
+        "shape_type": "circle"
+      },
+      "combat_flags": {
+        "attackable": true,
+        "blocks_beams": true,
+        "blocks_movement": true,
+        "blocks_projectiles": true,
+        "blocks_sight": true,
+        "can_be_locked_by_player": true,
+        "can_be_targeted_by_auto_weapon": true,
+        "destructible_components_only": false,
+        "has_health": true,
+        "on_destroy": "neutralize_and_rebuild",
+        "rebuild_blocks_capture": true,
+        "respawn_time_sec": 75.0
+      },
+      "default_manual_group": 0.0,
+      "engines": [],
+      "faction": "neutral",
+      "flux_decay": 450.0,
+      "flux_max": 6500.0,
+      "hull_max": 14000.0,
+      "id": "campaign_frontier_fortress",
+      "manual_slot_limit": 0.0,
+      "mobility": {
+        "can_rotate": false,
+        "can_strafe": false,
+        "is_immobile": true,
+        "mass": 999999.0,
+        "max_speed": 0.0,
+        "passive_spin_deg_per_sec": 0.0,
+        "thrust_accel": 0.0,
+        "turn_rate_deg": 0.0
+      },
+      "name": "前沿武装要塞炮台",
+      "optical_range": 750.0,
+      "overload_base_sec": 4.0,
+      "playable_ship": false,
+      "plume_defaults": {
+        "template_ref": "plume_disabled"
+      },
+      "repair_rate": 32.0,
+      "role": "前沿防御要塞（存活期间为轨道母坞核心提供相位无敌屏障）",
+      "schema_version": 2.0,
+      "shield_efficiency": 0.7,
+      "shield_upkeep_per_sec": 20.0,
+      "shields": [
+        {
+          "default_angle_deg": 0.0,
+          "id": "sh_fortress",
+          "local_offset": [
+            0.0,
+            0.0
+          ],
+          "name": "要塞全向护盾",
+          "radius": 142.0,
+          "template_ref": "sh_fortress_omni"
+        }
+      ],
+      "ship_class": "capital",
+      "subsystems": [],
+      "system_slots": [
+        {
+          "default_system": "radar_medium",
+          "id": "sys_radar",
+          "local_pos": [
+            0.0,
+            0.0
+          ],
+          "name": "要塞雷达站",
+          "template_ref": "sslot_fortress_radar"
+        },
+        {
+          "default_system": "",
+          "id": "sys_shield",
+          "local_pos": [
+            0.0,
+            0.0
+          ],
+          "name": "要塞护盾发生器",
+          "template_ref": "sslot_fortress_shield"
+        }
+      ],
+      "total_energy": 200.0,
+      "unit_kind": "structure",
+      "visual": {
+        "draw_rect": [
+          -115.0,
+          -115.0,
+          230.0,
+          230.0
+        ],
+        "fallback_shape": "circle",
+        "neutral_color": "#9aa8b8",
+        "sprite_path": "",
+        "sprite_rotation_deg": 0.0,
+        "tint_by_team": true
+      },
+      "weapon_group_limit": 1.0,
+      "weapon_mounts": [
+        {
+          "id": "ff_e",
+          "name": "东向磁轨炮",
+          "local_pos": [
+            116.0,
+            0.0
+          ],
+          "mount_angle_deg": 0.0,
+          "default_group": 1.0,
+          "default_weapon": "ap_railgun",
+          "template_ref": "wslot_fortress_heavy_360"
+        },
+        {
+          "id": "ff_w",
+          "name": "西向高爆炮",
+          "local_pos": [
+            -116.0,
+            0.0
+          ],
+          "mount_angle_deg": 180.0,
+          "default_group": 1.0,
+          "default_weapon": "he_cannon",
+          "template_ref": "wslot_fortress_heavy_360"
+        },
+        {
+          "id": "ff_n",
+          "name": "北向近防炮",
+          "local_pos": [
+            0.0,
+            -116.0
+          ],
+          "mount_angle_deg": -90.0,
+          "default_group": 1.0,
+          "default_weapon": "pd_flak",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "point_defense",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "arc_deg": 360.0,
+          "fixed": false,
+          "builtin": true,
+          "manual": false,
+          "mount_hp_mult": 1.6
+        },
+        {
+          "id": "ff_s",
+          "name": "南向近防炮",
+          "local_pos": [
+            0.0,
+            116.0
+          ],
+          "mount_angle_deg": 90.0,
+          "default_group": 1.0,
+          "default_weapon": "pd_flak",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "point_defense",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "arc_deg": 360.0,
+          "fixed": false,
+          "builtin": true,
+          "manual": false,
+          "mount_hp_mult": 1.6
+        }
+      ]
+    },
+    "campaign_dockyard_core": {
+      "active_system": {},
+      "affiliation": {
+        "counts_for_fleet_score": false,
+        "initial_team": "neutral",
+        "kill_score_reward": 2000.0,
+        "neutral_hostility": "passive"
+      },
+      "armor_plates": [
+        {
+          "arc_deg": 86.0,
+          "center_angle_deg": 0.0,
+          "id": "fort_east",
+          "name": "东向要塞装甲",
+          "template_ref": "ap_fortress_bastion"
+        },
+        {
+          "arc_deg": 86.0,
+          "center_angle_deg": 90.0,
+          "id": "fort_south",
+          "name": "南向要塞装甲",
+          "template_ref": "ap_fortress_bastion"
+        },
+        {
+          "arc_deg": 86.0,
+          "center_angle_deg": 180.0,
+          "id": "fort_west",
+          "name": "西向要塞装甲",
+          "template_ref": "ap_fortress_bastion"
+        },
+        {
+          "arc_deg": 86.0,
+          "center_angle_deg": -90.0,
+          "id": "fort_north",
+          "name": "北向要塞装甲",
+          "template_ref": "ap_fortress_bastion"
+        }
+      ],
+      "auto_vent_mult": 2.0,
+      "base_deployment_cost": 0.0,
+      "base_power_score": 45.0,
+      "capture": {
+        "capturable": false,
+        "capture_radius": 340.0,
+        "capture_score_per_sec": 2.0,
+        "capture_time_sec": 10.0,
+        "contested_blocks_weapons": false,
+        "on_capture": {
+          "activate_shields": true,
+          "activate_weapons": true,
+          "repair_components_ratio": 0.5,
+          "restore_armor_ratio": 0.5,
+          "share_radar": true
+        },
+        "require_neutralize_first": true
+      },
+      "collision": {
+        "hull_polygon": [],
+        "jam_radius": 0.0,
+        "radius": 150.0,
+        "shape_type": "circle"
+      },
+      "combat_flags": {
+        "attackable": true,
+        "blocks_beams": true,
+        "blocks_movement": true,
+        "blocks_projectiles": true,
+        "blocks_sight": true,
+        "can_be_locked_by_player": true,
+        "can_be_targeted_by_auto_weapon": true,
+        "destructible_components_only": false,
+        "has_health": true,
+        "on_destroy": "permanently_destroyed",
+        "rebuild_blocks_capture": true,
+        "respawn_time_sec": 9999.0
+      },
+      "default_manual_group": 0.0,
+      "engines": [],
+      "faction": "neutral",
+      "flux_decay": 780.0,
+      "flux_max": 12000.0,
+      "hull_max": 48000.0,
+      "id": "campaign_dockyard_core",
+      "manual_slot_limit": 0.0,
+      "mobility": {
+        "can_rotate": false,
+        "can_strafe": false,
+        "is_immobile": true,
+        "mass": 999999.0,
+        "max_speed": 0.0,
+        "passive_spin_deg_per_sec": 0.0,
+        "thrust_accel": 0.0,
+        "turn_rate_deg": 0.0
+      },
+      "name": "轨道母坞核心",
+      "optical_range": 750.0,
+      "overload_base_sec": 4.0,
+      "playable_ship": false,
+      "plume_defaults": {
+        "template_ref": "plume_disabled"
+      },
+      "repair_rate": 32.0,
+      "role": "阵营轨道母坞反应堆核心（摧毁敌方母坞核心立即获胜）",
+      "schema_version": 2.0,
+      "shield_efficiency": 0.7,
+      "shield_upkeep_per_sec": 20.0,
+      "shields": [
+        {
+          "id": "sh_core_n",
+          "name": "外环护盾发生器·北",
+          "local_offset": [
+            0.0,
+            0.0
+          ],
+          "radius": 188.0,
+          "coverage_deg": 175.0,
+          "default_angle_deg": -90.0,
+          "can_rotate": false,
+          "deploy_time": 0.6,
+          "turn_rate_deg": 0.0,
+          "rotate_range_deg": 0.0
+        },
+        {
+          "id": "sh_core_s",
+          "name": "外环护盾发生器·南",
+          "local_offset": [
+            0.0,
+            0.0
+          ],
+          "radius": 188.0,
+          "coverage_deg": 175.0,
+          "default_angle_deg": 90.0,
+          "can_rotate": false,
+          "deploy_time": 0.6,
+          "turn_rate_deg": 0.0,
+          "rotate_range_deg": 0.0
+        }
+      ],
+      "ship_class": "capital",
+      "subsystems": [],
+      "system_slots": [
+        {
+          "default_system": "radar_medium",
+          "id": "sys_radar",
+          "local_pos": [
+            0.0,
+            0.0
+          ],
+          "name": "要塞雷达站",
+          "template_ref": "sslot_fortress_radar"
+        },
+        {
+          "default_system": "",
+          "id": "sys_shield",
+          "local_pos": [
+            0.0,
+            0.0
+          ],
+          "name": "要塞护盾发生器",
+          "template_ref": "sslot_fortress_shield"
+        }
+      ],
+      "total_energy": 200.0,
+      "unit_kind": "structure",
+      "visual": {
+        "draw_rect": [
+          -154.0,
+          -154.0,
+          308.0,
+          308.0
+        ],
+        "fallback_shape": "circle",
+        "neutral_color": "#9aa8b8",
+        "sprite_path": "",
+        "sprite_rotation_deg": 0.0,
+        "tint_by_team": true
+      },
+      "weapon_group_limit": 1.0,
+      "weapon_mounts": [
+        {
+          "id": "core_pd_ne",
+          "name": "近防炮塔·东北",
+          "local_pos": [
+            108.0,
+            -108.0
+          ],
+          "mount_angle_deg": -45.0,
+          "default_group": 1.0,
+          "default_weapon": "pd_flak",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "point_defense",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "arc_deg": 360.0,
+          "fixed": false,
+          "builtin": true,
+          "manual": false,
+          "mount_hp_mult": 1.6
+        },
+        {
+          "id": "core_pd_se",
+          "name": "近防炮塔·东南",
+          "local_pos": [
+            108.0,
+            108.0
+          ],
+          "mount_angle_deg": 45.0,
+          "default_group": 1.0,
+          "default_weapon": "pd_flak",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "point_defense",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "arc_deg": 360.0,
+          "fixed": false,
+          "builtin": true,
+          "manual": false,
+          "mount_hp_mult": 1.6
+        },
+        {
+          "id": "core_pd_nw",
+          "name": "近防炮塔·西北",
+          "local_pos": [
+            -108.0,
+            -108.0
+          ],
+          "mount_angle_deg": -135.0,
+          "default_group": 1.0,
+          "default_weapon": "pd_flak",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "point_defense",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "arc_deg": 360.0,
+          "fixed": false,
+          "builtin": true,
+          "manual": false,
+          "mount_hp_mult": 1.6
+        },
+        {
+          "id": "core_pd_sw",
+          "name": "近防炮塔·西南",
+          "local_pos": [
+            -108.0,
+            108.0
+          ],
+          "mount_angle_deg": 135.0,
+          "default_group": 1.0,
+          "default_weapon": "pd_flak",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "point_defense",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "arc_deg": 360.0,
+          "fixed": false,
+          "builtin": true,
+          "manual": false,
+          "mount_hp_mult": 1.6
+        },
+        {
+          "id": "core_gun_e",
+          "name": "母坞防御炮·东",
+          "local_pos": [
+            152.0,
+            0.0
+          ],
+          "mount_angle_deg": 0.0,
+          "default_group": 1.0,
+          "default_weapon": "laser_beam",
+          "template_ref": "wslot_fortress_heavy_360"
+        },
+        {
+          "id": "core_gun_w",
+          "name": "母坞防御炮·西",
+          "local_pos": [
+            -152.0,
+            0.0
+          ],
+          "mount_angle_deg": 180.0,
+          "default_group": 1.0,
+          "default_weapon": "laser_beam",
+          "template_ref": "wslot_fortress_heavy_360"
+        }
+      ]
+    },
+    "campaign_supply_transport": {
+      "schema_version": 2.0,
+      "id": "campaign_supply_transport",
+      "name": "武装补给运输母船",
+      "role": "阶段二高价值重甲无盾运输舰（护送抵达星门 +18% 进度；击毁敌方 +12% 进度与 600 分）",
+      "unit_kind": "ship",
+      "playable_ship": false,
+      "ship_class": "large",
+      "faction": "neutral",
+      "total_energy": 160.0,
+      "hull_max": 12500.0,
+      "flux_max": 3200.0,
+      "flux_decay": 240.0,
+      "auto_vent_mult": 2.0,
+      "shield_efficiency": 1.0,
+      "shield_upkeep_per_sec": 0.0,
+      "max_speed": 86.0,
+      "thrust_accel": 95.0,
+      "turn_rate_deg": 24.0,
+      "optical_range": 700.0,
+      "radius": 52.0,
+      "weapon_group_limit": 1.0,
+      "default_manual_group": 0.0,
+      "manual_slot_limit": 0.0,
+      "base_power_score": 30.0,
+      "base_deployment_cost": 0.0,
+      "affiliation": {
+        "counts_for_fleet_score": false,
+        "initial_team": "neutral",
+        "kill_score_reward": 600.0,
+        "neutral_hostility": "passive"
+      },
+      "combat_flags": {
+        "has_health": true,
+        "attackable": true,
+        "can_be_targeted_by_auto_weapon": true,
+        "can_be_locked_by_player": true,
+        "blocks_projectiles": true,
+        "blocks_beams": true,
+        "blocks_sight": false,
+        "blocks_movement": true,
+        "destructible_components_only": false,
+        "on_destroy": "permanently_destroyed",
+        "respawn_time_sec": 9999.0
+      },
+      "mobility": {
+        "is_immobile": false,
+        "can_rotate": true,
+        "can_strafe": false,
+        "mass": 720.0,
+        "max_speed": 86.0,
+        "thrust_accel": 95.0,
+        "turn_rate_deg": 24.0
+      },
+      "collision": {
+        "shape_type": "polygon",
+        "radius": 52.0,
+        "hull_polygon": [
+          [
+            56,
+            -16
+          ],
+          [
+            56,
+            16
+          ],
+          [
+            28,
+            34
+          ],
+          [
+            -42,
+            34
+          ],
+          [
+            -56,
+            18
+          ],
+          [
+            -56,
+            -18
+          ],
+          [
+            -42,
+            -34
+          ],
+          [
+            28,
+            -34
+          ]
+        ]
+      },
+      "visual": {
+        "sprite_path": "",
+        "fallback_shape": "polygon",
+        "draw_rect": [
+          -58.0,
+          -38.0,
+          116.0,
+          76.0
+        ],
+        "tint_by_team": true,
+        "neutral_color": "#d8c47a"
+      },
+      "armor_plates": [
+        {
+          "id": "tr_bow",
+          "name": "舰首货舱甲",
+          "shape_mode": "hull_sector",
+          "center_angle_deg": 0.0,
+          "arc_deg": 86.0,
+          "radius_offset": 6.0,
+          "base_thickness": 22.0,
+          "default_material": "composite_standard"
+        },
+        {
+          "id": "tr_port",
+          "name": "左舷重货甲",
+          "shape_mode": "hull_sector",
+          "center_angle_deg": -90.0,
+          "arc_deg": 100.0,
+          "radius_offset": 6.0,
+          "base_thickness": 20.0,
+          "default_material": "composite_standard"
+        },
+        {
+          "id": "tr_stbd",
+          "name": "右舷重货甲",
+          "shape_mode": "hull_sector",
+          "center_angle_deg": 90.0,
+          "arc_deg": 100.0,
+          "radius_offset": 6.0,
+          "base_thickness": 20.0,
+          "default_material": "composite_standard"
+        }
+      ],
+      "shields": [],
+      "engines": [
+        {
+          "id": "tr_eng_l",
+          "name": "左货推",
+          "hp": 520.0,
+          "local_pos": [
+            -52.0,
+            -14.0
+          ],
+          "hit_radius": 10.0,
+          "thrust_weight": 0.5,
+          "nozzle_angle_deg": 180.0
+        },
+        {
+          "id": "tr_eng_r",
+          "name": "右货推",
+          "hp": 520.0,
+          "local_pos": [
+            -52.0,
+            14.0
+          ],
+          "hit_radius": 10.0,
+          "thrust_weight": 0.5,
+          "nozzle_angle_deg": 180.0
+        }
+      ],
+      "subsystems": [],
+      "weapon_mounts": [
+        {
+          "id": "tr_pd_f",
+          "name": "前自卫近防",
+          "local_pos": [
+            30.0,
+            0.0
+          ],
+          "mount_angle_deg": 0.0,
+          "default_group": 1.0,
+          "default_weapon": "pd_flak",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "point_defense",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "arc_deg": 360.0,
+          "fixed": false,
+          "builtin": true,
+          "manual": false,
+          "mount_hp_mult": 1.6
+        },
+        {
+          "id": "tr_pd_a",
+          "name": "后自卫近防",
+          "local_pos": [
+            -28.0,
+            0.0
+          ],
+          "mount_angle_deg": 180.0,
+          "default_group": 1.0,
+          "default_weapon": "pd_flak",
+          "slot_size": "small",
+          "allowed_slot_types": [
+            "point_defense",
+            "ballistic"
+          ],
+          "allowed_categories": [
+            "all"
+          ],
+          "arc_deg": 360.0,
+          "fixed": false,
+          "builtin": true,
+          "manual": false,
+          "mount_hp_mult": 1.6
+        }
+      ],
+      "system_slots": [],
+      "active_system": {}
     }
   }
 }
