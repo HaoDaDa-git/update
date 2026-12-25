@@ -57,5 +57,9 @@
   "manual_aim_return_speed_deg": 45.0,
   "manual_aim_angular_accel_deg": 180.0,
   "manual_aim_angular_drag": 3.5,
-  "fixed_weapon_fire_angle_tolerance_deg": 7.5
+  "fixed_weapon_fire_angle_tolerance_deg": 7.5,
+  "wreck_min_ship_radius": 13.5,
+  "wreck_min_fragment_radius": 12.2,
+  "wreck_split_radius_scale": 0.57,
+  "wreck_max_dynamic_count": 24
 }
