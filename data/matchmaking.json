@@ -69,6 +69,34 @@
       "enable_capture": true,
       "campaign_rules": true,
       "match_duration_sec": 960.0
+    },
+    "pve_corsair_convoy_intercept": {
+      "id": "pve_corsair_convoy_intercept",
+      "name": "PVE · 断锚海盗护航拦截",
+      "description": "第三方流寇「断锚劫掠盟」全 7 舰袭扰补给航道：护卫星区编队击退流寇并回收高价值残骸与改装碎片",
+      "per_team_counts": {
+        "large": 1,
+        "medium": 2,
+        "small": 3,
+        "tiny": 1
+      },
+      "map_id": "sector_mixed",
+      "enable_capture": true,
+      "pve_enemy_faction": "corsair"
+    },
+    "pve_corsair_belt_raid": {
+      "id": "pve_corsair_belt_raid",
+      "name": "PVE · 碎星矿带流寇清剿",
+      "description": "深入自由港外围矿带清剿断锚劫掠盟海盗分队，获取丰厚信用点与改装残骸",
+      "per_team_counts": {
+        "large": 0,
+        "medium": 2,
+        "small": 4,
+        "tiny": 2
+      },
+      "map_id": "sector_small",
+      "enable_capture": true,
+      "pve_enemy_faction": "corsair"
     }
   },
   "maps": {

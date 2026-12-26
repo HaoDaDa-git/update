@@ -42,6 +42,20 @@
       "name": "反应抗能复合甲",
       "power_score_per_thickness": 0.24,
       "weight_per_thickness": 2.4
+    },
+    "snc_ceramic_reflective": {
+      "id": "snc_ceramic_reflective",
+      "name": "烧结圣瓷重反射甲",
+      "color": "#f2dfa6",
+      "desc": "辉耀教廷苦行反制重甲：对动能与能量护甲伤害均降低 22%，对爆炸降低 15%",
+      "hp_per_thickness": 120.0,
+      "weight_per_thickness": 3.0,
+      "power_score_per_thickness": 0.26,
+      "damage_type_mults": {
+        "kinetic": 0.78,
+        "energy": 0.78,
+        "explosive": 0.85
+      }
     }
   }
 }

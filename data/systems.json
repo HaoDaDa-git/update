@@ -311,6 +311,168 @@
       "short_name": "排散",
       "system_type": "flux_vent",
       "vent_mult_bonus": 0.45
+    },
+    "imp_sys_front_shield_core": {
+      "id": "imp_sys_front_shield_core",
+      "name": "帝国固定前盾超效核",
+      "short_name": "铁幕盾",
+      "system_type": "shield",
+      "energy_cost": 6.0,
+      "power_score": 2.0,
+      "desc": "将固定前盾维持能耗与盾效优化至帝国重甲阵线水准",
+      "faction": "imperium"
+    },
+    "imp_sys_faraday_emp": {
+      "id": "imp_sys_faraday_emp",
+      "name": "法拉第抗EMP引擎套件",
+      "short_name": "法拉第",
+      "system_type": "flux_vent",
+      "energy_cost": 5.0,
+      "power_score": 2.0,
+      "auto_vent_mult": 2.15,
+      "desc": "强化引擎与火控抗电磁瘫痪能力并优化排放",
+      "faction": "imperium"
+    },
+    "imp_sys_heavy_fc": {
+      "id": "imp_sys_heavy_fc",
+      "name": "帝国重炮实弹火控核心",
+      "short_name": "重实火",
+      "system_type": "fire_control",
+      "energy_cost": 7.0,
+      "power_score": 2.0,
+      "ballistic_range_mult": 1.14,
+      "ballistic_turn_mult": 1.24,
+      "desc": "提升大口径实弹射程 +14% 与炮塔转速 +24%",
+      "faction": "imperium"
+    },
+    "imp_sys_comm_array": {
+      "id": "imp_sys_comm_array",
+      "name": "铁血督战通信阵列",
+      "short_name": "督战阵",
+      "system_type": "radar",
+      "energy_cost": 8.0,
+      "power_score": 3.0,
+      "detect_range": 1180.0,
+      "accuracy": 0.96,
+      "update_interval": 0.25,
+      "desc": "广域战场通信与友军态势协同阵列",
+      "faction": "imperium"
+    },
+    "aegis_sys_dyn_shield_core": {
+      "id": "aegis_sys_dyn_shield_core",
+      "name": "星盾360°动态矢量盾核",
+      "short_name": "动态盾",
+      "system_type": "shield",
+      "energy_cost": 6.0,
+      "power_score": 2.0,
+      "desc": "高转速全向偏转相位弧盾核心",
+      "faction": "aegis"
+    },
+    "aegis_sys_sniper_radar": {
+      "id": "aegis_sys_sniper_radar",
+      "name": "星盾狙击测距广域雷达",
+      "short_name": "狙击雷",
+      "system_type": "radar",
+      "energy_cost": 8.0,
+      "power_score": 3.0,
+      "detect_range": 1350.0,
+      "accuracy": 0.98,
+      "update_interval": 0.2,
+      "desc": "1350m 高精度远距测绘与团队共享雷达",
+      "faction": "aegis"
+    },
+    "snc_sys_holy_shield_core": {
+      "id": "snc_sys_holy_shield_core",
+      "name": "双环360°圣盾发生器",
+      "short_name": "圣盾核",
+      "system_type": "shield",
+      "energy_cost": 6.0,
+      "power_score": 2.0,
+      "desc": "辉耀教廷全向高能效相位圣盾核心",
+      "faction": "sanctum"
+    },
+    "snc_sys_flux_converter": {
+      "id": "snc_sys_flux_converter",
+      "name": "圣光软负荷降热转化器",
+      "short_name": "圣降热",
+      "system_type": "energy_conv",
+      "energy_cost": 6.0,
+      "power_score": 2.0,
+      "weapon_flux_mult": 0.84,
+      "desc": "降低全部能量武器产热 16%，规避教廷长过载",
+      "faction": "sanctum"
+    },
+    "snc_sys_optic_fc": {
+      "id": "snc_sys_optic_fc",
+      "name": "高频光学聚焦火控核心",
+      "short_name": "光学火",
+      "system_type": "fire_control",
+      "energy_cost": 7.0,
+      "power_score": 2.0,
+      "energy_range_mult": 1.12,
+      "energy_fire_rate_mult": 1.14,
+      "desc": "能量光束射程 +12%、射速 +14%",
+      "faction": "sanctum"
+    },
+    "snc_sys_cathedral_radar": {
+      "id": "snc_sys_cathedral_radar",
+      "name": "圣殿广域净空测距雷达",
+      "short_name": "圣殿雷",
+      "system_type": "radar",
+      "energy_cost": 7.0,
+      "power_score": 2.0,
+      "detect_range": 1220.0,
+      "accuracy": 0.96,
+      "update_interval": 0.25,
+      "desc": "扩大光束锁敌与侦察半径",
+      "faction": "sanctum"
+    },
+    "khn_sys_zf_nozzle": {
+      "id": "khn_sys_zf_nozzle",
+      "name": "超导零负荷矢量喷口阵列",
+      "short_name": "逐风喷",
+      "system_type": "propulsion",
+      "energy_cost": 6.0,
+      "power_score": 2.0,
+      "propulsion_power_mult": 1.2,
+      "engine_strafe_ratio_add": 0.12,
+      "desc": "强化零负荷推重比与侧滑机动",
+      "faction": "khanate"
+    },
+    "khn_sys_sand_jammer": {
+      "id": "khn_sys_sand_jammer",
+      "name": "沙暴电子箔主动干扰舱",
+      "short_name": "沙暴扰",
+      "system_type": "intel_ew",
+      "energy_cost": 7.0,
+      "power_score": 2.0,
+      "jam_radius": 480.0,
+      "jam_strength": 0.28,
+      "stealth_factor": 0.14,
+      "desc": "干扰敌方雷达锁敌并附带 14% 隐蔽",
+      "faction": "khanate"
+    },
+    "khn_sys_ram_keel": {
+      "id": "khn_sys_ram_keel",
+      "name": "冲撞强化龙骨与反伤衬层",
+      "short_name": "冲撞龙",
+      "system_type": "propulsion",
+      "energy_cost": 6.0,
+      "power_score": 2.0,
+      "propulsion_power_mult": 1.14,
+      "engine_forward_ratio_add": 0.16,
+      "desc": "重装轴向破阵龙骨，强化前向加速与抗撞",
+      "faction": "khanate"
+    },
+    "khn_sys_agile_shield_core": {
+      "id": "khn_sys_agile_shield_core",
+      "name": "高速闪避轻灵机动盾核",
+      "short_name": "轻灵盾",
+      "system_type": "shield",
+      "energy_cost": 5.0,
+      "power_score": 2.0,
+      "desc": "极短展开延迟的游牧轻灵动态护盾",
+      "faction": "khanate"
     }
   }
 }
