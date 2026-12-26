@@ -1,63 +1,63 @@
 {
-  "patch_version": 19,
+  "patch_version": 20,
   "min_app_version": "2.3.0",
-  "notes": "全面修复全部17艘战舰主动特技：修复撞击Color崩溃与击杀无重生、幽灵隐匿自动武器自破隐与雷达瞬清、女武神近战光刃索敌与瞬步、钩爪漂移与灰腹倒车逃逸、泰坦1.8x精准排硬热、棱镜/裁决射程指示、联机多阶段同步及HUD取消锁定期提示",
+  "notes": "修复Android打包.gdc/.remap导致全部17舰特技脚本无法加载的致命Bug；修复灰腹倒车超导弹射程、黑帆/幽灵移速加速不生效、裁决单人校准弱点解析、利维坦引力拖拽与壁垒斥力手感；大幅提亮漂移战舰残骸与碎片可视度",
   "files": [
     {
       "path": "data/combat_rules.json",
       "kind": "data",
       "size": 2135,
       "sha256": "f47cc3d4e96545751fd09c224a17ec49b576878a5ee2b77260fe1e743ffe7865",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v19-66b9579c/data/combat_rules.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v20-8450342a/data/combat_rules.json"
     },
     {
       "path": "data/weapons.json",
       "kind": "data",
       "size": 26775,
       "sha256": "0f79ec305ba5180c220198d3ada6ab9b3020edc0f2059900742c708a1958482b",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v19-66b9579c/data/weapons.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v20-8450342a/data/weapons.json"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
       "size": 10177,
       "sha256": "4a63bfca451dc97276b0f3dcc2f36b8b21837028746a425fc28f6fdc2bb01267",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v19-66b9579c/data/systems.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v20-8450342a/data/systems.json"
     },
     {
       "path": "data/armors.json",
       "kind": "data",
       "size": 1434,
       "sha256": "8d345f8138d49abeb7cdd2402cf917847c261ccd69bf649d8f60184a1f3fa3e7",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v19-66b9579c/data/armors.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v20-8450342a/data/armors.json"
     },
     {
       "path": "data/slot_templates.json",
       "kind": "data",
       "size": 17968,
       "sha256": "e9be7444835f2f80eb0e44f894fd1f3e8c83f7c624294b0c03146cae8ca6c2fa",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v19-66b9579c/data/slot_templates.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v20-8450342a/data/slot_templates.json"
     },
     {
       "path": "data/units.json",
       "kind": "data",
       "size": 265790,
       "sha256": "330cd82603dafa946a1338569488725cd9923c691646770e26a01045d5e94a21",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v19-66b9579c/data/units.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v20-8450342a/data/units.json"
     },
     {
       "path": "data/matchmaking.json",
       "kind": "data",
       "size": 12950,
       "sha256": "1acf8876ad6cd2cd94760f16afbf1ef72c488dc455b41ef9943a0752c5081d41",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v19-66b9579c/data/matchmaking.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v20-8450342a/data/matchmaking.json"
     },
     {
-      "path": "pck/patch_v19.pck",
+      "path": "pck/patch_v20.pck",
       "kind": "pck",
-      "size": 3417040,
-      "sha256": "1ab06da0886186d750fdaa16349ec8830a3e5bf5d97551e174af1aa9e54330f4",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v19-66b9579c/pck/patch_v19.pck"
+      "size": 3420896,
+      "sha256": "2f36e3d67d81974c44096aa7f0411853fd360689cd1f4d96dfdaac7b9d75d655",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v20-8450342a/pck/patch_v20.pck"
     }
   ]
 }
