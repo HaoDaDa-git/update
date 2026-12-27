@@ -1,63 +1,63 @@
 {
-  "patch_version": 21,
+  "patch_version": 22,
   "min_app_version": "2.3.0",
-  "notes": "四大势力文明大版本：52艘全编谱战舰与全量高精拼板贴图/徽章/头像实装、开局序章三选一、船员周休与教廷诞生日单休、4x50科技树(200节点)、并行分级工厂与轨道地皮拍卖、无P2P官方交易处、26星系沙盘与四大政体/谍报系统、断锚海盗PVE",
+  "notes": "纯白模无武器舰体(帝国/可汗26艘)、48款差异化势力炮塔、武器/系统槽位底图与安装替代(战斗隐藏)、装配页签严格锁定与缩放同步修复",
   "files": [
     {
       "path": "data/combat_rules.json",
       "kind": "data",
       "size": 2135,
       "sha256": "f47cc3d4e96545751fd09c224a17ec49b576878a5ee2b77260fe1e743ffe7865",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v21-722510a4/data/combat_rules.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/combat_rules.json"
     },
     {
       "path": "data/weapons.json",
       "kind": "data",
-      "size": 69345,
-      "sha256": "ad34a0a82469831efe17124dc631756fcab233ea2582899e3672d52ec4947302",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v21-722510a4/data/weapons.json"
+      "size": 69591,
+      "sha256": "1045eed546bf439920fdfe38455248c7985f39d715478f0581163b289f88535a",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/weapons.json"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
-      "size": 15514,
-      "sha256": "4d18b4ec8d42b789ccaa22b050e1050bfd8b5e2b0b737100424c7644db7c7f32",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v21-722510a4/data/systems.json"
+      "size": 18555,
+      "sha256": "5986075c8c2cb1b530d12bd772703d2352d15e0b116e9dec3f26a8a4b65f306f",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/systems.json"
     },
     {
       "path": "data/armors.json",
       "kind": "data",
       "size": 1915,
       "sha256": "51fca61d542f755af3ef0944d30c9cffec41cea5c8f509feb465c65639e6ddea",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v21-722510a4/data/armors.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/armors.json"
     },
     {
       "path": "data/slot_templates.json",
       "kind": "data",
       "size": 17968,
       "sha256": "e9be7444835f2f80eb0e44f894fd1f3e8c83f7c624294b0c03146cae8ca6c2fa",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v21-722510a4/data/slot_templates.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/slot_templates.json"
     },
     {
       "path": "data/units.json",
       "kind": "data",
-      "size": 818589,
-      "sha256": "b48a84391a0935a6c1461a37a3cb7a8d8b892081a6d3bebb226b02ba365652e1",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v21-722510a4/data/units.json"
+      "size": 816724,
+      "sha256": "52ac6bfa4556670ff2901b2e9ded03c38e46c8fb3c460d8b0ef74fec4562a9dc",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/units.json"
     },
     {
       "path": "data/matchmaking.json",
       "kind": "data",
       "size": 13924,
       "sha256": "2c1150dbf867f0c44e01cfa3d0f79944f069197592820df723ba1130ae1bb939",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v21-722510a4/data/matchmaking.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/matchmaking.json"
     },
     {
-      "path": "pck/patch_v21.pck",
+      "path": "pck/patch_v22.pck",
       "kind": "pck",
-      "size": 8195920,
-      "sha256": "b9d45e428f1742b1f16173c0cf4dc8a4cf07d53af0e3880394d6560574488943",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v21-722510a4/pck/patch_v21.pck"
+      "size": 10382624,
+      "sha256": "9f00ceea93f5263bc3784860a23b5bfa183bb7694a5af6df89d08c1846e9054d",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/pck/patch_v22.pck"
     }
   ]
 }
