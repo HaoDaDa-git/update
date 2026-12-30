@@ -59,7 +59,11 @@
   "wreck_min_ship_radius": 13.5,
   "wreck_min_fragment_radius": 12.2,
   "wreck_split_radius_scale": 0.57,
-  "wreck_max_dynamic_count": 24,
+  "wreck_total_hp_ratio": 0.14,
+  "wreck_chunk_hp_min": 65.0,
+  "wreck_chunk_hp_max": 1150.0,
+  "wreck_split_hp_ratio": 0.30,
+  "wreck_max_dynamic_count": 18,
   "armor_pen_thickness_rating": 3.8,
   "armor_pen_min_mult": 0.25,
   "wreck_he_vuln_mult": 1.65
