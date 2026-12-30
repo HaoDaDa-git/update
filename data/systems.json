@@ -63,7 +63,7 @@
       "room_type": "intel",
       "short_name": "解析",
       "system_type": "intel_ew",
-      "sprite_path": "res://assets/sprites/systems/sys_ew_jammer.png"
+      "sprite_path": "res://assets/sprites/systems/sys_intel_analyzer.png"
     },
     "prop_afterburner_direct": {
       "desc": "前向推进倍率 +0.18，倒车与横移倍率各 -0.10，强化突击冲锋",
@@ -77,7 +77,7 @@
       "propulsion_power_mult": 1.12,
       "short_name": "加力",
       "system_type": "propulsion",
-      "sprite_path": "res://assets/sprites/systems/sys_prop_thruster.png"
+      "sprite_path": "res://assets/sprites/systems/sys_prop_afterburner.png"
     },
     "prop_omni_nozzle": {
       "desc": "横移与倒车推力比例提升（横移+0.25/保底0.35，倒车+0.15），强化侧移与阻尼稳定",
@@ -91,7 +91,7 @@
       "power_score": 2.0,
       "short_name": "全向",
       "system_type": "propulsion",
-      "sprite_path": "res://assets/sprites/systems/sys_prop_thruster.png"
+      "sprite_path": "res://assets/sprites/systems/sys_prop_omni.png"
     },
     "prop_vector_drive": {
       "desc": "战舰总动力 +18%，提升推重比与综合机动",
@@ -117,7 +117,7 @@
       "short_name": "重雷",
       "system_type": "radar",
       "update_interval": 0.25,
-      "sprite_path": "res://assets/sprites/systems/sys_radar.png"
+      "sprite_path": "res://assets/sprites/systems/sys_radar_heavy.png"
     },
     "radar_light": {
       "accuracy": 0.94,
@@ -132,7 +132,7 @@
       "short_name": "轻雷",
       "system_type": "radar",
       "update_interval": 0.15,
-      "sprite_path": "res://assets/sprites/systems/sys_radar.png"
+      "sprite_path": "res://assets/sprites/systems/sys_radar_light.png"
     },
     "radar_medium": {
       "accuracy": 0.96,
@@ -158,7 +158,7 @@
       "power_score": 0.0,
       "short_name": "锋盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_agile.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_aegis_dyn.png"
     },
     "shield_builtin_blacksail": {
       "builtin_only": true,
@@ -169,7 +169,7 @@
       "power_score": 0.0,
       "short_name": "三固盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_heavy.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_corsair.png"
     },
     "shield_builtin_bulwark": {
       "builtin_only": true,
@@ -191,7 +191,7 @@
       "power_score": 0.0,
       "short_name": "前固盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_agile.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_corsair.png"
     },
     "shield_builtin_corsair_port": {
       "builtin_only": true,
@@ -202,7 +202,7 @@
       "power_score": 0.0,
       "short_name": "左固盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_agile.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_corsair.png"
     },
     "shield_builtin_dreadnought": {
       "builtin_only": true,
@@ -224,7 +224,7 @@
       "power_score": 0.0,
       "short_name": "广角盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_agile.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_aegis_dyn.png"
     },
     "shield_builtin_falcon": {
       "builtin_only": true,
@@ -246,7 +246,7 @@
       "power_score": 0.0,
       "short_name": "双固盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_heavy.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_corsair.png"
     },
     "shield_builtin_leviathan": {
       "builtin_only": true,
@@ -257,7 +257,7 @@
       "power_score": 0.0,
       "short_name": "鲸盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_heavy.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_corsair.png"
     },
     "shield_builtin_prism": {
       "builtin_only": true,
@@ -268,7 +268,7 @@
       "power_score": 0.0,
       "short_name": "聚焦盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_agile.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_aegis_dyn.png"
     },
     "shield_builtin_sledgehead": {
       "builtin_only": true,
@@ -279,7 +279,7 @@
       "power_score": 0.0,
       "short_name": "撞盾",
       "system_type": "shield",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_agile.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_corsair.png"
     },
     "shield_builtin_spectre": {
       "builtin_only": true,
@@ -327,7 +327,7 @@
       "short_name": "隐蔽",
       "stealth_factor": 0.2,
       "system_type": "intel_ew",
-      "sprite_path": "res://assets/sprites/systems/sys_ew_jammer.png"
+      "sprite_path": "res://assets/sprites/systems/sys_ew_stealth.png"
     },
     "vent_cryo_manifold": {
       "desc": "主动/自动排放散热倍率 +0.45（如 2.0x → 2.45x）",
@@ -349,7 +349,7 @@
       "power_score": 2.0,
       "desc": "将固定前盾维持能耗与盾效优化至帝国重甲阵线水准",
       "faction": "imperium",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_heavy.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_imperium.png"
     },
     "imp_sys_faraday_emp": {
       "id": "imp_sys_faraday_emp",
@@ -361,7 +361,7 @@
       "auto_vent_mult": 2.15,
       "desc": "强化引擎与火控抗电磁瘫痪能力并优化排放",
       "faction": "imperium",
-      "sprite_path": "res://assets/sprites/systems/sys_flux_vent.png"
+      "sprite_path": "res://assets/sprites/systems/sys_flux_faraday.png"
     },
     "imp_sys_heavy_fc": {
       "id": "imp_sys_heavy_fc",
@@ -374,7 +374,7 @@
       "ballistic_turn_mult": 1.24,
       "desc": "提升大口径实弹射程 +14% 与炮塔转速 +24%",
       "faction": "imperium",
-      "sprite_path": "res://assets/sprites/systems/sys_fc_ballistic.png"
+      "sprite_path": "res://assets/sprites/systems/sys_fc_imperium_heavy.png"
     },
     "imp_sys_comm_array": {
       "id": "imp_sys_comm_array",
@@ -388,7 +388,7 @@
       "update_interval": 0.25,
       "desc": "广域战场通信与友军态势协同阵列",
       "faction": "imperium",
-      "sprite_path": "res://assets/sprites/systems/sys_radar.png"
+      "sprite_path": "res://assets/sprites/systems/sys_radar_heavy.png"
     },
     "aegis_sys_dyn_shield_core": {
       "id": "aegis_sys_dyn_shield_core",
@@ -399,7 +399,7 @@
       "power_score": 2.0,
       "desc": "高转速全向偏转相位弧盾核心",
       "faction": "aegis",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_agile.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_aegis_dyn.png"
     },
     "aegis_sys_sniper_radar": {
       "id": "aegis_sys_sniper_radar",
@@ -413,7 +413,7 @@
       "update_interval": 0.2,
       "desc": "1350m 高精度远距测绘与团队共享雷达",
       "faction": "aegis",
-      "sprite_path": "res://assets/sprites/systems/sys_radar.png"
+      "sprite_path": "res://assets/sprites/systems/sys_radar_heavy.png"
     },
     "snc_sys_holy_shield_core": {
       "id": "snc_sys_holy_shield_core",
@@ -424,7 +424,7 @@
       "power_score": 2.0,
       "desc": "辉耀教廷全向高能效相位圣盾核心",
       "faction": "sanctum",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_heavy.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_sanctum.png"
     },
     "snc_sys_flux_converter": {
       "id": "snc_sys_flux_converter",
@@ -449,7 +449,7 @@
       "energy_fire_rate_mult": 1.14,
       "desc": "能量光束射程 +12%、射速 +14%",
       "faction": "sanctum",
-      "sprite_path": "res://assets/sprites/systems/sys_fc_energy.png"
+      "sprite_path": "res://assets/sprites/systems/sys_fc_sanctum_optic.png"
     },
     "snc_sys_cathedral_radar": {
       "id": "snc_sys_cathedral_radar",
@@ -463,7 +463,7 @@
       "update_interval": 0.25,
       "desc": "扩大光束锁敌与侦察半径",
       "faction": "sanctum",
-      "sprite_path": "res://assets/sprites/systems/sys_radar.png"
+      "sprite_path": "res://assets/sprites/systems/sys_radar_heavy.png"
     },
     "khn_sys_zf_nozzle": {
       "id": "khn_sys_zf_nozzle",
@@ -476,7 +476,7 @@
       "engine_strafe_ratio_add": 0.12,
       "desc": "强化零负荷推重比与侧滑机动",
       "faction": "khanate",
-      "sprite_path": "res://assets/sprites/systems/sys_prop_thruster.png"
+      "sprite_path": "res://assets/sprites/systems/sys_prop_omni.png"
     },
     "khn_sys_sand_jammer": {
       "id": "khn_sys_sand_jammer",
@@ -490,7 +490,7 @@
       "stealth_factor": 0.14,
       "desc": "干扰敌方雷达锁敌并附带 14% 隐蔽",
       "faction": "khanate",
-      "sprite_path": "res://assets/sprites/systems/sys_ew_jammer.png"
+      "sprite_path": "res://assets/sprites/systems/sys_ew_stealth.png"
     },
     "khn_sys_ram_keel": {
       "id": "khn_sys_ram_keel",
@@ -514,7 +514,7 @@
       "power_score": 2.0,
       "desc": "极短展开延迟的游牧轻灵动态护盾",
       "faction": "khanate",
-      "sprite_path": "res://assets/sprites/systems/sys_shield_agile.png"
+      "sprite_path": "res://assets/sprites/systems/sys_shield_khanate.png"
     }
   }
 }

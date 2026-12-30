@@ -1,63 +1,68 @@
 {
-  "patch_version": 22,
+  "patch_version": 23,
   "min_app_version": "2.3.0",
-  "notes": "纯白模无武器舰体(帝国/可汗26艘)、48款差异化势力炮塔、武器/系统槽位底图与安装替代(战斗隐藏)、装配页签严格锁定与缩放同步修复",
+  "notes": "v3.0 重大版本：星港指挥部、200科技树生效、26星沙盘托管拍卖、59艘全光板舰与24系统贴图、60s校准、三阶段BGM与差分回滚",
+  "is_delta": false,
+  "cdn_mirrors": [
+    "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41"
+  ],
   "files": [
     {
       "path": "data/combat_rules.json",
       "kind": "data",
-      "size": 2135,
-      "sha256": "f47cc3d4e96545751fd09c224a17ec49b576878a5ee2b77260fe1e743ffe7865",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/combat_rules.json"
+      "size": 2069,
+      "sha256": "0c9b061b6bf6cc30e8b0f0b705ef968181b725132f96fa91858247979a56e465",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41/data/combat_rules.json"
     },
     {
       "path": "data/weapons.json",
       "kind": "data",
-      "size": 69591,
-      "sha256": "1045eed546bf439920fdfe38455248c7985f39d715478f0581163b289f88535a",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/weapons.json"
+      "size": 69581,
+      "sha256": "d790025526d3fe3a147cc243b4788bd1abd4e732eb8b5bf80f5d0f1154e9a63c",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41/data/weapons.json"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
-      "size": 18555,
-      "sha256": "5986075c8c2cb1b530d12bd772703d2352d15e0b116e9dec3f26a8a4b65f306f",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/systems.json"
+      "size": 18637,
+      "sha256": "3b9b67146045f0bc00c68f758cea0528eafc55dc52b7c9f47d2da58799534863",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41/data/systems.json"
     },
     {
       "path": "data/armors.json",
       "kind": "data",
       "size": 1915,
       "sha256": "51fca61d542f755af3ef0944d30c9cffec41cea5c8f509feb465c65639e6ddea",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/armors.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41/data/armors.json"
     },
     {
       "path": "data/slot_templates.json",
       "kind": "data",
       "size": 17968,
       "sha256": "e9be7444835f2f80eb0e44f894fd1f3e8c83f7c624294b0c03146cae8ca6c2fa",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/slot_templates.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41/data/slot_templates.json"
     },
     {
       "path": "data/units.json",
       "kind": "data",
-      "size": 816724,
-      "sha256": "52ac6bfa4556670ff2901b2e9ded03c38e46c8fb3c460d8b0ef74fec4562a9dc",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/units.json"
+      "size": 741333,
+      "sha256": "6167c66710cbcab6402c6c79770e0c9682cc4811f9641a643e7e9a6a3dbdd85e",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41/data/units.json"
     },
     {
       "path": "data/matchmaking.json",
       "kind": "data",
       "size": 13924,
       "sha256": "2c1150dbf867f0c44e01cfa3d0f79944f069197592820df723ba1130ae1bb939",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/data/matchmaking.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41/data/matchmaking.json"
     },
     {
-      "path": "pck/patch_v22.pck",
+      "path": "pck/patch_v23.pck",
       "kind": "pck",
-      "size": 10382624,
-      "sha256": "9f00ceea93f5263bc3784860a23b5bfa183bb7694a5af6df89d08c1846e9054d",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v22-f7da6f41/pck/patch_v22.pck"
+      "delta": false,
+      "size": 10706796,
+      "sha256": "d1911d1d17808d8ccff0663996097ceb5a81bb92b82eb16d0770c5c180ad18a5",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v23-00b47c41/pck/patch_v23.pck"
     }
   ]
 }
