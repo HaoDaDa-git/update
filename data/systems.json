@@ -152,7 +152,7 @@
     "shield_builtin_arbiter": {
       "builtin_only": true,
       "desc": "裁决级内置精锐高速可转向前盾",
-      "energy_cost": 0.0,
+      "energy_cost": 7.0,
       "id": "shield_builtin_arbiter",
       "name": "精锐高速前盾",
       "power_score": 0.0,
@@ -163,7 +163,7 @@
     "shield_builtin_blacksail": {
       "builtin_only": true,
       "desc": "黑帆级内置前/左/右三向固定铁架护盾塔（不可转向）",
-      "energy_cost": 0.0,
+      "energy_cost": 10.0,
       "id": "shield_builtin_blacksail",
       "name": "三塔古早固定盾阵",
       "power_score": 0.0,
@@ -174,7 +174,7 @@
     "shield_builtin_bulwark": {
       "builtin_only": true,
       "desc": "壁垒级内置超大弧度重型可转向护盾",
-      "energy_cost": 0.0,
+      "energy_cost": 10.0,
       "id": "shield_builtin_bulwark",
       "name": "超大弧度重型盾",
       "power_score": 0.0,
@@ -185,7 +185,7 @@
     "shield_builtin_corsair_fixed": {
       "builtin_only": true,
       "desc": "断锚劫掠盟简易前向固定护盾（不可转向）",
-      "energy_cost": 0.0,
+      "energy_cost": 6.0,
       "id": "shield_builtin_corsair_fixed",
       "name": "前向固定铁架盾",
       "power_score": 0.0,
@@ -196,7 +196,7 @@
     "shield_builtin_corsair_port": {
       "builtin_only": true,
       "desc": "海盗钩爪级内置左舷固定角古早护盾（不可转向）",
-      "energy_cost": 0.0,
+      "energy_cost": 4.0,
       "id": "shield_builtin_corsair_port",
       "name": "左舷固定铁架盾",
       "power_score": 0.0,
@@ -207,7 +207,7 @@
     "shield_builtin_dreadnought": {
       "builtin_only": true,
       "desc": "无畏级内置三向超重型要塞护盾阵列",
-      "energy_cost": 0.0,
+      "energy_cost": 18.0,
       "id": "shield_builtin_dreadnought",
       "name": "无畏要塞护盾矩阵",
       "power_score": 0.0,
@@ -218,7 +218,7 @@
     "shield_builtin_egret": {
       "builtin_only": true,
       "desc": "白鹭级内置广角可转向防空弧盾",
-      "energy_cost": 0.0,
+      "energy_cost": 6.0,
       "id": "shield_builtin_egret",
       "name": "广角全向弧盾",
       "power_score": 0.0,
@@ -229,7 +229,7 @@
     "shield_builtin_falcon": {
       "builtin_only": true,
       "desc": "猎隼级内置前向可转向弧盾",
-      "energy_cost": 0.0,
+      "energy_cost": 5.0,
       "id": "shield_builtin_falcon",
       "name": "前向弧盾发生器",
       "power_score": 0.0,
@@ -240,7 +240,7 @@
     "shield_builtin_ironrib": {
       "builtin_only": true,
       "desc": "铁肋级内置前后双联固定铁架护盾（保护船首尾，双舷靠厚甲硬扛）",
-      "energy_cost": 0.0,
+      "energy_cost": 8.0,
       "id": "shield_builtin_ironrib",
       "name": "前后双塔固定铁架盾",
       "power_score": 0.0,
@@ -251,7 +251,7 @@
     "shield_builtin_leviathan": {
       "builtin_only": true,
       "desc": "骸鲸级内置三座高耸固定铁架护盾塔（不可转向）",
-      "energy_cost": 0.0,
+      "energy_cost": 12.0,
       "id": "shield_builtin_leviathan",
       "name": "骸鲸高耸固定盾塔",
       "power_score": 0.0,
@@ -262,7 +262,7 @@
     "shield_builtin_prism": {
       "builtin_only": true,
       "desc": "棱镜级内置前向高聚焦可转向弧盾（高负荷容量 + 迅捷偏转）",
-      "energy_cost": 0.0,
+      "energy_cost": 6.0,
       "id": "shield_builtin_prism",
       "name": "高能效聚焦弧盾",
       "power_score": 0.0,
@@ -273,7 +273,7 @@
     "shield_builtin_sledgehead": {
       "builtin_only": true,
       "desc": "爆槌级内置极窄前向固定古早护盾（冲锋抗伤，不可转向）",
-      "energy_cost": 0.0,
+      "energy_cost": 3.0,
       "id": "shield_builtin_sledgehead",
       "name": "破阵极窄前向固定盾",
       "power_score": 0.0,
@@ -284,7 +284,7 @@
     "shield_builtin_spectre": {
       "builtin_only": true,
       "desc": "幽影级内置轻量可转向弧盾",
-      "energy_cost": 0.0,
+      "energy_cost": 5.0,
       "id": "shield_builtin_spectre",
       "name": "轻量隐身弧盾",
       "power_score": 0.0,
@@ -295,7 +295,7 @@
     "shield_builtin_titan": {
       "builtin_only": true,
       "desc": "泰坦级内置三向固定重型护盾阵列",
-      "energy_cost": 0.0,
+      "energy_cost": 14.0,
       "id": "shield_builtin_titan",
       "name": "三联重盾发生器",
       "power_score": 0.0,
@@ -306,7 +306,7 @@
     "shield_builtin_warden": {
       "builtin_only": true,
       "desc": "守望级内置前后双路可转向护盾",
-      "energy_cost": 0.0,
+      "energy_cost": 8.0,
       "id": "shield_builtin_warden",
       "name": "双路弧盾发生器",
       "power_score": 0.0,

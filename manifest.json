@@ -1,10 +1,10 @@
 {
-  "patch_version": 27,
+  "patch_version": 28,
   "min_app_version": "2.3.0",
-  "notes": "UI/UX v3 全界面硬核航电重设计：L1->L2->L3渐进收纳、四端响应式、<=2层抽屉栈与7项缺项规范补充",
+  "notes": "全部武器与系统最低耗电>=1E（含点防3E与内置护盾3-18E），整备界面系统页签新增槽位列表与置顶防遮挡绘制",
   "is_delta": false,
   "cdn_mirrors": [
-    "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13"
+    "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d"
   ],
   "files": [
     {
@@ -12,57 +12,57 @@
       "kind": "data",
       "size": 2292,
       "sha256": "3527f426d001e2c49035be2aa08dc7c28fa304db09609fee056d7845575ceab2",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13/data/combat_rules.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d/data/combat_rules.json"
     },
     {
       "path": "data/weapons.json",
       "kind": "data",
       "size": 70489,
-      "sha256": "e4bcaff9f2150f20f3250b4007c3002d5c72b9ebcd65df76aaef4ca0aab4d273",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13/data/weapons.json"
+      "sha256": "7f7e8a455a67a7f84e0b509c14276de0b79e38980a9705cf01ac15c9c658e129",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d/data/weapons.json"
     },
     {
       "path": "data/systems.json",
       "kind": "data",
-      "size": 18717,
-      "sha256": "1633797b7f42aa63d9eb7810f3227b930789526e4fa436b8e41d3d70c0145120",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13/data/systems.json"
+      "size": 18721,
+      "sha256": "b4743e7945644c65a4c80739818cf19801f1b3609eac41ffe730250fc736703e",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d/data/systems.json"
     },
     {
       "path": "data/armors.json",
       "kind": "data",
       "size": 2029,
       "sha256": "b5417ef8d9fec7f5ab3bfe9384747b1bf50c3c4a3cbfcdc4a0fc849cef6a4e04",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13/data/armors.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d/data/armors.json"
     },
     {
       "path": "data/slot_templates.json",
       "kind": "data",
       "size": 17968,
       "sha256": "e9be7444835f2f80eb0e44f894fd1f3e8c83f7c624294b0c03146cae8ca6c2fa",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13/data/slot_templates.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d/data/slot_templates.json"
     },
     {
       "path": "data/units.json",
       "kind": "data",
-      "size": 741885,
-      "sha256": "80e01fe25459c797861b15e1d96d08f74053eecd281a30a468a163482e8eeba4",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13/data/units.json"
+      "size": 741886,
+      "sha256": "22d23e48ab07982b36c1795064eb4f5a3188b81b9a636eb51f8350e2b265c85d",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d/data/units.json"
     },
     {
       "path": "data/matchmaking.json",
       "kind": "data",
       "size": 13924,
       "sha256": "2c1150dbf867f0c44e01cfa3d0f79944f069197592820df723ba1130ae1bb939",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13/data/matchmaking.json"
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d/data/matchmaking.json"
     },
     {
-      "path": "pck/patch_v27.pck",
+      "path": "pck/patch_v28.pck",
       "kind": "pck",
       "delta": false,
-      "size": 11059412,
-      "sha256": "fc7bf92c42c8845dc0707bcc1ac4a478a1fd3371e4b9c2cb99fa39351173ed4a",
-      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v27-5326fa13/pck/patch_v27.pck"
+      "size": 11192936,
+      "sha256": "35d50f209396eb55eb5f18ae52334f25aa70d7b6a09a20f0137e535a65e173ac",
+      "url": "https://fastly.jsdelivr.net/gh/HaoDaDa-git/update@patch-v28-f5093a4d/pck/patch_v28.pck"
     }
   ]
 }

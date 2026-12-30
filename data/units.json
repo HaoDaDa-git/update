@@ -560,7 +560,7 @@
         "turn_rate_deg": 38,
         "can_strafe": true
       },
-      "total_energy": 97,
+      "total_energy": 100,
       "optical_range": 760.0,
       "lock_range": 775,
       "radius": 46.0,
@@ -1008,7 +1008,7 @@
         "turn_rate_deg": 76,
         "can_strafe": true
       },
-      "total_energy": 44,
+      "total_energy": 50,
       "optical_range": 750.0,
       "lock_range": 760,
       "radius": 27.0,
@@ -2414,7 +2414,7 @@
         }
       ],
       "thrust_accel": 53.0,
-      "total_energy": 153,
+      "total_energy": 163,
       "turn_rate_deg": 18.5,
       "unit_kind": "ship",
       "visual": {
@@ -8399,7 +8399,7 @@
         "turn_rate_deg": 58,
         "can_strafe": true
       },
-      "total_energy": 30,
+      "total_energy": 35,
       "optical_range": 650.0,
       "lock_range": 670,
       "radius": 21.5,
@@ -9307,7 +9307,7 @@
         "turn_rate_deg": 25,
         "can_strafe": true
       },
-      "total_energy": 45,
+      "total_energy": 51,
       "optical_range": 760.0,
       "lock_range": 690,
       "radius": 43.0,
@@ -9773,7 +9773,7 @@
         "turn_rate_deg": 26,
         "can_strafe": true
       },
-      "total_energy": 64,
+      "total_energy": 68,
       "optical_range": 760.0,
       "lock_range": 695,
       "radius": 43.0,
@@ -10867,7 +10867,7 @@
         "turn_rate_deg": 13,
         "can_strafe": false
       },
-      "total_energy": 96,
+      "total_energy": 101,
       "optical_range": 880.0,
       "lock_range": 880.0,
       "radius": 86.0,
@@ -11439,7 +11439,7 @@
         "turn_rate_deg": 14,
         "can_strafe": false
       },
-      "total_energy": 120,
+      "total_energy": 127,
       "optical_range": 880.0,
       "lock_range": 880.0,
       "radius": 86.0,
@@ -12085,7 +12085,7 @@
         "turn_rate_deg": 17,
         "can_strafe": true
       },
-      "total_energy": 115,
+      "total_energy": 117,
       "optical_range": 880.0,
       "lock_range": 880.0,
       "radius": 86.0,
@@ -12710,7 +12710,7 @@
         "turn_rate_deg": 9,
         "can_strafe": false
       },
-      "total_energy": 211,
+      "total_energy": 223,
       "optical_range": 1040.0,
       "lock_range": 1040.0,
       "radius": 172.0,
@@ -13529,7 +13529,7 @@
         "turn_rate_deg": 10,
         "can_strafe": true
       },
-      "total_energy": 151,
+      "total_energy": 162,
       "optical_range": 1040.0,
       "lock_range": 1040.0,
       "radius": 172.0,
@@ -15550,7 +15550,7 @@
         "turn_rate_deg": 33,
         "can_strafe": true
       },
-      "total_energy": 48,
+      "total_energy": 51,
       "optical_range": 760.0,
       "lock_range": 710,
       "radius": 46.0,
@@ -16546,7 +16546,7 @@
         "turn_rate_deg": 15,
         "can_strafe": true
       },
-      "total_energy": 108,
+      "total_energy": 115,
       "optical_range": 880.0,
       "lock_range": 880.0,
       "radius": 86.0,
@@ -18678,7 +18678,7 @@
         "turn_rate_deg": 12,
         "can_strafe": true
       },
-      "total_energy": 192,
+      "total_energy": 210,
       "optical_range": 1040.0,
       "lock_range": 1040.0,
       "radius": 172.0,
@@ -20174,7 +20174,7 @@
         "turn_rate_deg": 62,
         "can_strafe": true
       },
-      "total_energy": 32,
+      "total_energy": 35,
       "optical_range": 660.0,
       "lock_range": 680,
       "radius": 21.5,
@@ -21516,7 +21516,7 @@
         "turn_rate_deg": 31,
         "can_strafe": true
       },
-      "total_energy": 50,
+      "total_energy": 56,
       "optical_range": 760.0,
       "lock_range": 725,
       "radius": 43.0,
@@ -21990,7 +21990,7 @@
         "turn_rate_deg": 32,
         "can_strafe": true
       },
-      "total_energy": 77,
+      "total_energy": 80,
       "optical_range": 760.0,
       "lock_range": 740,
       "radius": 43.0,
@@ -23051,7 +23051,7 @@
         "turn_rate_deg": 14,
         "can_strafe": true
       },
-      "total_energy": 111,
+      "total_energy": 117,
       "optical_range": 880.0,
       "lock_range": 880.0,
       "radius": 86.0,
@@ -23643,7 +23643,7 @@
         "turn_rate_deg": 15,
         "can_strafe": true
       },
-      "total_energy": 137,
+      "total_energy": 143,
       "optical_range": 880.0,
       "lock_range": 880.0,
       "radius": 86.0,
@@ -24909,7 +24909,7 @@
         "turn_rate_deg": 10,
         "can_strafe": true
       },
-      "total_energy": 216,
+      "total_energy": 226,
       "optical_range": 1040.0,
       "lock_range": 1040.0,
       "radius": 172.0,
@@ -25686,7 +25686,7 @@
         "turn_rate_deg": 10,
         "can_strafe": true
       },
-      "total_energy": 250,
+      "total_energy": 260,
       "optical_range": 1040.0,
       "lock_range": 1040.0,
       "radius": 172.0,
@@ -31852,7 +31852,7 @@
         "turn_rate_deg": 18,
         "can_strafe": true
       },
-      "total_energy": 192,
+      "total_energy": 198,
       "optical_range": 1040.0,
       "lock_range": 1040.0,
       "radius": 172.0,
@@ -32638,7 +32638,7 @@
         "turn_rate_deg": 16,
         "can_strafe": false
       },
-      "total_energy": 192,
+      "total_energy": 195,
       "optical_range": 1040.0,
       "lock_range": 1040.0,
       "radius": 172.0,
