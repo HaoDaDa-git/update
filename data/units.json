@@ -22,30 +22,30 @@
       "crew_seat_count": 4,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 13400,
-      "flux_max": 5850,
-      "flux_decay": 340,
+      "hull_max": 12000.0,
+      "flux_max": 5252.0,
+      "flux_decay": 345.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 84,
+      "max_speed": 72.0,
       "zero_flux_speed_bonus": 24,
-      "thrust_accel": 96.6,
-      "turn_rate_deg": 20,
+      "thrust_accel": 52.0,
+      "turn_rate_deg": 18.9,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 98,
+      "base_deployment_cost": 98,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -57,9 +57,9 @@
         "turn_rate_deg": 20,
         "can_strafe": true
       },
-      "total_energy": 186,
-      "optical_range": 780,
-      "lock_range": 850,
+      "total_energy": 136,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 78.0,
       "hull_polygon": [
         [
@@ -162,7 +162,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 14.8,
+          "base_thickness": 15.1,
           "default_material": "composite_standard"
         },
         {
@@ -172,7 +172,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 14.8,
+          "base_thickness": 15.1,
           "default_material": "composite_standard"
         },
         {
@@ -182,7 +182,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 14.8,
+          "base_thickness": 15.1,
           "default_material": "composite_standard"
         },
         {
@@ -192,7 +192,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 14.8,
+          "base_thickness": 15.1,
           "default_material": "composite_standard"
         },
         {
@@ -202,7 +202,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 14.8,
+          "base_thickness": 15.1,
           "default_material": "composite_standard"
         }
       ],
@@ -223,12 +223,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.68,
-      "shield_upkeep_per_sec": 30.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 41.4,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 540.0,
           "local_pos": [
             -79.2,
             -19.1
@@ -239,7 +239,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 540.0,
           "local_pos": [
             -79.2,
             0.0
@@ -250,7 +250,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 540.0,
           "local_pos": [
             -79.2,
             19.1
@@ -525,30 +525,30 @@
       "crew_seat_count": 3,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 5650,
-      "flux_max": 3150,
-      "flux_decay": 260,
+      "hull_max": 4650.0,
+      "flux_max": 2579.0,
+      "flux_decay": 228.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 114,
+      "max_speed": 108.0,
       "zero_flux_speed_bonus": 30,
-      "thrust_accel": 131.1,
-      "turn_rate_deg": 38,
+      "thrust_accel": 93.0,
+      "turn_rate_deg": 35.7,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 57,
+      "base_deployment_cost": 57,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -560,8 +560,8 @@
         "turn_rate_deg": 38,
         "can_strafe": true
       },
-      "total_energy": 124,
-      "optical_range": 735,
+      "total_energy": 97,
+      "optical_range": 760.0,
       "lock_range": 775,
       "radius": 46.0,
       "hull_polygon": [
@@ -665,7 +665,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 10.2,
+          "base_thickness": 9.83,
           "default_material": "composite_standard"
         },
         {
@@ -675,7 +675,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 10.2,
+          "base_thickness": 9.83,
           "default_material": "composite_standard"
         },
         {
@@ -685,7 +685,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 10.2,
+          "base_thickness": 9.83,
           "default_material": "composite_standard"
         }
       ],
@@ -706,12 +706,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.58,
-      "shield_upkeep_per_sec": 22.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 27.4,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 360.0,
           "local_pos": [
             -43.2,
             -8.7
@@ -722,7 +722,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 360.0,
           "local_pos": [
             -43.2,
             8.7
@@ -973,30 +973,30 @@
       "crew_seat_count": 2,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 1920,
-      "flux_max": 1220,
-      "flux_decay": 138,
+      "hull_max": 1560.0,
+      "flux_max": 1165.0,
+      "flux_decay": 145.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 176,
+      "max_speed": 172.0,
       "zero_flux_speed_bonus": 40,
-      "thrust_accel": 202.4,
-      "turn_rate_deg": 76,
+      "thrust_accel": 181.0,
+      "turn_rate_deg": 73.4,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 31,
+      "base_deployment_cost": 31,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.62,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -1008,8 +1008,8 @@
         "turn_rate_deg": 76,
         "can_strafe": true
       },
-      "total_energy": 56,
-      "optical_range": 750,
+      "total_energy": 44,
+      "optical_range": 750.0,
       "lock_range": 760,
       "radius": 27.0,
       "hull_polygon": [
@@ -1113,7 +1113,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.53,
+          "base_thickness": 5.04,
           "default_material": "alloy_light"
         },
         {
@@ -1123,7 +1123,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.53,
+          "base_thickness": 5.04,
           "default_material": "alloy_light"
         },
         {
@@ -1133,7 +1133,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.53,
+          "base_thickness": 5.04,
           "default_material": "alloy_light"
         }
       ],
@@ -1154,8 +1154,8 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.68,
-      "shield_upkeep_per_sec": 10.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 17.4,
       "engines": [
         {
           "id": "eng_0",
@@ -1394,30 +1394,30 @@
       "crew_seat_count": 1,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 460,
-      "flux_max": 660,
-      "flux_decay": 108,
+      "hull_max": 513.0,
+      "flux_max": 637.0,
+      "flux_decay": 102.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 238,
+      "max_speed": 262.0,
       "zero_flux_speed_bonus": 44,
-      "thrust_accel": 273.7,
-      "turn_rate_deg": 200,
+      "thrust_accel": 335.0,
+      "turn_rate_deg": 209.1,
       "angular_drag": 5.5,
       "linear_drag": 0.55,
       "mass": 42.0,
       "base_weight": 42.0,
       "base_power": 56.0,
-      "base_power_score": 12,
-      "base_deployment_cost": 12,
+      "base_power_score": 14,
+      "base_deployment_cost": 14,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.62,
         "lateral_drift_drag": 2.4
       },
       "mobility": {
@@ -1429,8 +1429,8 @@
         "turn_rate_deg": 200,
         "can_strafe": true
       },
-      "total_energy": 27,
-      "optical_range": 500,
+      "total_energy": 31,
+      "optical_range": 500.0,
       "lock_range": 530,
       "radius": 15.0,
       "hull_polygon": [
@@ -1534,17 +1534,17 @@
           "center_angle_deg": 0.0,
           "arc_deg": 150.0,
           "radius_offset": 3.5,
-          "base_thickness": 6.0,
+          "base_thickness": 3.85,
           "default_material": "composite_standard"
         }
       ],
       "shields": [],
-      "shield_efficiency": 0.68,
+      "shield_efficiency": 1.0,
       "shield_upkeep_per_sec": 0.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 110.0,
+          "hp": 125.0,
           "local_pos": [
             -11.7,
             0.0
@@ -1855,10 +1855,10 @@
       "armor_plates": [
         {
           "arc_deg": 32.0,
-          "base_thickness": 26.91,
+          "base_thickness": 13.27,
           "center_angle_deg": 0.0,
           "default_material": "heavy_steel",
-          "hp": 2691.2,
+          "hp": 1791.0,
           "id": "bow_armor",
           "name": "液压破城撞锤甲",
           "radius_offset": 7.0,
@@ -1866,10 +1866,10 @@
         },
         {
           "arc_deg": 50.0,
-          "base_thickness": 20.7,
+          "base_thickness": 10.2,
           "center_angle_deg": -44.0,
           "default_material": "heavy_steel",
-          "hp": 2070.2,
+          "hp": 1377.0,
           "id": "port_fore_armor",
           "name": "左前舷残骸厚甲",
           "radius_offset": 6.6,
@@ -1877,10 +1877,10 @@
         },
         {
           "arc_deg": 50.0,
-          "base_thickness": 20.7,
+          "base_thickness": 10.2,
           "center_angle_deg": 44.0,
           "default_material": "heavy_steel",
-          "hp": 2070.2,
+          "hp": 1377.0,
           "id": "stbd_fore_armor",
           "name": "右前舷残骸厚甲",
           "radius_offset": 6.6,
@@ -1888,10 +1888,10 @@
         },
         {
           "arc_deg": 84.0,
-          "base_thickness": 24.84,
+          "base_thickness": 12.24,
           "center_angle_deg": -115.0,
           "default_material": "heavy_steel",
-          "hp": 2484.2,
+          "hp": 1652.0,
           "id": "port_aft_armor",
           "name": "左后舷阶梯侧壁",
           "radius_offset": 6.8,
@@ -1899,10 +1899,10 @@
         },
         {
           "arc_deg": 84.0,
-          "base_thickness": 24.84,
+          "base_thickness": 12.24,
           "center_angle_deg": 115.0,
           "default_material": "heavy_steel",
-          "hp": 2484.2,
+          "hp": 1652.0,
           "id": "stbd_aft_armor",
           "name": "右后舷阶梯侧壁",
           "radius_offset": 6.8,
@@ -1910,9 +1910,9 @@
         }
       ],
       "auto_vent_mult": 2.3,
-      "base_deployment_cost": 40.0,
+      "base_deployment_cost": 98,
       "base_power": 610.0,
-      "base_power_score": 22.0,
+      "base_power_score": 98,
       "base_weight": 640.0,
       "can_strafe": false,
       "collision": {
@@ -2084,7 +2084,7 @@
       "engines": [
         {
           "hit_radius": 10.5,
-          "hp": 300.0,
+          "hp": 497.0,
           "id": "eng_1",
           "local_pos": [
             -71.0,
@@ -2096,7 +2096,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 300.0,
+          "hp": 497.0,
           "id": "eng_2",
           "local_pos": [
             -71.0,
@@ -2108,7 +2108,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 300.0,
+          "hp": 497.0,
           "id": "eng_3",
           "local_pos": [
             -71.0,
@@ -2120,7 +2120,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 300.0,
+          "hp": 497.0,
           "id": "eng_4",
           "local_pos": [
             -71.0,
@@ -2132,9 +2132,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 440.0,
-      "flux_max": 4800.0,
-      "hull_max": 17800.0,
+      "flux_decay": 386.0,
+      "flux_max": 4141.0,
+      "hull_max": 12960.0,
       "hull_polygon": [
         [
           74.0,
@@ -2286,7 +2286,7 @@
       "manual_slot_limit": 2.0,
       "mass": 640.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 62.0,
+      "max_speed": 73.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -2306,8 +2306,8 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 705.0,
-      "overload_base_sec": 6.4,
+      "optical_range": 880.0,
+      "overload_base_sec": 5.8,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_corsair_amber",
@@ -2315,12 +2315,12 @@
       },
       "radius": 63.6,
       "ram_damage_mult": 1.8,
-      "ram_self_dmg_mult": 0.6,
+      "ram_self_dmg_mult": 0.35,
       "repair_rate": 60.0,
       "role": "海盗三甲板重舷战列舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.9,
-      "shield_upkeep_per_sec": 28.0,
+      "shield_efficiency": 1.2,
+      "shield_upkeep_per_sec": 46.3,
       "shields": [
         {
           "default_angle_deg": 0.0,
@@ -2413,9 +2413,9 @@
           "template_ref": "sslot_tpl_6"
         }
       ],
-      "thrust_accel": 39.9,
-      "total_energy": 185.0,
-      "turn_rate_deg": 15.0,
+      "thrust_accel": 53.0,
+      "total_energy": 153,
+      "turn_rate_deg": 18.5,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -2518,7 +2518,7 @@
         }
       ],
       "zero_flux_speed_bonus": 18.0,
-      "lock_range": 720.0,
+      "lock_range": 880.0,
       "pve_raider": true
     },
     "pirate_cinderbelly": {
@@ -2559,10 +2559,10 @@
       "armor_plates": [
         {
           "arc_deg": 52.0,
-          "base_thickness": 8.29,
+          "base_thickness": 13.58,
           "center_angle_deg": 0.0,
           "default_material": "alloy_light",
-          "hp": 829.1,
+          "hp": 1059.0,
           "id": "bow_armor",
           "name": "舰首轻焊甲",
           "radius_offset": 4.6,
@@ -2570,10 +2570,10 @@
         },
         {
           "arc_deg": 108.0,
-          "base_thickness": 7.86,
+          "base_thickness": 12.88,
           "center_angle_deg": -86.0,
           "default_material": "alloy_light",
-          "hp": 785.5,
+          "hp": 1005.0,
           "id": "port_armor",
           "name": "左舷储罐护板",
           "radius_offset": 4.6,
@@ -2581,10 +2581,10 @@
         },
         {
           "arc_deg": 108.0,
-          "base_thickness": 7.86,
+          "base_thickness": 12.88,
           "center_angle_deg": 86.0,
           "default_material": "alloy_light",
-          "hp": 785.5,
+          "hp": 1005.0,
           "id": "stbd_armor",
           "name": "右舷储罐护板",
           "radius_offset": 4.6,
@@ -2592,9 +2592,9 @@
         }
       ],
       "auto_vent_mult": 2.3,
-      "base_deployment_cost": 20.0,
+      "base_deployment_cost": 57,
       "base_power": 275.0,
-      "base_power_score": 14.0,
+      "base_power_score": 57,
       "base_weight": 215.0,
       "can_strafe": false,
       "collision": {
@@ -2750,7 +2750,7 @@
       "engines": [
         {
           "hit_radius": 9.2,
-          "hp": 190.0,
+          "hp": 331.0,
           "id": "eng_l",
           "local_pos": [
             -45.1,
@@ -2762,7 +2762,7 @@
         },
         {
           "hit_radius": 9.5,
-          "hp": 210.0,
+          "hp": 331.0,
           "id": "eng_c",
           "local_pos": [
             -46.1,
@@ -2774,7 +2774,7 @@
         },
         {
           "hit_radius": 9.2,
-          "hp": 190.0,
+          "hp": 331.0,
           "id": "eng_r",
           "local_pos": [
             -45.1,
@@ -2786,9 +2786,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 280.0,
-      "flux_max": 2000.0,
-      "hull_max": 5200.0,
+      "flux_decay": 255.0,
+      "flux_max": 2034.0,
+      "hull_max": 5022.0,
       "hull_polygon": [
         [
           47.0,
@@ -2924,7 +2924,7 @@
       "manual_slot_limit": 1.0,
       "mass": 215.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 124.0,
+      "max_speed": 110.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -2944,8 +2944,8 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 700.0,
-      "overload_base_sec": 4.2,
+      "optical_range": 760.0,
+      "overload_base_sec": 4.6,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_corsair_amber",
@@ -2957,8 +2957,8 @@
       "repair_rate": 36.0,
       "role": "海盗火箭袭击舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.9,
-      "shield_upkeep_per_sec": 15.0,
+      "shield_efficiency": 1.2,
+      "shield_upkeep_per_sec": 30.6,
       "shields": [
         {
           "default_angle_deg": 0.0,
@@ -3029,9 +3029,9 @@
           "template_ref": "sslot_tpl_7"
         }
       ],
-      "thrust_accel": 101.2,
-      "total_energy": 98.0,
-      "turn_rate_deg": 42.0,
+      "thrust_accel": 95.0,
+      "total_energy": 82,
+      "turn_rate_deg": 35.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -3146,10 +3146,10 @@
       "armor_plates": [
         {
           "arc_deg": 86.5,
-          "base_thickness": 4.28,
+          "base_thickness": 2.5,
           "center_angle_deg": -2.2,
           "default_material": "composite_standard",
-          "hp": 427.8,
+          "hp": 250.0,
           "id": "bow_armor",
           "name": "钩爪舰首甲",
           "radius_offset": 3.8,
@@ -3157,10 +3157,10 @@
         },
         {
           "arc_deg": 111.4,
-          "base_thickness": 8.56,
+          "base_thickness": 2.5,
           "center_angle_deg": -101.2,
           "default_material": "heavy_steel",
-          "hp": 855.6,
+          "hp": 338.0,
           "id": "port_armor",
           "name": "左舷废钢盾墙",
           "radius_offset": 4.2,
@@ -3168,10 +3168,10 @@
         },
         {
           "arc_deg": 109.0,
-          "base_thickness": 3.67,
+          "base_thickness": 10.61,
           "center_angle_deg": 96.0,
           "default_material": "alloy_light",
-          "hp": 366.7,
+          "hp": 828.0,
           "id": "stbd_armor",
           "name": "右舷轻炮廊甲",
           "radius_offset": 3.6,
@@ -3179,9 +3179,9 @@
         }
       ],
       "auto_vent_mult": 2.2,
-      "base_deployment_cost": 10.0,
+      "base_deployment_cost": 31,
       "base_power": 108.0,
-      "base_power_score": 7.0,
+      "base_power_score": 31,
       "base_weight": 98.0,
       "can_strafe": false,
       "collision": {
@@ -3357,7 +3357,7 @@
       "engines": [
         {
           "hit_radius": 8.2,
-          "hp": 140.0,
+          "hp": 202.0,
           "id": "eng_l",
           "local_pos": [
             -24.25,
@@ -3369,7 +3369,7 @@
         },
         {
           "hit_radius": 8.2,
-          "hp": 140.0,
+          "hp": 202.0,
           "id": "eng_r",
           "local_pos": [
             -24.7,
@@ -3381,9 +3381,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 155.0,
-      "flux_max": 950.0,
-      "hull_max": 2250.0,
+      "flux_decay": 162.0,
+      "flux_max": 918.0,
+      "hull_max": 1685.0,
       "hull_polygon": [
         [
           23.25,
@@ -3539,7 +3539,7 @@
       "manual_slot_limit": 1.0,
       "mass": 98.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 168.0,
+      "max_speed": 175.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -3560,7 +3560,7 @@
         }
       ],
       "optical_range": 650.0,
-      "overload_base_sec": 2.8,
+      "overload_base_sec": 3.6,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_corsair_amber",
@@ -3572,8 +3572,8 @@
       "repair_rate": 24.0,
       "role": "海盗单侧绕尾艇",
       "schema_version": 2.0,
-      "shield_efficiency": 0.85,
-      "shield_upkeep_per_sec": 9.0,
+      "shield_efficiency": 1.2,
+      "shield_upkeep_per_sec": 19.4,
       "shields": [
         {
           "coverage_deg": 120.0,
@@ -3635,9 +3635,9 @@
           "template_ref": "sslot_tpl_8"
         }
       ],
-      "thrust_accel": 152.1,
-      "total_energy": 52.0,
-      "turn_rate_deg": 74.0,
+      "thrust_accel": 184.0,
+      "total_energy": 38,
+      "turn_rate_deg": 72.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -3738,10 +3738,10 @@
       "armor_plates": [
         {
           "arc_deg": 161.4,
-          "base_thickness": 27.08,
+          "base_thickness": 4.06,
           "center_angle_deg": -42.7,
           "default_material": "heavy_steel",
-          "hp": 2708.3,
+          "hp": 548.0,
           "id": "bow_armor",
           "name": "双叉攻城钳甲",
           "radius_offset": 7.5,
@@ -3749,10 +3749,10 @@
         },
         {
           "arc_deg": 86.9,
-          "base_thickness": 27.08,
+          "base_thickness": 4.06,
           "center_angle_deg": -80.1,
           "default_material": "heavy_steel",
-          "hp": 2708.3,
+          "hp": 548.0,
           "id": "port_bow_armor",
           "name": "左首矿船铁壁",
           "radius_offset": 7.5,
@@ -3760,10 +3760,10 @@
         },
         {
           "arc_deg": 57.6,
-          "base_thickness": 23.83,
+          "base_thickness": 39.35,
           "center_angle_deg": 66.8,
           "default_material": "composite_standard",
-          "hp": 2383.3,
+          "hp": 3935.0,
           "id": "stbd_bow_armor",
           "name": "右首巡洋叠层甲",
           "radius_offset": 7.5,
@@ -3771,10 +3771,10 @@
         },
         {
           "arc_deg": 21.7,
-          "base_thickness": 30.33,
+          "base_thickness": 4.54,
           "center_angle_deg": -134.3,
           "default_material": "heavy_steel",
-          "hp": 3033.3,
+          "hp": 613.0,
           "id": "port_mid_armor",
           "name": "左舷堡垒长廊",
           "radius_offset": 7.5,
@@ -3782,10 +3782,10 @@
         },
         {
           "arc_deg": 34.7,
-          "base_thickness": 23.83,
+          "base_thickness": 39.35,
           "center_angle_deg": 112.4,
           "default_material": "composite_standard",
-          "hp": 2383.3,
+          "hp": 3935.0,
           "id": "stbd_mid_armor",
           "name": "右舷阶梯炮台甲",
           "radius_offset": 7.5,
@@ -3793,10 +3793,10 @@
         },
         {
           "arc_deg": 11.0,
-          "base_thickness": 26.0,
+          "base_thickness": 3.89,
           "center_angle_deg": -151.4,
           "default_material": "heavy_steel",
-          "hp": 2600.0,
+          "hp": 525.0,
           "id": "port_aft_armor",
           "name": "左后拼接重甲",
           "radius_offset": 7.5,
@@ -3804,10 +3804,10 @@
         },
         {
           "arc_deg": 23.6,
-          "base_thickness": 23.83,
+          "base_thickness": 39.35,
           "center_angle_deg": 141.3,
           "default_material": "composite_standard",
-          "hp": 2383.3,
+          "hp": 3935.0,
           "id": "stbd_aft_armor",
           "name": "右后拼接重甲",
           "radius_offset": 7.5,
@@ -3815,9 +3815,9 @@
         }
       ],
       "auto_vent_mult": 2.3,
-      "base_deployment_cost": 65.0,
+      "base_deployment_cost": 159,
       "base_power": 920.0,
-      "base_power_score": 36.0,
+      "base_power_score": 159,
       "base_weight": 1000.0,
       "can_strafe": false,
       "collision": {
@@ -3997,7 +3997,7 @@
       "engines": [
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 699.0,
           "id": "eng_2",
           "local_pos": [
             -87.55,
@@ -4009,7 +4009,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 699.0,
           "id": "eng_3",
           "local_pos": [
             -97.5,
@@ -4021,7 +4021,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 699.0,
           "id": "eng_4",
           "local_pos": [
             -87.2,
@@ -4033,7 +4033,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 699.0,
           "id": "eng_5",
           "local_pos": [
             -91.7,
@@ -4045,7 +4045,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 699.0,
           "id": "eng_6",
           "local_pos": [
             -87.0,
@@ -4057,9 +4057,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 640.0,
-      "flux_max": 7400.0,
-      "hull_max": 30500.0,
+      "flux_decay": 566.0,
+      "flux_max": 7298.0,
+      "hull_max": 24624.0,
       "hull_polygon": [
         [
           66.1,
@@ -4219,7 +4219,7 @@
       "manual_slot_limit": 2.0,
       "mass": 1000.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 45.0,
+      "max_speed": 51.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -4239,8 +4239,8 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 760.0,
-      "overload_base_sec": 7.5,
+      "optical_range": 1040.0,
+      "overload_base_sec": 7.0,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_corsair_amber",
@@ -4248,12 +4248,12 @@
       },
       "radius": 84.3,
       "ram_damage_mult": 2.0,
-      "ram_self_dmg_mult": 0.55,
+      "ram_self_dmg_mult": 0.35,
       "repair_rate": 72.0,
       "role": "海盗双残骸不对称旗舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.92,
-      "shield_upkeep_per_sec": 40.0,
+      "shield_efficiency": 1.2,
+      "shield_upkeep_per_sec": 67.9,
       "shields": [
         {
           "coverage_deg": 100.0,
@@ -4372,9 +4372,9 @@
           "template_ref": "sslot_tpl_6"
         }
       ],
-      "thrust_accel": 28.5,
-      "total_energy": 280.0,
-      "turn_rate_deg": 9.0,
+      "thrust_accel": 32.0,
+      "total_energy": 155,
+      "turn_rate_deg": 12.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -4524,7 +4524,7 @@
         }
       ],
       "zero_flux_speed_bonus": 14.0,
-      "lock_range": 820.0,
+      "lock_range": 1040.0,
       "pve_raider": true
     },
     "pirate_ironrib": {
@@ -4564,10 +4564,10 @@
       "armor_plates": [
         {
           "arc_deg": 52.0,
-          "base_thickness": 11.08,
+          "base_thickness": 21.8,
           "center_angle_deg": 0.0,
           "default_material": "composite_standard",
-          "hp": 1107.7,
+          "hp": 2180.0,
           "id": "bow_armor",
           "name": "钝头铆接船首甲",
           "radius_offset": 5.0,
@@ -4575,10 +4575,10 @@
         },
         {
           "arc_deg": 114.0,
-          "base_thickness": 18.46,
+          "base_thickness": 3.29,
           "center_angle_deg": -88.0,
           "default_material": "heavy_steel",
-          "hp": 1846.2,
+          "hp": 444.0,
           "id": "port_armor",
           "name": "左舷超厚铁肋壁",
           "radius_offset": 5.6,
@@ -4586,10 +4586,10 @@
         },
         {
           "arc_deg": 114.0,
-          "base_thickness": 18.46,
+          "base_thickness": 3.29,
           "center_angle_deg": 88.0,
           "default_material": "heavy_steel",
-          "hp": 1846.2,
+          "hp": 444.0,
           "id": "stbd_armor",
           "name": "右舷超厚铁肋壁",
           "radius_offset": 5.6,
@@ -4597,9 +4597,9 @@
         }
       ],
       "auto_vent_mult": 2.3,
-      "base_deployment_cost": 22.0,
+      "base_deployment_cost": 57,
       "base_power": 265.0,
-      "base_power_score": 15.0,
+      "base_power_score": 57,
       "base_weight": 285.0,
       "can_strafe": false,
       "collision": {
@@ -4755,7 +4755,7 @@
       "engines": [
         {
           "hit_radius": 9.8,
-          "hp": 240.0,
+          "hp": 331.0,
           "id": "eng_l",
           "local_pos": [
             -47.0,
@@ -4767,7 +4767,7 @@
         },
         {
           "hit_radius": 9.8,
-          "hp": 240.0,
+          "hp": 331.0,
           "id": "eng_r",
           "local_pos": [
             -47.0,
@@ -4779,9 +4779,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 320.0,
-      "flux_max": 2200.0,
-      "hull_max": 7200.0,
+      "flux_decay": 255.0,
+      "flux_max": 2034.0,
+      "hull_max": 5022.0,
       "hull_polygon": [
         [
           48.0,
@@ -4917,7 +4917,7 @@
       "manual_slot_limit": 1.0,
       "mass": 285.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 98.0,
+      "max_speed": 110.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -4937,8 +4937,8 @@
           "room_type": "intel"
         }
       ],
-      "optical_range": 685.0,
-      "overload_base_sec": 4.4,
+      "optical_range": 760.0,
+      "overload_base_sec": 4.6,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_corsair_amber",
@@ -4950,8 +4950,8 @@
       "repair_rate": 40.0,
       "role": "海盗宽腹双舷炮舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.88,
-      "shield_upkeep_per_sec": 16.0,
+      "shield_efficiency": 1.2,
+      "shield_upkeep_per_sec": 30.6,
       "shields": [
         {
           "default_angle_deg": 0.0,
@@ -5033,9 +5033,9 @@
           "template_ref": "sslot_tpl_6"
         }
       ],
-      "thrust_accel": 74.6,
-      "total_energy": 112.0,
-      "turn_rate_deg": 36.0,
+      "thrust_accel": 95.0,
+      "total_energy": 112,
+      "turn_rate_deg": 35.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -5161,10 +5161,10 @@
       "armor_plates": [
         {
           "arc_deg": 74.0,
-          "base_thickness": 11.92,
+          "base_thickness": 2.5,
           "center_angle_deg": 0.0,
           "default_material": "heavy_steel",
-          "hp": 1191.9,
+          "hp": 338.0,
           "id": "bow_armor",
           "name": "锻钢破岩撞锤甲",
           "radius_offset": 4.4,
@@ -5172,10 +5172,10 @@
         },
         {
           "arc_deg": 98.0,
-          "base_thickness": 4.54,
+          "base_thickness": 4.88,
           "center_angle_deg": -96.0,
           "default_material": "composite_standard",
-          "hp": 454.1,
+          "hp": 488.0,
           "id": "port_armor",
           "name": "左腰铆接甲",
           "radius_offset": 3.6,
@@ -5183,10 +5183,10 @@
         },
         {
           "arc_deg": 98.0,
-          "base_thickness": 4.54,
+          "base_thickness": 4.88,
           "center_angle_deg": 96.0,
           "default_material": "composite_standard",
-          "hp": 454.1,
+          "hp": 488.0,
           "id": "stbd_armor",
           "name": "右腰铆接甲",
           "radius_offset": 3.6,
@@ -5194,9 +5194,9 @@
         }
       ],
       "auto_vent_mult": 2.3,
-      "base_deployment_cost": 11.0,
+      "base_deployment_cost": 31,
       "base_power": 125.0,
-      "base_power_score": 8.0,
+      "base_power_score": 31,
       "base_weight": 112.0,
       "can_strafe": false,
       "collision": {
@@ -5332,7 +5332,7 @@
       "engines": [
         {
           "hit_radius": 7.8,
-          "hp": 135.0,
+          "hp": 202.0,
           "id": "eng_l",
           "local_pos": [
             -27.8,
@@ -5344,7 +5344,7 @@
         },
         {
           "hit_radius": 8.0,
-          "hp": 145.0,
+          "hp": 202.0,
           "id": "eng_c",
           "local_pos": [
             -27.8,
@@ -5356,7 +5356,7 @@
         },
         {
           "hit_radius": 7.8,
-          "hp": 135.0,
+          "hp": 202.0,
           "id": "eng_r",
           "local_pos": [
             -27.8,
@@ -5368,9 +5368,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 160.0,
-      "flux_max": 900.0,
-      "hull_max": 2700.0,
+      "flux_decay": 162.0,
+      "flux_max": 918.0,
+      "hull_max": 1685.0,
       "hull_polygon": [
         [
           29.0,
@@ -5486,7 +5486,7 @@
       "manual_slot_limit": 1.0,
       "mass": 112.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 178.0,
+      "max_speed": 175.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -5507,7 +5507,7 @@
         }
       ],
       "optical_range": 640.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 3.6,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_corsair_amber",
@@ -5515,12 +5515,12 @@
       },
       "radius": 24.9,
       "ram_damage_mult": 2.35,
-      "ram_self_dmg_mult": 0.42,
+      "ram_self_dmg_mult": 0.35,
       "repair_rate": 24.0,
       "role": "海盗破阵撞角艇",
       "schema_version": 2.0,
-      "shield_efficiency": 0.85,
-      "shield_upkeep_per_sec": 8.0,
+      "shield_efficiency": 1.2,
+      "shield_upkeep_per_sec": 19.4,
       "shields": [
         {
           "default_angle_deg": 0.0,
@@ -5581,9 +5581,9 @@
           "template_ref": "sslot_tpl_9"
         }
       ],
-      "thrust_accel": 172.9,
-      "total_energy": 44.0,
-      "turn_rate_deg": 66.0,
+      "thrust_accel": 184.0,
+      "total_energy": 27,
+      "turn_rate_deg": 72.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -5665,9 +5665,9 @@
       "angular_drag": 4.4,
       "armor_plates": [],
       "auto_vent_mult": 2.0,
-      "base_deployment_cost": 4.0,
+      "base_deployment_cost": 15,
       "base_power": 50.0,
-      "base_power_score": 4.0,
+      "base_power_score": 15,
       "base_weight": 20.0,
       "can_strafe": false,
       "collision": {
@@ -5829,7 +5829,7 @@
       "engines": [
         {
           "hit_radius": 4.0,
-          "hp": 60.0,
+          "hp": 115.0,
           "id": "eng_l",
           "local_pos": [
             -11.8,
@@ -5841,7 +5841,7 @@
         },
         {
           "hit_radius": 4.0,
-          "hp": 60.0,
+          "hp": 115.0,
           "id": "eng_r",
           "local_pos": [
             -11.8,
@@ -5853,9 +5853,9 @@
         }
       ],
       "faction": "corsair",
-      "flux_decay": 95.0,
-      "flux_max": 580.0,
-      "hull_max": 460.0,
+      "flux_decay": 114.0,
+      "flux_max": 508.0,
+      "hull_max": 561.0,
       "hull_polygon": [
         [
           12.5,
@@ -5991,7 +5991,7 @@
       "manual_slot_limit": 1.0,
       "mass": 20.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 265.0,
+      "max_speed": 267.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": false,
@@ -6012,7 +6012,7 @@
         }
       ],
       "optical_range": 460.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_corsair_amber",
@@ -6024,7 +6024,7 @@
       "repair_rate": 14.0,
       "role": "单向重装鱼雷轰炸机",
       "schema_version": 2.0,
-      "shield_efficiency": 0.85,
+      "shield_efficiency": 1.0,
       "shield_upkeep_per_sec": 0.0,
       "shields": [],
       "ship_class": "tiny",
@@ -6054,9 +6054,9 @@
           "template_ref": "sslot_tpl_2"
         }
       ],
-      "thrust_accel": 275.6,
-      "total_energy": 26.0,
-      "turn_rate_deg": 180.0,
+      "thrust_accel": 342.0,
+      "total_energy": 18,
+      "turn_rate_deg": 205.0,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -7238,30 +7238,30 @@
       "crew_seat_count": 1,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 540,
-      "flux_max": 600,
-      "flux_decay": 98,
+      "hull_max": 585.0,
+      "flux_max": 601.0,
+      "flux_decay": 98.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 226,
+      "max_speed": 231.0,
       "zero_flux_speed_bonus": 42,
-      "thrust_accel": 259.9,
-      "turn_rate_deg": 182,
+      "thrust_accel": 296.0,
+      "turn_rate_deg": 176.3,
       "angular_drag": 5.5,
       "linear_drag": 0.55,
       "mass": 42.0,
       "base_weight": 42.0,
       "base_power": 56.0,
-      "base_power_score": 12,
-      "base_deployment_cost": 12,
+      "base_power_score": 14,
+      "base_deployment_cost": 14,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.6,
         "lateral_drift_drag": 2.4
       },
       "mobility": {
@@ -7273,8 +7273,8 @@
         "turn_rate_deg": 182,
         "can_strafe": true
       },
-      "total_energy": 25,
-      "optical_range": 465,
+      "total_energy": 27,
+      "optical_range": 465.0,
       "lock_range": 505,
       "radius": 10.8,
       "hull_polygon": [
@@ -7410,17 +7410,17 @@
           "center_angle_deg": 0.0,
           "arc_deg": 150.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.04,
+          "base_thickness": 3.31,
           "default_material": "heavy_steel"
         }
       ],
       "shields": [],
-      "shield_efficiency": 0.7,
+      "shield_efficiency": 1.0,
       "shield_upkeep_per_sec": 0.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 110.0,
+          "hp": 138.0,
           "local_pos": [
             -11.2,
             0.0
@@ -7574,24 +7574,24 @@
       "crew_seat_count": 1,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 510,
-      "flux_max": 650,
-      "flux_decay": 108,
+      "hull_max": 592.0,
+      "flux_max": 608.0,
+      "flux_decay": 98.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 264,
+      "max_speed": 231.0,
       "zero_flux_speed_bonus": 52,
-      "thrust_accel": 303.6,
-      "turn_rate_deg": 178,
+      "thrust_accel": 296.0,
+      "turn_rate_deg": 176.3,
       "angular_drag": 5.5,
       "linear_drag": 0.55,
       "mass": 42.0,
       "base_weight": 42.0,
       "base_power": 56.0,
-      "base_power_score": 12,
-      "base_deployment_cost": 12,
+      "base_power_score": 15,
+      "base_deployment_cost": 15,
       "can_strafe": false,
       "engine_profile": {
         "preset_type": "axial_linear",
@@ -7609,8 +7609,8 @@
         "turn_rate_deg": 178,
         "can_strafe": false
       },
-      "total_energy": 28,
-      "optical_range": 490,
+      "total_energy": 22,
+      "optical_range": 490.0,
       "lock_range": 530,
       "radius": 10.8,
       "hull_polygon": [
@@ -7750,17 +7750,17 @@
           "center_angle_deg": 0.0,
           "arc_deg": 150.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.8,
+          "base_thickness": 4.67,
           "default_material": "composite_standard"
         }
       ],
       "shields": [],
-      "shield_efficiency": 0.7,
+      "shield_efficiency": 1.0,
       "shield_upkeep_per_sec": 0.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 110.0,
+          "hp": 138.0,
           "local_pos": [
             -11.2,
             0.0
@@ -7937,24 +7937,24 @@
       "crew_seat_count": 2,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 2380,
-      "flux_max": 1140,
-      "flux_decay": 128,
+      "hull_max": 1758.0,
+      "flux_max": 1085.0,
+      "flux_decay": 139.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 146,
+      "max_speed": 151.0,
       "zero_flux_speed_bonus": 28,
-      "thrust_accel": 167.9,
-      "turn_rate_deg": 56,
+      "thrust_accel": 159.0,
+      "turn_rate_deg": 61.9,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 29,
+      "base_deployment_cost": 29,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "heavy_wedge",
@@ -7972,8 +7972,8 @@
         "turn_rate_deg": 56,
         "can_strafe": true
       },
-      "total_energy": 47,
-      "optical_range": 640,
+      "total_energy": 30,
+      "optical_range": 640.0,
       "lock_range": 660,
       "radius": 21.5,
       "hull_polygon": [
@@ -8117,7 +8117,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 6.0,
+          "base_thickness": 4.36,
           "default_material": "composite_standard"
         },
         {
@@ -8127,7 +8127,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 6.0,
+          "base_thickness": 4.36,
           "default_material": "composite_standard"
         },
         {
@@ -8137,7 +8137,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 6.0,
+          "base_thickness": 4.36,
           "default_material": "composite_standard"
         }
       ],
@@ -8158,12 +8158,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.66,
-      "shield_upkeep_per_sec": 11.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 16.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 242.0,
           "local_pos": [
             -22.5,
             -5.6
@@ -8174,7 +8174,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 242.0,
           "local_pos": [
             -22.5,
             5.6
@@ -8364,24 +8364,24 @@
       "crew_seat_count": 2,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 2580,
-      "flux_max": 1240,
-      "flux_decay": 138,
+      "hull_max": 1841.0,
+      "flux_max": 1136.0,
+      "flux_decay": 139.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 150,
+      "max_speed": 151.0,
       "zero_flux_speed_bonus": 30,
-      "thrust_accel": 172.5,
-      "turn_rate_deg": 58,
+      "thrust_accel": 159.0,
+      "turn_rate_deg": 61.9,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 31,
+      "base_deployment_cost": 31,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "heavy_wedge",
@@ -8399,8 +8399,8 @@
         "turn_rate_deg": 58,
         "can_strafe": true
       },
-      "total_energy": 52,
-      "optical_range": 650,
+      "total_energy": 30,
+      "optical_range": 650.0,
       "lock_range": 670,
       "radius": 21.5,
       "hull_polygon": [
@@ -8544,7 +8544,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.19,
+          "base_thickness": 3.38,
           "default_material": "heavy_steel"
         },
         {
@@ -8554,7 +8554,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.19,
+          "base_thickness": 3.38,
           "default_material": "heavy_steel"
         },
         {
@@ -8564,7 +8564,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.19,
+          "base_thickness": 3.38,
           "default_material": "heavy_steel"
         }
       ],
@@ -8585,12 +8585,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.6,
-      "shield_upkeep_per_sec": 10.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 16.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 242.0,
           "local_pos": [
             -22.5,
             -5.8
@@ -8601,7 +8601,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 242.0,
           "local_pos": [
             -22.5,
             5.8
@@ -8791,30 +8791,30 @@
       "crew_seat_count": 2,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 2350,
-      "flux_max": 1280,
-      "flux_decay": 145,
+      "hull_max": 1778.0,
+      "flux_max": 1098.0,
+      "flux_decay": 139.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 158,
+      "max_speed": 151.0,
       "zero_flux_speed_bonus": 34,
-      "thrust_accel": 181.7,
-      "turn_rate_deg": 72,
+      "thrust_accel": 159.0,
+      "turn_rate_deg": 61.9,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 31,
+      "base_deployment_cost": 31,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.6,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -8826,8 +8826,8 @@
         "turn_rate_deg": 72,
         "can_strafe": true
       },
-      "total_energy": 54,
-      "optical_range": 680,
+      "total_energy": 57,
+      "optical_range": 680.0,
       "lock_range": 700,
       "radius": 21.5,
       "hull_polygon": [
@@ -8971,7 +8971,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.8,
+          "base_thickness": 4.56,
           "default_material": "composite_standard"
         },
         {
@@ -8981,7 +8981,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.8,
+          "base_thickness": 4.56,
           "default_material": "composite_standard"
         },
         {
@@ -8991,7 +8991,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.8,
+          "base_thickness": 4.56,
           "default_material": "composite_standard"
         }
       ],
@@ -9012,12 +9012,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.72,
-      "shield_upkeep_per_sec": 12.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 16.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 242.0,
           "local_pos": [
             -22.5,
             -5.8
@@ -9028,7 +9028,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 242.0,
           "local_pos": [
             -22.5,
             5.8
@@ -9272,30 +9272,30 @@
       "crew_seat_count": 3,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 7250,
-      "flux_max": 2920,
-      "flux_decay": 218,
+      "hull_max": 5240.0,
+      "flux_max": 2402.0,
+      "flux_decay": 219.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 84,
+      "max_speed": 95.0,
       "zero_flux_speed_bonus": 20,
-      "thrust_accel": 96.6,
-      "turn_rate_deg": 25,
+      "thrust_accel": 82.0,
+      "turn_rate_deg": 30.1,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 54,
+      "base_deployment_cost": 54,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "heavy_wedge",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.45,
-        "backward_ratio": 0.55,
+        "backward_ratio": 0.46,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -9307,8 +9307,8 @@
         "turn_rate_deg": 25,
         "can_strafe": true
       },
-      "total_energy": 104,
-      "optical_range": 670,
+      "total_energy": 45,
+      "optical_range": 760.0,
       "lock_range": 690,
       "radius": 43.0,
       "hull_polygon": [
@@ -9468,7 +9468,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.26,
+          "base_thickness": 8.07,
           "default_material": "heavy_steel"
         },
         {
@@ -9478,7 +9478,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.26,
+          "base_thickness": 8.07,
           "default_material": "heavy_steel"
         },
         {
@@ -9488,7 +9488,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.26,
+          "base_thickness": 8.07,
           "default_material": "heavy_steel"
         }
       ],
@@ -9509,12 +9509,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.62,
-      "shield_upkeep_per_sec": 20.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 26.3,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 396.0,
           "local_pos": [
             -45.0,
             -10.5
@@ -9525,7 +9525,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 396.0,
           "local_pos": [
             -45.0,
             10.5
@@ -9738,30 +9738,30 @@
       "crew_seat_count": 3,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 7750,
-      "flux_max": 3150,
-      "flux_decay": 230,
+      "hull_max": 5301.0,
+      "flux_max": 2430.0,
+      "flux_decay": 219.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 86,
+      "max_speed": 95.0,
       "zero_flux_speed_bonus": 22,
-      "thrust_accel": 98.9,
-      "turn_rate_deg": 26,
+      "thrust_accel": 82.0,
+      "turn_rate_deg": 30.1,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 57,
+      "base_deployment_cost": 57,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "heavy_wedge",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.45,
-        "backward_ratio": 0.55,
+        "backward_ratio": 0.46,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -9773,8 +9773,8 @@
         "turn_rate_deg": 26,
         "can_strafe": true
       },
-      "total_energy": 114,
-      "optical_range": 675,
+      "total_energy": 64,
+      "optical_range": 760.0,
       "lock_range": 695,
       "radius": 43.0,
       "hull_polygon": [
@@ -9934,7 +9934,7 @@
           "center_angle_deg": -37.5,
           "arc_deg": 73.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.44,
+          "base_thickness": 6.34,
           "default_material": "heavy_steel"
         },
         {
@@ -9944,7 +9944,7 @@
           "center_angle_deg": 37.5,
           "arc_deg": 73.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.44,
+          "base_thickness": 6.34,
           "default_material": "heavy_steel"
         },
         {
@@ -9954,7 +9954,7 @@
           "center_angle_deg": -112.5,
           "arc_deg": 73.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.44,
+          "base_thickness": 6.34,
           "default_material": "heavy_steel"
         },
         {
@@ -9964,7 +9964,7 @@
           "center_angle_deg": 112.5,
           "arc_deg": 73.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.44,
+          "base_thickness": 6.34,
           "default_material": "heavy_steel"
         }
       ],
@@ -9985,12 +9985,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.56,
-      "shield_upkeep_per_sec": 20.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 26.3,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 396.0,
           "local_pos": [
             -45.0,
             -10.9
@@ -10001,7 +10001,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 396.0,
           "local_pos": [
             -45.0,
             10.9
@@ -10272,30 +10272,30 @@
       "crew_seat_count": 3,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 6650,
-      "flux_max": 2950,
-      "flux_decay": 260,
+      "hull_max": 5301.0,
+      "flux_max": 2430.0,
+      "flux_decay": 219.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 104,
+      "max_speed": 95.0,
       "zero_flux_speed_bonus": 28,
-      "thrust_accel": 119.6,
-      "turn_rate_deg": 34,
+      "thrust_accel": 82.0,
+      "turn_rate_deg": 30.1,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 57,
+      "base_deployment_cost": 57,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.46,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -10307,8 +10307,8 @@
         "turn_rate_deg": 34,
         "can_strafe": true
       },
-      "total_energy": 118,
-      "optical_range": 690,
+      "total_energy": 83,
+      "optical_range": 760.0,
       "lock_range": 720,
       "radius": 43.0,
       "hull_polygon": [
@@ -10468,7 +10468,7 @@
           "center_angle_deg": -37.5,
           "arc_deg": 73.0,
           "radius_offset": 3.7,
-          "base_thickness": 13.5,
+          "base_thickness": 8.55,
           "default_material": "composite_standard"
         },
         {
@@ -10478,7 +10478,7 @@
           "center_angle_deg": 37.5,
           "arc_deg": 73.0,
           "radius_offset": 3.7,
-          "base_thickness": 13.5,
+          "base_thickness": 8.55,
           "default_material": "composite_standard"
         },
         {
@@ -10488,7 +10488,7 @@
           "center_angle_deg": -112.5,
           "arc_deg": 73.0,
           "radius_offset": 3.7,
-          "base_thickness": 13.5,
+          "base_thickness": 8.55,
           "default_material": "composite_standard"
         },
         {
@@ -10498,7 +10498,7 @@
           "center_angle_deg": 112.5,
           "arc_deg": 73.0,
           "radius_offset": 3.7,
-          "base_thickness": 13.5,
+          "base_thickness": 8.55,
           "default_material": "composite_standard"
         }
       ],
@@ -10519,12 +10519,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.68,
-      "shield_upkeep_per_sec": 18.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 26.3,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 396.0,
           "local_pos": [
             -45.0,
             -9.9
@@ -10535,7 +10535,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 396.0,
           "local_pos": [
             -45.0,
             9.9
@@ -10832,30 +10832,30 @@
       "crew_seat_count": 4,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 17200,
-      "flux_max": 5750,
-      "flux_decay": 345,
+      "hull_max": 13522.0,
+      "flux_max": 4892.0,
+      "flux_decay": 331.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 56,
+      "max_speed": 63.0,
       "zero_flux_speed_bonus": 15,
-      "thrust_accel": 64.4,
-      "turn_rate_deg": 13,
+      "thrust_accel": 45.0,
+      "turn_rate_deg": 15.9,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 92,
+      "base_deployment_cost": 92,
       "can_strafe": false,
       "engine_profile": {
         "preset_type": "axial_linear",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.0,
-        "backward_ratio": 0.5,
+        "backward_ratio": 0.46,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -10867,9 +10867,9 @@
         "turn_rate_deg": 13,
         "can_strafe": false
       },
-      "total_energy": 178,
-      "optical_range": 700,
-      "lock_range": 730,
+      "total_energy": 96,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -11044,7 +11044,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 23.2,
+          "base_thickness": 16.73,
           "default_material": "composite_standard"
         },
         {
@@ -11054,7 +11054,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 23.2,
+          "base_thickness": 16.73,
           "default_material": "composite_standard"
         },
         {
@@ -11064,7 +11064,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 23.2,
+          "base_thickness": 16.73,
           "default_material": "composite_standard"
         },
         {
@@ -11074,7 +11074,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 23.2,
+          "base_thickness": 16.73,
           "default_material": "composite_standard"
         },
         {
@@ -11084,7 +11084,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 23.2,
+          "base_thickness": 16.73,
           "default_material": "composite_standard"
         }
       ],
@@ -11105,12 +11105,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.62,
-      "shield_upkeep_per_sec": 30.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 39.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             -20.1
@@ -11121,7 +11121,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             0.0
@@ -11132,7 +11132,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             20.1
@@ -11404,30 +11404,30 @@
       "crew_seat_count": 4,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 18400,
-      "flux_max": 6150,
-      "flux_decay": 370,
+      "hull_max": 14159.0,
+      "flux_max": 5122.0,
+      "flux_decay": 331.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 58,
+      "max_speed": 63.0,
       "zero_flux_speed_bonus": 16,
-      "thrust_accel": 66.7,
-      "turn_rate_deg": 14,
+      "thrust_accel": 45.0,
+      "turn_rate_deg": 15.9,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 98,
+      "base_deployment_cost": 98,
       "can_strafe": false,
       "engine_profile": {
         "preset_type": "axial_linear",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.0,
-        "backward_ratio": 0.5,
+        "backward_ratio": 0.46,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -11439,9 +11439,9 @@
         "turn_rate_deg": 14,
         "can_strafe": false
       },
-      "total_energy": 194,
-      "optical_range": 705,
-      "lock_range": 740,
+      "total_energy": 120,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -11616,7 +11616,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.11,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         },
         {
@@ -11626,7 +11626,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.11,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         },
         {
@@ -11636,7 +11636,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.11,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         },
         {
@@ -11646,7 +11646,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.11,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         },
         {
@@ -11656,7 +11656,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.11,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         }
       ],
@@ -11692,12 +11692,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.54,
-      "shield_upkeep_per_sec": 32.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 39.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             -21.0
@@ -11708,7 +11708,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             0.0
@@ -11719,7 +11719,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             21.0
@@ -12050,30 +12050,30 @@
       "crew_seat_count": 5,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 16200,
-      "flux_max": 6350,
-      "flux_decay": 385,
+      "hull_max": 13680.0,
+      "flux_max": 4949.0,
+      "flux_decay": 331.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 66,
+      "max_speed": 63.0,
       "zero_flux_speed_bonus": 20,
-      "thrust_accel": 75.9,
-      "turn_rate_deg": 17,
+      "thrust_accel": 45.0,
+      "turn_rate_deg": 15.9,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 98,
+      "base_deployment_cost": 98,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "heavy_wedge",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.45,
-        "backward_ratio": 0.55,
+        "backward_ratio": 0.46,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -12085,9 +12085,9 @@
         "turn_rate_deg": 17,
         "can_strafe": true
       },
-      "total_energy": 202,
-      "optical_range": 750,
-      "lock_range": 800,
+      "total_energy": 115,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -12262,7 +12262,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 16.59,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         },
         {
@@ -12272,7 +12272,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 16.59,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         },
         {
@@ -12282,7 +12282,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 16.59,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         },
         {
@@ -12292,7 +12292,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 16.59,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         },
         {
@@ -12302,7 +12302,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 16.59,
+          "base_thickness": 12.97,
           "default_material": "heavy_steel"
         }
       ],
@@ -12323,12 +12323,12 @@
           "rotate_range_deg": 90.0
         }
       ],
-      "shield_efficiency": 0.62,
-      "shield_upkeep_per_sec": 32.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 39.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             -19.8
@@ -12339,7 +12339,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             0.0
@@ -12350,7 +12350,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 594.0,
           "local_pos": [
             -90.0,
             19.8
@@ -12450,7 +12450,7 @@
             -23.1
           ],
           "mount_angle_deg": -65.0,
-          "arc_deg": 110.0,
+          "arc_deg": 140.0,
           "fixed": false,
           "builtin": false,
           "manual": false,
@@ -12473,7 +12473,7 @@
             23.1
           ],
           "mount_angle_deg": 65.0,
-          "arc_deg": 110.0,
+          "arc_deg": 140.0,
           "fixed": false,
           "builtin": false,
           "manual": false,
@@ -12675,30 +12675,30 @@
       "crew_seat_count": 6,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 32600,
-      "flux_max": 9800,
-      "flux_decay": 530,
+      "hull_max": 25992.0,
+      "flux_max": 8722.0,
+      "flux_decay": 485.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 7.0,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 44,
+      "max_speed": 44.0,
       "zero_flux_speed_bonus": 12,
-      "thrust_accel": 50.6,
-      "turn_rate_deg": 9,
+      "thrust_accel": 27.0,
+      "turn_rate_deg": 10.3,
       "angular_drag": 2.4,
       "linear_drag": 0.2,
       "mass": 2400.0,
       "base_weight": 2400.0,
       "base_power": 1180.0,
-      "base_power_score": 124,
-      "base_deployment_cost": 124,
+      "base_power_score": 159,
+      "base_deployment_cost": 159,
       "can_strafe": false,
       "engine_profile": {
         "preset_type": "axial_linear",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.0,
-        "backward_ratio": 0.5,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -12710,9 +12710,9 @@
         "turn_rate_deg": 9,
         "can_strafe": false
       },
-      "total_energy": 305,
-      "optical_range": 760,
-      "lock_range": 840,
+      "total_energy": 211,
+      "optical_range": 1040.0,
+      "lock_range": 1040.0,
       "radius": 172.0,
       "hull_polygon": [
         [
@@ -12915,7 +12915,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 22.96,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -12925,7 +12925,7 @@
           "center_angle_deg": -44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 22.96,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -12935,7 +12935,7 @@
           "center_angle_deg": 44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 22.96,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -12945,7 +12945,7 @@
           "center_angle_deg": -88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 22.96,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -12955,7 +12955,7 @@
           "center_angle_deg": 88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 22.96,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -12965,7 +12965,7 @@
           "center_angle_deg": -132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 22.96,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -12975,7 +12975,7 @@
           "center_angle_deg": 132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 22.96,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         }
       ],
@@ -13026,12 +13026,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.55,
-      "shield_upkeep_per_sec": 46.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 58.2,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 1350.0,
+          "hp": 836.0,
           "local_pos": [
             -180.0,
             -24.5
@@ -13042,7 +13042,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 1350.0,
+          "hp": 836.0,
           "local_pos": [
             -180.0,
             -8.2
@@ -13053,7 +13053,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 1350.0,
+          "hp": 836.0,
           "local_pos": [
             -180.0,
             8.2
@@ -13064,7 +13064,7 @@
         },
         {
           "id": "eng_3",
-          "hp": 1350.0,
+          "hp": 836.0,
           "local_pos": [
             -180.0,
             24.5
@@ -13494,30 +13494,30 @@
       "crew_seat_count": 6,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 33400,
-      "flux_max": 9400,
-      "flux_decay": 560,
+      "hull_max": 25992.0,
+      "flux_max": 8722.0,
+      "flux_decay": 485.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 7.0,
       "emp_resist_bonus": 0.25,
       "overload_duration_mult": 0.85,
-      "max_speed": 40,
+      "max_speed": 44.0,
       "zero_flux_speed_bonus": 12,
-      "thrust_accel": 46.0,
-      "turn_rate_deg": 10,
+      "thrust_accel": 27.0,
+      "turn_rate_deg": 10.3,
       "angular_drag": 2.4,
       "linear_drag": 0.2,
       "mass": 2400.0,
       "base_weight": 2400.0,
       "base_power": 1180.0,
-      "base_power_score": 124,
-      "base_deployment_cost": 124,
+      "base_power_score": 159,
+      "base_deployment_cost": 159,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "heavy_wedge",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.45,
-        "backward_ratio": 0.55,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -13529,9 +13529,9 @@
         "turn_rate_deg": 10,
         "can_strafe": true
       },
-      "total_energy": 296,
-      "optical_range": 770,
-      "lock_range": 820,
+      "total_energy": 151,
+      "optical_range": 1040.0,
+      "lock_range": 1040.0,
       "radius": 172.0,
       "hull_polygon": [
         [
@@ -13726,7 +13726,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 21.85,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -13736,7 +13736,7 @@
           "center_angle_deg": -44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 21.85,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -13746,7 +13746,7 @@
           "center_angle_deg": 44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 21.85,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -13756,7 +13756,7 @@
           "center_angle_deg": -88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 21.85,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -13766,7 +13766,7 @@
           "center_angle_deg": 88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 21.85,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -13776,7 +13776,7 @@
           "center_angle_deg": -132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 21.85,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         },
         {
@@ -13786,7 +13786,7 @@
           "center_angle_deg": 132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 21.85,
+          "base_thickness": 16.57,
           "default_material": "heavy_steel"
         }
       ],
@@ -13852,12 +13852,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.6,
-      "shield_upkeep_per_sec": 48.0,
+      "shield_efficiency": 1.08,
+      "shield_upkeep_per_sec": 58.2,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 1350.0,
+          "hp": 836.0,
           "local_pos": [
             -180.0,
             -28.8
@@ -13868,7 +13868,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 1350.0,
+          "hp": 836.0,
           "local_pos": [
             -180.0,
             -9.6
@@ -13879,7 +13879,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 1350.0,
+          "hp": 836.0,
           "local_pos": [
             -180.0,
             9.6
@@ -13890,7 +13890,7 @@
         },
         {
           "id": "eng_3",
-          "hp": 1350.0,
+          "hp": 836.0,
           "local_pos": [
             -180.0,
             28.8
@@ -14324,30 +14324,30 @@
       "crew_seat_count": 1,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 440,
-      "flux_max": 720,
-      "flux_decay": 118,
+      "hull_max": 519.0,
+      "flux_max": 645.0,
+      "flux_decay": 102.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 260,
+      "max_speed": 262.0,
       "zero_flux_speed_bonus": 50,
-      "thrust_accel": 299.0,
-      "turn_rate_deg": 215,
+      "thrust_accel": 335.0,
+      "turn_rate_deg": 209.1,
       "angular_drag": 5.5,
       "linear_drag": 0.55,
       "mass": 42.0,
       "base_weight": 42.0,
       "base_power": 56.0,
-      "base_power_score": 12,
-      "base_deployment_cost": 12,
+      "base_power_score": 15,
+      "base_deployment_cost": 15,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.62,
         "lateral_drift_drag": 2.4
       },
       "mobility": {
@@ -14359,8 +14359,8 @@
         "turn_rate_deg": 215,
         "can_strafe": true
       },
-      "total_energy": 30,
-      "optical_range": 560,
+      "total_energy": 21,
+      "optical_range": 560.0,
       "lock_range": 600,
       "radius": 10.8,
       "hull_polygon": [
@@ -14500,17 +14500,17 @@
           "center_angle_deg": 0.0,
           "arc_deg": 150.0,
           "radius_offset": 3.5,
-          "base_thickness": 6.58,
+          "base_thickness": 5.16,
           "default_material": "alloy_light"
         }
       ],
       "shields": [],
-      "shield_efficiency": 0.68,
+      "shield_efficiency": 1.0,
       "shield_upkeep_per_sec": 0.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 110.0,
+          "hp": 125.0,
           "local_pos": [
             -11.2,
             0.0
@@ -14683,30 +14683,30 @@
       "crew_seat_count": 2,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 2120,
-      "flux_max": 1160,
-      "flux_decay": 124,
+      "hull_max": 1542.0,
+      "flux_max": 1151.0,
+      "flux_decay": 145.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 158,
+      "max_speed": 172.0,
       "zero_flux_speed_bonus": 33,
-      "thrust_accel": 181.7,
-      "turn_rate_deg": 64,
+      "thrust_accel": 181.0,
+      "turn_rate_deg": 73.4,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 29,
+      "base_deployment_cost": 29,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.62,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -14718,8 +14718,8 @@
         "turn_rate_deg": 64,
         "can_strafe": true
       },
-      "total_energy": 50,
-      "optical_range": 670,
+      "total_energy": 31,
+      "optical_range": 670.0,
       "lock_range": 690,
       "radius": 27.0,
       "hull_polygon": [
@@ -14823,7 +14823,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 4.8,
+          "base_thickness": 3.76,
           "default_material": "composite_standard"
         },
         {
@@ -14833,7 +14833,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 4.8,
+          "base_thickness": 3.76,
           "default_material": "composite_standard"
         },
         {
@@ -14843,7 +14843,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 4.8,
+          "base_thickness": 3.76,
           "default_material": "composite_standard"
         }
       ],
@@ -14864,8 +14864,8 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.7,
-      "shield_upkeep_per_sec": 12.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 17.4,
       "engines": [
         {
           "id": "eng_0",
@@ -15081,10 +15081,10 @@
       "armor_plates": [
         {
           "arc_deg": 152.0,
-          "base_thickness": 7.07,
+          "base_thickness": 5.06,
           "center_angle_deg": 0.0,
           "default_material": "composite_standard",
-          "hp": 707.1,
+          "hp": 506.0,
           "id": "front_armor",
           "name": "舰首装甲",
           "radius_offset": 3.8,
@@ -15092,10 +15092,10 @@
         },
         {
           "arc_deg": 76.0,
-          "base_thickness": 4.71,
+          "base_thickness": 3.37,
           "center_angle_deg": -116.0,
           "default_material": "composite_standard",
-          "hp": 471.4,
+          "hp": 337.0,
           "id": "port_aft_armor",
           "name": "左后装甲",
           "radius_offset": 3.8,
@@ -15103,10 +15103,10 @@
         },
         {
           "arc_deg": 76.0,
-          "base_thickness": 4.71,
+          "base_thickness": 3.37,
           "center_angle_deg": 116.0,
           "default_material": "composite_standard",
-          "hp": 471.4,
+          "hp": 337.0,
           "id": "stbd_aft_armor",
           "name": "右后装甲",
           "radius_offset": 3.8,
@@ -15114,9 +15114,9 @@
         }
       ],
       "auto_vent_mult": 2.0,
-      "base_deployment_cost": 10.0,
+      "base_deployment_cost": 31,
       "base_power": 100.0,
-      "base_power_score": 7.0,
+      "base_power_score": 31,
       "base_weight": 100.0,
       "can_strafe": true,
       "collision": {
@@ -15216,7 +15216,7 @@
       "engines": [
         {
           "hit_radius": 8.0,
-          "hp": 110.0,
+          "hp": 220.0,
           "id": "eng_l",
           "local_pos": [
             -26.5,
@@ -15228,7 +15228,7 @@
         },
         {
           "hit_radius": 8.0,
-          "hp": 110.0,
+          "hp": 220.0,
           "id": "eng_r",
           "local_pos": [
             -26.5,
@@ -15240,9 +15240,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 125.0,
-      "flux_max": 1200.0,
-      "hull_max": 2300.0,
+      "flux_decay": 145.0,
+      "flux_max": 1165.0,
+      "hull_max": 1560.0,
       "hull_polygon": [
         [
           27.8,
@@ -15322,7 +15322,7 @@
       "manual_slot_limit": 1.0,
       "mass": 100.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 160.0,
+      "max_speed": 172.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -15335,7 +15335,7 @@
       },
       "name": "猎隼级",
       "optical_range": 670.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_aegis_ion",
@@ -15347,8 +15347,8 @@
       "repair_rate": 24.0,
       "role": "小型拦截舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.65,
-      "shield_upkeep_per_sec": 10.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 17.4,
       "shields": [
         {
           "default_angle_deg": 0.0,
@@ -15409,9 +15409,9 @@
           "template_ref": "sslot_tpl_2"
         }
       ],
-      "thrust_accel": 134.5,
-      "total_energy": 55.0,
-      "turn_rate_deg": 64.0,
+      "thrust_accel": 181.0,
+      "total_energy": 49,
+      "turn_rate_deg": 73.4,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -15488,7 +15488,7 @@
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.62,
         "lateral_drift_drag": 1.2
       },
       "is_counter_spec": false,
@@ -15515,30 +15515,30 @@
       "crew_seat_count": 3,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 5950,
-      "flux_max": 2640,
-      "flux_decay": 212,
+      "hull_max": 4596.0,
+      "flux_max": 2549.0,
+      "flux_decay": 228.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 102,
+      "max_speed": 108.0,
       "zero_flux_speed_bonus": 26,
-      "thrust_accel": 117.3,
-      "turn_rate_deg": 33,
+      "thrust_accel": 93.0,
+      "turn_rate_deg": 35.7,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 54,
+      "base_deployment_cost": 54,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -15550,8 +15550,8 @@
         "turn_rate_deg": 33,
         "can_strafe": true
       },
-      "total_energy": 102,
-      "optical_range": 695,
+      "total_energy": 48,
+      "optical_range": 760.0,
       "lock_range": 710,
       "radius": 46.0,
       "hull_polygon": [
@@ -15655,7 +15655,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.4,
+          "base_thickness": 9.39,
           "default_material": "composite_standard"
         },
         {
@@ -15665,7 +15665,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.4,
+          "base_thickness": 9.39,
           "default_material": "composite_standard"
         },
         {
@@ -15675,7 +15675,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.4,
+          "base_thickness": 9.39,
           "default_material": "composite_standard"
         }
       ],
@@ -15696,12 +15696,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.72,
-      "shield_upkeep_per_sec": 20.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 27.4,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 360.0,
           "local_pos": [
             -43.2,
             -8.7
@@ -15712,7 +15712,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 360.0,
           "local_pos": [
             -43.2,
             8.7
@@ -15940,10 +15940,10 @@
       "armor_plates": [
         {
           "arc_deg": 194.1,
-          "base_thickness": 14.0,
+          "base_thickness": 9.83,
           "center_angle_deg": 0.5,
           "default_material": "composite_standard",
-          "hp": 1400.0,
+          "hp": 983.0,
           "id": "bow_armor",
           "name": "舰首装甲",
           "radius_offset": 5.0,
@@ -15951,10 +15951,10 @@
         },
         {
           "arc_deg": 69.9,
-          "base_thickness": 14.0,
+          "base_thickness": 9.83,
           "center_angle_deg": -131.5,
           "default_material": "composite_standard",
-          "hp": 1400.0,
+          "hp": 983.0,
           "id": "port_armor",
           "name": "左舷装甲",
           "radius_offset": 5.0,
@@ -15962,10 +15962,10 @@
         },
         {
           "arc_deg": 69.7,
-          "base_thickness": 14.0,
+          "base_thickness": 9.83,
           "center_angle_deg": 132.3,
           "default_material": "composite_standard",
-          "hp": 1400.0,
+          "hp": 983.0,
           "id": "stbd_armor",
           "name": "右舷装甲",
           "radius_offset": 5.0,
@@ -15973,9 +15973,9 @@
         }
       ],
       "auto_vent_mult": 2.0,
-      "base_deployment_cost": 20.0,
+      "base_deployment_cost": 57,
       "base_power": 260.0,
-      "base_power_score": 14.0,
+      "base_power_score": 57,
       "base_weight": 260.0,
       "can_strafe": true,
       "collision": {
@@ -16091,7 +16091,7 @@
       "engines": [
         {
           "hit_radius": 10.5,
-          "hp": 190.0,
+          "hp": 360.0,
           "id": "eng_l",
           "local_pos": [
             -46.2,
@@ -16103,7 +16103,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 190.0,
+          "hp": 360.0,
           "id": "eng_r",
           "local_pos": [
             -46.2,
@@ -16115,9 +16115,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 215.0,
-      "flux_max": 2700.0,
-      "hull_max": 6400.0,
+      "flux_decay": 228.0,
+      "flux_max": 2579.0,
+      "hull_max": 4650.0,
       "hull_polygon": [
         [
           47.8,
@@ -16237,7 +16237,7 @@
       "manual_slot_limit": 1.0,
       "mass": 260.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 105.0,
+      "max_speed": 108.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -16249,8 +16249,8 @@
         "turn_rate_deg": 32.0
       },
       "name": "守望级",
-      "optical_range": 690.0,
-      "overload_base_sec": 5.0,
+      "optical_range": 760.0,
+      "overload_base_sec": 4.6,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_aegis_ion",
@@ -16262,8 +16262,8 @@
       "repair_rate": 38.0,
       "role": "中型巡洋舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.72,
-      "shield_upkeep_per_sec": 18.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 27.4,
       "shields": [
         {
           "default_angle_deg": 0.0,
@@ -16345,9 +16345,9 @@
           "template_ref": "sslot_tpl_2"
         }
       ],
-      "thrust_accel": 78.2,
-      "total_energy": 105.0,
-      "turn_rate_deg": 34.0,
+      "thrust_accel": 93.0,
+      "total_energy": 121,
+      "turn_rate_deg": 35.7,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -16484,7 +16484,7 @@
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.2
       },
       "is_counter_spec": false,
@@ -16511,30 +16511,30 @@
       "crew_seat_count": 4,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 15200,
-      "flux_max": 5650,
-      "flux_decay": 325,
+      "hull_max": 11861.0,
+      "flux_max": 5191.0,
+      "flux_decay": 345.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 66,
+      "max_speed": 72.0,
       "zero_flux_speed_bonus": 18,
-      "thrust_accel": 75.9,
-      "turn_rate_deg": 15,
+      "thrust_accel": 52.0,
+      "turn_rate_deg": 18.9,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 92,
+      "base_deployment_cost": 92,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -16546,9 +16546,9 @@
         "turn_rate_deg": 15,
         "can_strafe": true
       },
-      "total_energy": 180,
-      "optical_range": 720,
-      "lock_range": 760,
+      "total_energy": 108,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -16723,7 +16723,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.6,
+          "base_thickness": 14.42,
           "default_material": "composite_standard"
         },
         {
@@ -16733,7 +16733,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.6,
+          "base_thickness": 14.42,
           "default_material": "composite_standard"
         },
         {
@@ -16743,7 +16743,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.6,
+          "base_thickness": 14.42,
           "default_material": "composite_standard"
         },
         {
@@ -16753,7 +16753,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.6,
+          "base_thickness": 14.42,
           "default_material": "composite_standard"
         },
         {
@@ -16763,7 +16763,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 19.6,
+          "base_thickness": 14.42,
           "default_material": "composite_standard"
         }
       ],
@@ -16784,12 +16784,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.76,
-      "shield_upkeep_per_sec": 32.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 41.4,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 540.0,
           "local_pos": [
             -90.0,
             -20.3
@@ -16800,7 +16800,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 540.0,
           "local_pos": [
             -90.0,
             0.0
@@ -16811,7 +16811,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 540.0,
           "local_pos": [
             -90.0,
             20.3
@@ -17125,10 +17125,10 @@
       "armor_plates": [
         {
           "arc_deg": 58.0,
-          "base_thickness": 23.0,
+          "base_thickness": 15.1,
           "center_angle_deg": 0.0,
           "default_material": "composite_standard",
-          "hp": 2300.0,
+          "hp": 1510.0,
           "id": "bow_armor",
           "name": "前首重甲",
           "radius_offset": 6.6,
@@ -17136,10 +17136,10 @@
         },
         {
           "arc_deg": 58.0,
-          "base_thickness": 23.0,
+          "base_thickness": 15.1,
           "center_angle_deg": -60.0,
           "default_material": "composite_standard",
-          "hp": 2300.0,
+          "hp": 1510.0,
           "id": "port_fore_armor",
           "name": "左前重甲",
           "radius_offset": 6.6,
@@ -17147,10 +17147,10 @@
         },
         {
           "arc_deg": 58.0,
-          "base_thickness": 23.0,
+          "base_thickness": 15.1,
           "center_angle_deg": 60.0,
           "default_material": "composite_standard",
-          "hp": 2300.0,
+          "hp": 1510.0,
           "id": "stbd_fore_armor",
           "name": "右前重甲",
           "radius_offset": 6.6,
@@ -17158,10 +17158,10 @@
         },
         {
           "arc_deg": 58.0,
-          "base_thickness": 23.0,
+          "base_thickness": 15.1,
           "center_angle_deg": -120.0,
           "default_material": "composite_standard",
-          "hp": 2300.0,
+          "hp": 1510.0,
           "id": "port_aft_armor",
           "name": "左后重甲",
           "radius_offset": 6.6,
@@ -17169,10 +17169,10 @@
         },
         {
           "arc_deg": 58.0,
-          "base_thickness": 23.0,
+          "base_thickness": 15.1,
           "center_angle_deg": 120.0,
           "default_material": "composite_standard",
-          "hp": 2300.0,
+          "hp": 1510.0,
           "id": "stbd_aft_armor",
           "name": "右后重甲",
           "radius_offset": 6.6,
@@ -17180,9 +17180,9 @@
         }
       ],
       "auto_vent_mult": 2.0,
-      "base_deployment_cost": 40.0,
+      "base_deployment_cost": 98,
       "base_power": 600.0,
-      "base_power_score": 22.0,
+      "base_power_score": 98,
       "base_weight": 600.0,
       "can_strafe": true,
       "collision": {
@@ -17342,7 +17342,7 @@
       "engines": [
         {
           "hit_radius": 10.5,
-          "hp": 240.0,
+          "hp": 540.0,
           "id": "eng_il",
           "local_pos": [
             -72.0,
@@ -17354,7 +17354,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 240.0,
+          "hp": 540.0,
           "id": "eng_ir",
           "local_pos": [
             -72.0,
@@ -17366,9 +17366,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 340.0,
-      "flux_max": 6000.0,
-      "hull_max": 16500.0,
+      "flux_decay": 345.0,
+      "flux_max": 5252.0,
+      "hull_max": 12000.0,
       "hull_polygon": [
         [
           59.65,
@@ -17508,7 +17508,7 @@
       "manual_slot_limit": 2.0,
       "mass": 600.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 68.0,
+      "max_speed": 72.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -17520,8 +17520,8 @@
         "turn_rate_deg": 15.0
       },
       "name": "泰坦级",
-      "optical_range": 720.0,
-      "overload_base_sec": 7.0,
+      "optical_range": 880.0,
+      "overload_base_sec": 5.8,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_aegis_ion",
@@ -17533,8 +17533,8 @@
       "repair_rate": 60.0,
       "role": "大型战列舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.8,
-      "shield_upkeep_per_sec": 30.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 41.4,
       "shields": [
         {
           "default_angle_deg": 0.0,
@@ -17657,9 +17657,9 @@
           "template_ref": "sslot_tpl_5"
         }
       ],
-      "thrust_accel": 43.8,
-      "total_energy": 195.0,
-      "turn_rate_deg": 16.0,
+      "thrust_accel": 52.0,
+      "total_energy": 262,
+      "turn_rate_deg": 18.9,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -17810,7 +17810,7 @@
         }
       ],
       "zero_flux_speed_bonus": 20.0,
-      "lock_range": 760.0,
+      "lock_range": 880.0,
       "blueprint_node_id": "AEG-SH07",
       "control_paradigm": "D",
       "crew_seat_count": 5,
@@ -17820,7 +17820,7 @@
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.2
       },
       "is_counter_spec": false,
@@ -17855,10 +17855,10 @@
       "armor_plates": [
         {
           "arc_deg": 29.0,
-          "base_thickness": 25.0,
+          "base_thickness": 19.29,
           "center_angle_deg": 0.0,
           "default_material": "composite_standard",
-          "hp": 2500.0,
+          "hp": 1929.0,
           "id": "bow_armor",
           "name": "舰首堡垒甲",
           "radius_offset": 7.5,
@@ -17866,10 +17866,10 @@
         },
         {
           "arc_deg": 35.0,
-          "base_thickness": 25.0,
+          "base_thickness": 19.29,
           "center_angle_deg": -34.0,
           "default_material": "composite_standard",
-          "hp": 2500.0,
+          "hp": 1929.0,
           "id": "port_bow_armor",
           "name": "左首斜甲",
           "radius_offset": 7.5,
@@ -17877,10 +17877,10 @@
         },
         {
           "arc_deg": 35.0,
-          "base_thickness": 25.0,
+          "base_thickness": 19.29,
           "center_angle_deg": 34.0,
           "default_material": "composite_standard",
-          "hp": 2500.0,
+          "hp": 1929.0,
           "id": "stbd_bow_armor",
           "name": "右首斜甲",
           "radius_offset": 7.5,
@@ -17888,10 +17888,10 @@
         },
         {
           "arc_deg": 65.0,
-          "base_thickness": 25.0,
+          "base_thickness": 19.29,
           "center_angle_deg": -87.5,
           "default_material": "composite_standard",
-          "hp": 2500.0,
+          "hp": 1929.0,
           "id": "port_mid_armor",
           "name": "左舷中甲",
           "radius_offset": 7.5,
@@ -17899,10 +17899,10 @@
         },
         {
           "arc_deg": 65.0,
-          "base_thickness": 25.0,
+          "base_thickness": 19.29,
           "center_angle_deg": 87.5,
           "default_material": "composite_standard",
-          "hp": 2500.0,
+          "hp": 1929.0,
           "id": "stbd_mid_armor",
           "name": "右舷中甲",
           "radius_offset": 7.5,
@@ -17910,10 +17910,10 @@
         },
         {
           "arc_deg": 26.0,
-          "base_thickness": 25.0,
+          "base_thickness": 19.29,
           "center_angle_deg": -138.0,
           "default_material": "composite_standard",
-          "hp": 2500.0,
+          "hp": 1929.0,
           "id": "port_aft_armor",
           "name": "左后重甲",
           "radius_offset": 7.5,
@@ -17921,10 +17921,10 @@
         },
         {
           "arc_deg": 26.0,
-          "base_thickness": 25.0,
+          "base_thickness": 19.29,
           "center_angle_deg": 138.0,
           "default_material": "composite_standard",
-          "hp": 2500.0,
+          "hp": 1929.0,
           "id": "stbd_aft_armor",
           "name": "右后重甲",
           "radius_offset": 7.5,
@@ -17932,9 +17932,9 @@
         }
       ],
       "auto_vent_mult": 2.0,
-      "base_deployment_cost": 65.0,
+      "base_deployment_cost": 159,
       "base_power": 950.0,
-      "base_power_score": 36.0,
+      "base_power_score": 159,
       "base_weight": 950.0,
       "can_strafe": true,
       "collision": {
@@ -18106,7 +18106,7 @@
       "engines": [
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 760.0,
           "id": "eng_ol",
           "local_pos": [
             -86.0,
@@ -18118,7 +18118,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 760.0,
           "id": "eng_ml",
           "local_pos": [
             -92.0,
@@ -18130,7 +18130,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 760.0,
           "id": "eng_il",
           "local_pos": [
             -95.0,
@@ -18142,7 +18142,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 760.0,
           "id": "eng_ir",
           "local_pos": [
             -95.0,
@@ -18154,7 +18154,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 760.0,
           "id": "eng_mr",
           "local_pos": [
             -92.0,
@@ -18166,7 +18166,7 @@
         },
         {
           "hit_radius": 10.5,
-          "hp": 260.0,
+          "hp": 760.0,
           "id": "eng_or",
           "local_pos": [
             -86.0,
@@ -18178,9 +18178,9 @@
         }
       ],
       "faction": "aegis",
-      "flux_decay": 480.0,
-      "flux_max": 9400.0,
-      "hull_max": 28000.0,
+      "flux_decay": 505.0,
+      "flux_max": 9256.0,
+      "hull_max": 22800.0,
       "hull_polygon": [
         [
           86.3,
@@ -18316,7 +18316,7 @@
       "manual_slot_limit": 2.0,
       "mass": 950.0,
       "max_manual_energy_ratio": 0.4,
-      "max_speed": 48.0,
+      "max_speed": 50.0,
       "mobility": {
         "can_rotate": true,
         "can_strafe": true,
@@ -18328,8 +18328,8 @@
         "turn_rate_deg": 9.0
       },
       "name": "无畏级",
-      "optical_range": 780.0,
-      "overload_base_sec": 7.5,
+      "optical_range": 1040.0,
+      "overload_base_sec": 7.0,
       "playable_ship": true,
       "plume_defaults": {
         "template_ref": "plume_aegis_ion",
@@ -18341,8 +18341,8 @@
       "repair_rate": 72.0,
       "role": "超大型无畏舰",
       "schema_version": 2.0,
-      "shield_efficiency": 0.78,
-      "shield_upkeep_per_sec": 42.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 60.6,
       "shields": [
         {
           "default_angle_deg": 0.0,
@@ -18466,8 +18466,8 @@
         }
       ],
       "thrust_accel": 31.0,
-      "total_energy": 290.0,
-      "turn_rate_deg": 10.0,
+      "total_energy": 258,
+      "turn_rate_deg": 12.2,
       "unit_kind": "ship",
       "visual": {
         "draw_rect": [
@@ -18606,7 +18606,7 @@
         }
       ],
       "zero_flux_speed_bonus": 15.0,
-      "lock_range": 860.0,
+      "lock_range": 1040.0,
       "blueprint_node_id": "AEG-SH08",
       "control_paradigm": "D",
       "crew_seat_count": 6,
@@ -18616,7 +18616,7 @@
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "is_counter_spec": false,
@@ -18643,30 +18643,30 @@
       "crew_seat_count": 6,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 26800,
-      "flux_max": 10200,
-      "flux_decay": 520,
+      "hull_max": 22800.0,
+      "flux_max": 9256.0,
+      "flux_decay": 505.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 7.0,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.0,
-      "max_speed": 52,
+      "max_speed": 50.0,
       "zero_flux_speed_bonus": 16,
-      "thrust_accel": 59.8,
-      "turn_rate_deg": 12,
+      "thrust_accel": 31.0,
+      "turn_rate_deg": 12.2,
       "angular_drag": 2.4,
       "linear_drag": 0.2,
       "mass": 2400.0,
       "base_weight": 2400.0,
       "base_power": 1180.0,
-      "base_power_score": 124,
-      "base_deployment_cost": 124,
+      "base_power_score": 159,
+      "base_deployment_cost": 159,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -18678,9 +18678,9 @@
         "turn_rate_deg": 12,
         "can_strafe": true
       },
-      "total_energy": 312,
-      "optical_range": 890,
-      "lock_range": 960,
+      "total_energy": 192,
+      "optical_range": 1040.0,
+      "lock_range": 1040.0,
       "radius": 172.0,
       "hull_polygon": [
         [
@@ -18871,7 +18871,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 23.5,
+          "base_thickness": 19.29,
           "default_material": "composite_standard"
         },
         {
@@ -18881,7 +18881,7 @@
           "center_angle_deg": -44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 23.5,
+          "base_thickness": 19.29,
           "default_material": "composite_standard"
         },
         {
@@ -18891,7 +18891,7 @@
           "center_angle_deg": 44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 23.5,
+          "base_thickness": 19.29,
           "default_material": "composite_standard"
         },
         {
@@ -18901,7 +18901,7 @@
           "center_angle_deg": -88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 23.5,
+          "base_thickness": 19.29,
           "default_material": "composite_standard"
         },
         {
@@ -18911,7 +18911,7 @@
           "center_angle_deg": 88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 23.5,
+          "base_thickness": 19.29,
           "default_material": "composite_standard"
         },
         {
@@ -18921,7 +18921,7 @@
           "center_angle_deg": -132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 23.5,
+          "base_thickness": 19.29,
           "default_material": "composite_standard"
         },
         {
@@ -18931,7 +18931,7 @@
           "center_angle_deg": 132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 23.5,
+          "base_thickness": 19.29,
           "default_material": "composite_standard"
         }
       ],
@@ -18952,12 +18952,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.68,
-      "shield_upkeep_per_sec": 46.0,
+      "shield_efficiency": 1.02,
+      "shield_upkeep_per_sec": 73.2,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 1350.0,
+          "hp": 760.0,
           "local_pos": [
             -180.0,
             -51.0
@@ -18968,7 +18968,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 1350.0,
+          "hp": 760.0,
           "local_pos": [
             -180.0,
             -17.0
@@ -18979,7 +18979,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 1350.0,
+          "hp": 760.0,
           "local_pos": [
             -180.0,
             17.0
@@ -18990,7 +18990,7 @@
         },
         {
           "id": "eng_3",
-          "hp": 1350.0,
+          "hp": 760.0,
           "local_pos": [
             -180.0,
             51.0
@@ -19424,30 +19424,30 @@
       "crew_seat_count": 1,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 410,
-      "flux_max": 750,
-      "flux_decay": 124,
+      "hull_max": 460.0,
+      "flux_max": 760.0,
+      "flux_decay": 110.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 230,
+      "max_speed": 246.0,
       "zero_flux_speed_bonus": 40,
-      "thrust_accel": 264.5,
-      "turn_rate_deg": 192,
+      "thrust_accel": 315.0,
+      "turn_rate_deg": 196.8,
       "angular_drag": 5.5,
       "linear_drag": 0.55,
       "mass": 42.0,
       "base_weight": 42.0,
       "base_power": 56.0,
-      "base_power_score": 12,
-      "base_deployment_cost": 12,
+      "base_power_score": 14,
+      "base_deployment_cost": 14,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.58,
         "lateral_drift_drag": 2.4
       },
       "mobility": {
@@ -19459,8 +19459,8 @@
         "turn_rate_deg": 192,
         "can_strafe": true
       },
-      "total_energy": 29,
-      "optical_range": 485,
+      "total_energy": 26,
+      "optical_range": 485.0,
       "lock_range": 525,
       "radius": 13.5,
       "hull_polygon": [
@@ -19614,12 +19614,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.64,
-      "shield_upkeep_per_sec": 6.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 15.9,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 110.0,
+          "hp": 119.0,
           "local_pos": [
             -11.2,
             0.0
@@ -19773,30 +19773,30 @@
       "crew_seat_count": 1,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 430,
-      "flux_max": 800,
-      "flux_decay": 132,
+      "hull_max": 466.0,
+      "flux_max": 769.0,
+      "flux_decay": 110.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 254,
+      "max_speed": 246.0,
       "zero_flux_speed_bonus": 48,
-      "thrust_accel": 292.1,
-      "turn_rate_deg": 206,
+      "thrust_accel": 315.0,
+      "turn_rate_deg": 196.8,
       "angular_drag": 5.5,
       "linear_drag": 0.55,
       "mass": 42.0,
       "base_weight": 42.0,
       "base_power": 56.0,
-      "base_power_score": 12,
-      "base_deployment_cost": 12,
+      "base_power_score": 15,
+      "base_deployment_cost": 15,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.58,
         "lateral_drift_drag": 2.4
       },
       "mobility": {
@@ -19808,8 +19808,8 @@
         "turn_rate_deg": 206,
         "can_strafe": true
       },
-      "total_energy": 31,
-      "optical_range": 495,
+      "total_energy": 25,
+      "optical_range": 495.0,
       "lock_range": 535,
       "radius": 10.8,
       "hull_polygon": [
@@ -19963,12 +19963,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.6,
-      "shield_upkeep_per_sec": 6.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 13.2,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 110.0,
+          "hp": 119.0,
           "local_pos": [
             -11.2,
             0.0
@@ -20139,30 +20139,30 @@
       "crew_seat_count": 2,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 1700,
-      "flux_max": 1460,
-      "flux_decay": 148,
+      "hull_max": 1465.0,
+      "flux_max": 1373.0,
+      "flux_decay": 157.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 150,
+      "max_speed": 162.0,
       "zero_flux_speed_bonus": 30,
-      "thrust_accel": 172.5,
-      "turn_rate_deg": 62,
+      "thrust_accel": 170.0,
+      "turn_rate_deg": 69.1,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 29,
+      "base_deployment_cost": 29,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.58,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -20174,8 +20174,8 @@
         "turn_rate_deg": 62,
         "can_strafe": true
       },
-      "total_energy": 52,
-      "optical_range": 660,
+      "total_energy": 32,
+      "optical_range": 660.0,
       "lock_range": 680,
       "radius": 21.5,
       "hull_polygon": [
@@ -20327,7 +20327,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 4.21,
+          "base_thickness": 4.24,
           "default_material": "alloy_light"
         },
         {
@@ -20337,7 +20337,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 4.21,
+          "base_thickness": 4.24,
           "default_material": "alloy_light"
         },
         {
@@ -20347,7 +20347,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 4.21,
+          "base_thickness": 4.24,
           "default_material": "alloy_light"
         }
       ],
@@ -20368,12 +20368,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.64,
-      "shield_upkeep_per_sec": 13.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 22.8,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             -4.4
@@ -20384,7 +20384,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             4.4
@@ -20574,30 +20574,30 @@
       "crew_seat_count": 2,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 1800,
-      "flux_max": 1580,
-      "flux_decay": 160,
+      "hull_max": 1482.0,
+      "flux_max": 1389.0,
+      "flux_decay": 157.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 154,
+      "max_speed": 162.0,
       "zero_flux_speed_bonus": 32,
-      "thrust_accel": 177.1,
-      "turn_rate_deg": 64,
+      "thrust_accel": 170.0,
+      "turn_rate_deg": 69.1,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 31,
+      "base_deployment_cost": 31,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.58,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -20609,8 +20609,8 @@
         "turn_rate_deg": 64,
         "can_strafe": true
       },
-      "total_energy": 56,
-      "optical_range": 670,
+      "total_energy": 51,
+      "optical_range": 670.0,
       "lock_range": 690,
       "radius": 21.5,
       "hull_polygon": [
@@ -20762,7 +20762,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 3.79,
+          "base_thickness": 3.68,
           "default_material": "reactive_reflective"
         },
         {
@@ -20772,7 +20772,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 3.79,
+          "base_thickness": 3.68,
           "default_material": "reactive_reflective"
         },
         {
@@ -20782,7 +20782,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 3.79,
+          "base_thickness": 3.68,
           "default_material": "reactive_reflective"
         }
       ],
@@ -20803,12 +20803,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.56,
-      "shield_upkeep_per_sec": 13.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 22.8,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             -4.3
@@ -20819,7 +20819,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             4.3
@@ -21031,30 +21031,30 @@
       "crew_seat_count": 2,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 2420,
-      "flux_max": 1180,
-      "flux_decay": 145,
+      "hull_max": 1749.0,
+      "flux_max": 1389.0,
+      "flux_decay": 157.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 150,
+      "max_speed": 162.0,
       "zero_flux_speed_bonus": 30,
-      "thrust_accel": 172.5,
-      "turn_rate_deg": 60,
+      "thrust_accel": 170.0,
+      "turn_rate_deg": 69.1,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 31,
+      "base_deployment_cost": 31,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.58,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -21066,8 +21066,8 @@
         "turn_rate_deg": 60,
         "can_strafe": true
       },
-      "total_energy": 52,
-      "optical_range": 650,
+      "total_energy": 53,
+      "optical_range": 650.0,
       "lock_range": 670,
       "radius": 21.5,
       "hull_polygon": [
@@ -21231,7 +21231,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.67,
+          "base_thickness": 3.65,
           "default_material": "snc_ceramic_reflective"
         },
         {
@@ -21241,7 +21241,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.67,
+          "base_thickness": 3.65,
           "default_material": "snc_ceramic_reflective"
         },
         {
@@ -21251,17 +21251,17 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.67,
+          "base_thickness": 3.65,
           "default_material": "snc_ceramic_reflective"
         }
       ],
       "shields": [],
-      "shield_efficiency": 0.75,
+      "shield_efficiency": 1.0,
       "shield_upkeep_per_sec": 0.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             -3.2
@@ -21272,7 +21272,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             3.2
@@ -21481,30 +21481,30 @@
       "crew_seat_count": 3,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 4920,
-      "flux_max": 3380,
-      "flux_decay": 252,
+      "hull_max": 4366.0,
+      "flux_max": 3040.0,
+      "flux_decay": 246.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 94,
+      "max_speed": 102.0,
       "zero_flux_speed_bonus": 22,
-      "thrust_accel": 108.1,
-      "turn_rate_deg": 31,
+      "thrust_accel": 88.0,
+      "turn_rate_deg": 33.6,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 54,
+      "base_deployment_cost": 54,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -21516,8 +21516,8 @@
         "turn_rate_deg": 31,
         "can_strafe": true
       },
-      "total_energy": 114,
-      "optical_range": 690,
+      "total_energy": 50,
+      "optical_range": 760.0,
       "lock_range": 725,
       "radius": 43.0,
       "hull_polygon": [
@@ -21685,7 +21685,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 8.21,
+          "base_thickness": 8.79,
           "default_material": "reactive_reflective"
         },
         {
@@ -21695,7 +21695,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 8.21,
+          "base_thickness": 8.79,
           "default_material": "reactive_reflective"
         },
         {
@@ -21705,7 +21705,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 8.21,
+          "base_thickness": 8.79,
           "default_material": "reactive_reflective"
         }
       ],
@@ -21726,12 +21726,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.62,
-      "shield_upkeep_per_sec": 22.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 35.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             -8.2
@@ -21742,7 +21742,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             8.2
@@ -21955,30 +21955,30 @@
       "crew_seat_count": 3,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 5150,
-      "flux_max": 3650,
-      "flux_decay": 268,
+      "hull_max": 4572.0,
+      "flux_max": 3183.0,
+      "flux_decay": 246.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 96,
+      "max_speed": 102.0,
       "zero_flux_speed_bonus": 24,
-      "thrust_accel": 110.4,
-      "turn_rate_deg": 32,
+      "thrust_accel": 88.0,
+      "turn_rate_deg": 33.6,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 57,
+      "base_deployment_cost": 57,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -21990,8 +21990,8 @@
         "turn_rate_deg": 32,
         "can_strafe": true
       },
-      "total_energy": 124,
-      "optical_range": 700,
+      "total_energy": 77,
+      "optical_range": 760.0,
       "lock_range": 740,
       "radius": 43.0,
       "hull_polygon": [
@@ -22159,7 +22159,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 9.05,
+          "base_thickness": 9.21,
           "default_material": "reactive_reflective"
         },
         {
@@ -22169,7 +22169,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 9.05,
+          "base_thickness": 9.21,
           "default_material": "reactive_reflective"
         },
         {
@@ -22179,7 +22179,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 9.05,
+          "base_thickness": 9.21,
           "default_material": "reactive_reflective"
         }
       ],
@@ -22200,12 +22200,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.55,
-      "shield_upkeep_per_sec": 22.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 35.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             -25.7
@@ -22216,7 +22216,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             25.7
@@ -22465,30 +22465,30 @@
       "crew_seat_count": 3,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 5400,
-      "flux_max": 3450,
-      "flux_decay": 275,
+      "hull_max": 4418.0,
+      "flux_max": 3075.0,
+      "flux_decay": 246.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 104,
+      "max_speed": 102.0,
       "zero_flux_speed_bonus": 28,
-      "thrust_accel": 119.6,
-      "turn_rate_deg": 38,
+      "thrust_accel": 88.0,
+      "turn_rate_deg": 33.6,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 57,
+      "base_deployment_cost": 57,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -22500,8 +22500,8 @@
         "turn_rate_deg": 38,
         "can_strafe": true
       },
-      "total_energy": 122,
-      "optical_range": 740,
+      "total_energy": 90,
+      "optical_range": 760.0,
       "lock_range": 770,
       "radius": 43.0,
       "hull_polygon": [
@@ -22669,7 +22669,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.11,
+          "base_thickness": 11.09,
           "default_material": "alloy_light"
         },
         {
@@ -22679,7 +22679,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.11,
+          "base_thickness": 11.09,
           "default_material": "alloy_light"
         },
         {
@@ -22689,7 +22689,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.11,
+          "base_thickness": 11.09,
           "default_material": "alloy_light"
         }
       ],
@@ -22710,12 +22710,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.6,
-      "shield_upkeep_per_sec": 22.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 35.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             -6.1
@@ -22726,7 +22726,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             6.1
@@ -23016,30 +23016,30 @@
       "crew_seat_count": 4,
       "role": "starter",
       "ai_tactic": "standard",
-      "hull_max": 11800,
-      "flux_max": 6850,
-      "flux_decay": 385,
+      "hull_max": 11268.0,
+      "flux_max": 6190.0,
+      "flux_decay": 373.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 58,
+      "max_speed": 68.0,
       "zero_flux_speed_bonus": 15,
-      "thrust_accel": 66.7,
-      "turn_rate_deg": 14,
+      "thrust_accel": 49.0,
+      "turn_rate_deg": 17.8,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 92,
+      "base_deployment_cost": 92,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -23051,9 +23051,9 @@
         "turn_rate_deg": 14,
         "can_strafe": true
       },
-      "total_energy": 194,
-      "optical_range": 715,
-      "lock_range": 780,
+      "total_energy": 111,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -23248,7 +23248,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 12.63,
+          "base_thickness": 13.5,
           "default_material": "reactive_reflective"
         },
         {
@@ -23258,7 +23258,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 12.63,
+          "base_thickness": 13.5,
           "default_material": "reactive_reflective"
         },
         {
@@ -23268,7 +23268,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 12.63,
+          "base_thickness": 13.5,
           "default_material": "reactive_reflective"
         },
         {
@@ -23278,7 +23278,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 12.63,
+          "base_thickness": 13.5,
           "default_material": "reactive_reflective"
         },
         {
@@ -23288,7 +23288,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 12.63,
+          "base_thickness": 13.5,
           "default_material": "reactive_reflective"
         }
       ],
@@ -23309,12 +23309,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.6,
-      "shield_upkeep_per_sec": 34.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 54.1,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             -10.2
@@ -23325,7 +23325,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             0.0
@@ -23336,7 +23336,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             10.2
@@ -23608,30 +23608,30 @@
       "crew_seat_count": 4,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 12400,
-      "flux_max": 7350,
-      "flux_decay": 410,
+      "hull_max": 11799.0,
+      "flux_max": 6481.0,
+      "flux_decay": 373.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 60,
+      "max_speed": 68.0,
       "zero_flux_speed_bonus": 16,
-      "thrust_accel": 69.0,
-      "turn_rate_deg": 15,
+      "thrust_accel": 49.0,
+      "turn_rate_deg": 17.8,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 98,
+      "base_deployment_cost": 98,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -23643,9 +23643,9 @@
         "turn_rate_deg": 15,
         "can_strafe": true
       },
-      "total_energy": 210,
-      "optical_range": 730,
-      "lock_range": 800,
+      "total_energy": 137,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -23832,7 +23832,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 13.89,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         },
         {
@@ -23842,7 +23842,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 13.89,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         },
         {
@@ -23852,7 +23852,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 13.89,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         },
         {
@@ -23862,7 +23862,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 13.89,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         },
         {
@@ -23872,7 +23872,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 13.89,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         }
       ],
@@ -23908,12 +23908,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.52,
-      "shield_upkeep_per_sec": 36.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 54.1,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             -16.6
@@ -23924,7 +23924,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             0.0
@@ -23935,7 +23935,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             16.6
@@ -24243,30 +24243,30 @@
       "crew_seat_count": 5,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 13200,
-      "flux_max": 6950,
-      "flux_decay": 425,
+      "hull_max": 11400.0,
+      "flux_max": 6262.0,
+      "flux_decay": 373.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 72,
+      "max_speed": 68.0,
       "zero_flux_speed_bonus": 22,
-      "thrust_accel": 82.8,
-      "turn_rate_deg": 19,
+      "thrust_accel": 49.0,
+      "turn_rate_deg": 17.8,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 98,
+      "base_deployment_cost": 98,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -24278,9 +24278,9 @@
         "turn_rate_deg": 19,
         "can_strafe": true
       },
-      "total_energy": 206,
-      "optical_range": 740,
-      "lock_range": 810,
+      "total_energy": 156,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -24475,7 +24475,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 15.26,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         },
         {
@@ -24485,7 +24485,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 15.26,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         },
         {
@@ -24495,7 +24495,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 15.26,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         },
         {
@@ -24505,7 +24505,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 15.26,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         },
         {
@@ -24515,7 +24515,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 15.26,
+          "base_thickness": 14.14,
           "default_material": "reactive_reflective"
         }
       ],
@@ -24536,12 +24536,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.58,
-      "shield_upkeep_per_sec": 34.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 44.8,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             -9.8
@@ -24552,7 +24552,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             0.0
@@ -24563,7 +24563,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             9.8
@@ -24874,30 +24874,30 @@
       "crew_seat_count": 6,
       "role": "line",
       "ai_tactic": "standard",
-      "hull_max": 24800,
-      "flux_max": 11800,
-      "flux_decay": 610,
+      "hull_max": 21660.0,
+      "flux_max": 11036.0,
+      "flux_decay": 545.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 7.0,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 1.15,
-      "max_speed": 46,
+      "max_speed": 47.0,
       "zero_flux_speed_bonus": 14,
-      "thrust_accel": 52.9,
-      "turn_rate_deg": 10,
+      "thrust_accel": 29.0,
+      "turn_rate_deg": 11.5,
       "angular_drag": 2.4,
       "linear_drag": 0.2,
       "mass": 2400.0,
       "base_weight": 2400.0,
       "base_power": 1180.0,
-      "base_power_score": 124,
-      "base_deployment_cost": 124,
+      "base_power_score": 159,
+      "base_deployment_cost": 159,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -24909,9 +24909,9 @@
         "turn_rate_deg": 10,
         "can_strafe": true
       },
-      "total_energy": 328,
-      "optical_range": 800,
-      "lock_range": 890,
+      "total_energy": 216,
+      "optical_range": 1040.0,
+      "lock_range": 1040.0,
       "radius": 172.0,
       "hull_polygon": [
         [
@@ -25122,7 +25122,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.84,
+          "base_thickness": 18.05,
           "default_material": "reactive_reflective"
         },
         {
@@ -25132,7 +25132,7 @@
           "center_angle_deg": -44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.84,
+          "base_thickness": 18.05,
           "default_material": "reactive_reflective"
         },
         {
@@ -25142,7 +25142,7 @@
           "center_angle_deg": 44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.84,
+          "base_thickness": 18.05,
           "default_material": "reactive_reflective"
         },
         {
@@ -25152,7 +25152,7 @@
           "center_angle_deg": -88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.84,
+          "base_thickness": 18.05,
           "default_material": "reactive_reflective"
         },
         {
@@ -25162,7 +25162,7 @@
           "center_angle_deg": 88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.84,
+          "base_thickness": 18.05,
           "default_material": "reactive_reflective"
         },
         {
@@ -25172,7 +25172,7 @@
           "center_angle_deg": -132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.84,
+          "base_thickness": 18.05,
           "default_material": "reactive_reflective"
         },
         {
@@ -25182,7 +25182,7 @@
           "center_angle_deg": 132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.84,
+          "base_thickness": 18.05,
           "default_material": "reactive_reflective"
         }
       ],
@@ -25203,12 +25203,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.5,
-      "shield_upkeep_per_sec": 52.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 79.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             -14.3
@@ -25219,7 +25219,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             -4.8
@@ -25230,7 +25230,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             4.8
@@ -25241,7 +25241,7 @@
         },
         {
           "id": "eng_3",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             14.3
@@ -25651,30 +25651,30 @@
       "crew_seat_count": 6,
       "role": "counter",
       "ai_tactic": "standard",
-      "hull_max": 29600,
-      "flux_max": 9800,
-      "flux_decay": 565,
+      "hull_max": 21660.0,
+      "flux_max": 11036.0,
+      "flux_decay": 545.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 7.0,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.5,
-      "max_speed": 44,
+      "max_speed": 47.0,
       "zero_flux_speed_bonus": 13,
-      "thrust_accel": 50.6,
-      "turn_rate_deg": 10,
+      "thrust_accel": 29.0,
+      "turn_rate_deg": 11.5,
       "angular_drag": 2.4,
       "linear_drag": 0.2,
       "mass": 2400.0,
       "base_weight": 2400.0,
       "base_power": 1180.0,
-      "base_power_score": 124,
-      "base_deployment_cost": 124,
+      "base_power_score": 159,
+      "base_deployment_cost": 159,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -25686,9 +25686,9 @@
         "turn_rate_deg": 10,
         "can_strafe": true
       },
-      "total_energy": 304,
-      "optical_range": 770,
-      "lock_range": 850,
+      "total_energy": 250,
+      "optical_range": 1040.0,
+      "lock_range": 1040.0,
       "radius": 172.0,
       "hull_polygon": [
         [
@@ -25895,7 +25895,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 24.0,
+          "base_thickness": 15.15,
           "default_material": "snc_ceramic_reflective"
         },
         {
@@ -25905,7 +25905,7 @@
           "center_angle_deg": -44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 24.0,
+          "base_thickness": 15.15,
           "default_material": "snc_ceramic_reflective"
         },
         {
@@ -25915,7 +25915,7 @@
           "center_angle_deg": 44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 24.0,
+          "base_thickness": 15.15,
           "default_material": "snc_ceramic_reflective"
         },
         {
@@ -25925,7 +25925,7 @@
           "center_angle_deg": -88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 24.0,
+          "base_thickness": 15.15,
           "default_material": "snc_ceramic_reflective"
         },
         {
@@ -25935,7 +25935,7 @@
           "center_angle_deg": 88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 24.0,
+          "base_thickness": 15.15,
           "default_material": "snc_ceramic_reflective"
         },
         {
@@ -25945,7 +25945,7 @@
           "center_angle_deg": -132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 24.0,
+          "base_thickness": 15.15,
           "default_material": "snc_ceramic_reflective"
         },
         {
@@ -25955,7 +25955,7 @@
           "center_angle_deg": 132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 24.0,
+          "base_thickness": 15.15,
           "default_material": "snc_ceramic_reflective"
         }
       ],
@@ -25976,12 +25976,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.62,
-      "shield_upkeep_per_sec": 42.0,
+      "shield_efficiency": 0.96,
+      "shield_upkeep_per_sec": 65.4,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             -22.6
@@ -25992,7 +25992,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             -7.5
@@ -26003,7 +26003,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             7.5
@@ -26014,7 +26014,7 @@
         },
         {
           "id": "eng_3",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             22.6
@@ -26424,30 +26424,30 @@
       "crew_seat_count": 1,
       "role": "starter",
       "ai_tactic": "hit_and_run",
-      "hull_max": 420,
-      "flux_max": 580,
-      "flux_decay": 118,
+      "hull_max": 508.0,
+      "flux_max": 527.0,
+      "flux_decay": 118.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 286,
+      "max_speed": 304.0,
       "zero_flux_speed_bonus": 58,
-      "thrust_accel": 328.9,
-      "turn_rate_deg": 222,
+      "thrust_accel": 389.0,
+      "turn_rate_deg": 241.9,
       "angular_drag": 5.5,
       "linear_drag": 0.55,
       "mass": 42.0,
       "base_weight": 42.0,
       "base_power": 56.0,
-      "base_power_score": 12,
-      "base_deployment_cost": 12,
+      "base_power_score": 14,
+      "base_deployment_cost": 14,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.68,
         "lateral_drift_drag": 2.4
       },
       "mobility": {
@@ -26459,8 +26459,8 @@
         "turn_rate_deg": 222,
         "can_strafe": true
       },
-      "total_energy": 25,
-      "optical_range": 490,
+      "total_energy": 24,
+      "optical_range": 490.0,
       "lock_range": 530,
       "radius": 10.8,
       "hull_polygon": [
@@ -26596,17 +26596,17 @@
           "center_angle_deg": 0.0,
           "arc_deg": 150.0,
           "radius_offset": 3.5,
-          "base_thickness": 3.95,
+          "base_thickness": 4.83,
           "default_material": "alloy_light"
         }
       ],
       "shields": [],
-      "shield_efficiency": 0.85,
+      "shield_efficiency": 1.0,
       "shield_upkeep_per_sec": 0.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 110.0,
+          "hp": 119.0,
           "local_pos": [
             -11.2,
             0.0
@@ -26762,30 +26762,30 @@
       "crew_seat_count": 1,
       "role": "line",
       "ai_tactic": "hit_and_run",
-      "hull_max": 440,
-      "flux_max": 620,
-      "flux_decay": 128,
+      "hull_max": 514.0,
+      "flux_max": 533.0,
+      "flux_decay": 118.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 2.6,
+      "overload_base_sec": 2.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 295,
+      "max_speed": 304.0,
       "zero_flux_speed_bonus": 62,
-      "thrust_accel": 339.2,
-      "turn_rate_deg": 235,
+      "thrust_accel": 389.0,
+      "turn_rate_deg": 241.9,
       "angular_drag": 5.5,
       "linear_drag": 0.55,
       "mass": 42.0,
       "base_weight": 42.0,
       "base_power": 56.0,
-      "base_power_score": 12,
-      "base_deployment_cost": 12,
+      "base_power_score": 15,
+      "base_deployment_cost": 15,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.68,
         "lateral_drift_drag": 2.4
       },
       "mobility": {
@@ -26797,8 +26797,8 @@
         "turn_rate_deg": 235,
         "can_strafe": true
       },
-      "total_energy": 28,
-      "optical_range": 510,
+      "total_energy": 20,
+      "optical_range": 510.0,
       "lock_range": 550,
       "radius": 10.8,
       "hull_polygon": [
@@ -26934,17 +26934,17 @@
           "center_angle_deg": 0.0,
           "arc_deg": 150.0,
           "radius_offset": 3.5,
-          "base_thickness": 4.47,
+          "base_thickness": 5.06,
           "default_material": "alloy_light"
         }
       ],
       "shields": [],
-      "shield_efficiency": 0.85,
+      "shield_efficiency": 1.0,
       "shield_upkeep_per_sec": 0.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 110.0,
+          "hp": 119.0,
           "local_pos": [
             -11.2,
             0.0
@@ -27115,30 +27115,30 @@
       "crew_seat_count": 2,
       "role": "starter",
       "ai_tactic": "hit_and_run",
-      "hull_max": 1780,
-      "flux_max": 1020,
-      "flux_decay": 155,
+      "hull_max": 1527.0,
+      "flux_max": 952.0,
+      "flux_decay": 168.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 194,
+      "max_speed": 200.0,
       "zero_flux_speed_bonus": 46,
-      "thrust_accel": 223.1,
-      "turn_rate_deg": 82,
+      "thrust_accel": 210.0,
+      "turn_rate_deg": 85.0,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 29,
+      "base_deployment_cost": 29,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.68,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -27150,8 +27150,8 @@
         "turn_rate_deg": 82,
         "can_strafe": true
       },
-      "total_energy": 48,
-      "optical_range": 680,
+      "total_energy": 30,
+      "optical_range": 680.0,
       "lock_range": 710,
       "radius": 21.5,
       "hull_polygon": [
@@ -27303,7 +27303,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.0,
+          "base_thickness": 4.72,
           "default_material": "alloy_light"
         },
         {
@@ -27313,7 +27313,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.0,
+          "base_thickness": 4.72,
           "default_material": "alloy_light"
         },
         {
@@ -27323,7 +27323,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.0,
+          "base_thickness": 4.72,
           "default_material": "alloy_light"
         }
       ],
@@ -27344,12 +27344,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.84,
-      "shield_upkeep_per_sec": 10.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 20.2,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             -5.0
@@ -27360,7 +27360,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             5.0
@@ -27550,30 +27550,30 @@
       "crew_seat_count": 2,
       "role": "line",
       "ai_tactic": "hit_and_run",
-      "hull_max": 1880,
-      "flux_max": 1080,
-      "flux_decay": 168,
+      "hull_max": 1544.0,
+      "flux_max": 963.0,
+      "flux_decay": 168.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 204,
+      "max_speed": 200.0,
       "zero_flux_speed_bonus": 50,
-      "thrust_accel": 234.6,
-      "turn_rate_deg": 88,
+      "thrust_accel": 210.0,
+      "turn_rate_deg": 85.0,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 31,
+      "base_deployment_cost": 31,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.68,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -27585,8 +27585,8 @@
         "turn_rate_deg": 88,
         "can_strafe": true
       },
-      "total_energy": 52,
-      "optical_range": 690,
+      "total_energy": 36,
+      "optical_range": 690.0,
       "lock_range": 720,
       "radius": 21.5,
       "hull_polygon": [
@@ -27742,7 +27742,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.53,
+          "base_thickness": 4.94,
           "default_material": "alloy_light"
         },
         {
@@ -27752,7 +27752,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.53,
+          "base_thickness": 4.94,
           "default_material": "alloy_light"
         },
         {
@@ -27762,7 +27762,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 5.53,
+          "base_thickness": 4.94,
           "default_material": "alloy_light"
         }
       ],
@@ -27783,12 +27783,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.8,
-      "shield_upkeep_per_sec": 10.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 20.2,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             -5.0
@@ -27799,7 +27799,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             5.0
@@ -28006,30 +28006,30 @@
       "crew_seat_count": 2,
       "role": "counter",
       "ai_tactic": "hit_and_run",
-      "hull_max": 1960,
-      "flux_max": 1160,
-      "flux_decay": 162,
+      "hull_max": 1544.0,
+      "flux_max": 963.0,
+      "flux_decay": 168.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.0,
+      "overload_base_sec": 3.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 190,
+      "max_speed": 200.0,
       "zero_flux_speed_bonus": 46,
-      "thrust_accel": 218.5,
-      "turn_rate_deg": 80,
+      "thrust_accel": 210.0,
+      "turn_rate_deg": 85.0,
       "angular_drag": 4.2,
       "linear_drag": 0.4,
       "mass": 120.0,
       "base_weight": 120.0,
       "base_power": 110.0,
-      "base_power_score": 24,
-      "base_deployment_cost": 24,
+      "base_power_score": 31,
+      "base_deployment_cost": 31,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.68,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -28041,8 +28041,8 @@
         "turn_rate_deg": 80,
         "can_strafe": true
       },
-      "total_energy": 54,
-      "optical_range": 730,
+      "total_energy": 62,
+      "optical_range": 730.0,
       "lock_range": 760,
       "radius": 21.5,
       "hull_polygon": [
@@ -28194,7 +28194,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.5,
-          "base_thickness": 6.05,
+          "base_thickness": 4.94,
           "default_material": "alloy_light"
         },
         {
@@ -28204,7 +28204,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 6.05,
+          "base_thickness": 4.94,
           "default_material": "alloy_light"
         },
         {
@@ -28214,7 +28214,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.5,
-          "base_thickness": 6.05,
+          "base_thickness": 4.94,
           "default_material": "alloy_light"
         }
       ],
@@ -28235,12 +28235,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.78,
-      "shield_upkeep_per_sec": 10.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 20.2,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             -5.5
@@ -28251,7 +28251,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 220.0,
+          "hp": 209.0,
           "local_pos": [
             -22.5,
             5.5
@@ -28474,30 +28474,30 @@
       "crew_seat_count": 3,
       "role": "starter",
       "ai_tactic": "hit_and_run",
-      "hull_max": 4980,
-      "flux_max": 2340,
-      "flux_decay": 282,
+      "hull_max": 4550.0,
+      "flux_max": 2108.0,
+      "flux_decay": 264.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 134,
+      "max_speed": 125.0,
       "zero_flux_speed_bonus": 38,
-      "thrust_accel": 154.1,
-      "turn_rate_deg": 45,
+      "thrust_accel": 108.0,
+      "turn_rate_deg": 41.3,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 54,
+      "base_deployment_cost": 54,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.62,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -28509,8 +28509,8 @@
         "turn_rate_deg": 45,
         "can_strafe": true
       },
-      "total_energy": 104,
-      "optical_range": 710,
+      "total_energy": 60,
+      "optical_range": 760.0,
       "lock_range": 745,
       "radius": 43.0,
       "hull_polygon": [
@@ -28678,7 +28678,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.58,
+          "base_thickness": 11.8,
           "default_material": "alloy_light"
         },
         {
@@ -28688,7 +28688,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.58,
+          "base_thickness": 11.8,
           "default_material": "alloy_light"
         },
         {
@@ -28698,7 +28698,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.58,
+          "base_thickness": 11.8,
           "default_material": "alloy_light"
         }
       ],
@@ -28719,12 +28719,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.82,
-      "shield_upkeep_per_sec": 18.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 31.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             -10.4
@@ -28735,7 +28735,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             10.4
@@ -28950,30 +28950,30 @@
       "crew_seat_count": 3,
       "role": "line",
       "ai_tactic": "hit_and_run",
-      "hull_max": 5250,
-      "flux_max": 2480,
-      "flux_decay": 302,
+      "hull_max": 4765.0,
+      "flux_max": 2207.0,
+      "flux_decay": 264.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 142,
+      "max_speed": 125.0,
       "zero_flux_speed_bonus": 42,
-      "thrust_accel": 163.3,
-      "turn_rate_deg": 48,
+      "thrust_accel": 108.0,
+      "turn_rate_deg": 41.3,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 57,
+      "base_deployment_cost": 57,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.62,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -28985,8 +28985,8 @@
         "turn_rate_deg": 48,
         "can_strafe": true
       },
-      "total_energy": 114,
-      "optical_range": 720,
+      "total_energy": 65,
+      "optical_range": 760.0,
       "lock_range": 760,
       "radius": 43.0,
       "hull_polygon": [
@@ -29154,7 +29154,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.89,
+          "base_thickness": 12.35,
           "default_material": "alloy_light"
         },
         {
@@ -29164,7 +29164,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.89,
+          "base_thickness": 12.35,
           "default_material": "alloy_light"
         },
         {
@@ -29174,7 +29174,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 12.89,
+          "base_thickness": 12.35,
           "default_material": "alloy_light"
         }
       ],
@@ -29195,12 +29195,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.78,
-      "shield_upkeep_per_sec": 18.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 31.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             -11.1
@@ -29211,7 +29211,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             11.1
@@ -29460,30 +29460,30 @@
       "crew_seat_count": 3,
       "role": "counter",
       "ai_tactic": "hit_and_run",
-      "hull_max": 5850,
-      "flux_max": 2520,
-      "flux_decay": 285,
+      "hull_max": 4604.0,
+      "flux_max": 2133.0,
+      "flux_decay": 264.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 3.5,
+      "overload_base_sec": 4.6,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 132,
+      "max_speed": 125.0,
       "zero_flux_speed_bonus": 38,
-      "thrust_accel": 151.8,
-      "turn_rate_deg": 44,
+      "thrust_accel": 108.0,
+      "turn_rate_deg": 41.3,
       "angular_drag": 3.4,
       "linear_drag": 0.3,
       "mass": 320.0,
       "base_weight": 320.0,
       "base_power": 240.0,
-      "base_power_score": 44,
-      "base_deployment_cost": 44,
+      "base_power_score": 57,
+      "base_deployment_cost": 57,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.62,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -29495,8 +29495,8 @@
         "turn_rate_deg": 44,
         "can_strafe": true
       },
-      "total_energy": 114,
-      "optical_range": 710,
+      "total_energy": 71,
+      "optical_range": 760.0,
       "lock_range": 750,
       "radius": 43.0,
       "hull_polygon": [
@@ -29664,7 +29664,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 96.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.5,
+          "base_thickness": 9.64,
           "default_material": "composite_standard"
         },
         {
@@ -29674,7 +29674,7 @@
           "center_angle_deg": -98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.5,
+          "base_thickness": 9.64,
           "default_material": "composite_standard"
         },
         {
@@ -29684,7 +29684,7 @@
           "center_angle_deg": 98.0,
           "arc_deg": 98.0,
           "radius_offset": 3.7,
-          "base_thickness": 11.5,
+          "base_thickness": 9.64,
           "default_material": "composite_standard"
         }
       ],
@@ -29705,12 +29705,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.8,
-      "shield_upkeep_per_sec": 18.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 31.7,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             -10.3
@@ -29721,7 +29721,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 420.0,
+          "hp": 342.0,
           "local_pos": [
             -45.0,
             10.3
@@ -29997,30 +29997,30 @@
       "crew_seat_count": 4,
       "role": "starter",
       "ai_tactic": "hit_and_run",
-      "hull_max": 12100,
-      "flux_max": 4850,
-      "flux_decay": 425,
+      "hull_max": 11742.0,
+      "flux_max": 4293.0,
+      "flux_decay": 400.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 96,
+      "max_speed": 84.0,
       "zero_flux_speed_bonus": 30,
-      "thrust_accel": 110.4,
-      "turn_rate_deg": 25,
+      "thrust_accel": 60.0,
+      "turn_rate_deg": 21.8,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 92,
+      "base_deployment_cost": 92,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -30032,9 +30032,9 @@
         "turn_rate_deg": 25,
         "can_strafe": true
       },
-      "total_energy": 176,
-      "optical_range": 740,
-      "lock_range": 810,
+      "total_energy": 97,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -30217,7 +30217,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 17.37,
+          "base_thickness": 18.12,
           "default_material": "alloy_light"
         },
         {
@@ -30227,7 +30227,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 17.37,
+          "base_thickness": 18.12,
           "default_material": "alloy_light"
         },
         {
@@ -30237,7 +30237,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 17.37,
+          "base_thickness": 18.12,
           "default_material": "alloy_light"
         },
         {
@@ -30247,7 +30247,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 17.37,
+          "base_thickness": 18.12,
           "default_material": "alloy_light"
         },
         {
@@ -30257,7 +30257,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 17.37,
+          "base_thickness": 18.12,
           "default_material": "alloy_light"
         }
       ],
@@ -30278,12 +30278,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.84,
-      "shield_upkeep_per_sec": 26.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 48.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             -14.3
@@ -30294,7 +30294,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             0.0
@@ -30305,7 +30305,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             14.3
@@ -30580,30 +30580,30 @@
       "crew_seat_count": 4,
       "role": "line",
       "ai_tactic": "hit_and_run",
-      "hull_max": 12800,
-      "flux_max": 5150,
-      "flux_decay": 455,
+      "hull_max": 11880.0,
+      "flux_max": 4343.0,
+      "flux_decay": 400.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 104,
+      "max_speed": 84.0,
       "zero_flux_speed_bonus": 34,
-      "thrust_accel": 119.6,
-      "turn_rate_deg": 28,
+      "thrust_accel": 60.0,
+      "turn_rate_deg": 21.8,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 98,
+      "base_deployment_cost": 98,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -30615,9 +30615,9 @@
         "turn_rate_deg": 28,
         "can_strafe": true
       },
-      "total_energy": 190,
-      "optical_range": 760,
-      "lock_range": 840,
+      "total_energy": 128,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -30800,7 +30800,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 18.68,
+          "base_thickness": 18.97,
           "default_material": "alloy_light"
         },
         {
@@ -30810,7 +30810,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 18.68,
+          "base_thickness": 18.97,
           "default_material": "alloy_light"
         },
         {
@@ -30820,7 +30820,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 18.68,
+          "base_thickness": 18.97,
           "default_material": "alloy_light"
         },
         {
@@ -30830,7 +30830,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 18.68,
+          "base_thickness": 18.97,
           "default_material": "alloy_light"
         },
         {
@@ -30840,7 +30840,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 18.68,
+          "base_thickness": 18.97,
           "default_material": "alloy_light"
         }
       ],
@@ -30861,12 +30861,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.8,
-      "shield_upkeep_per_sec": 28.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 48.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             -21.6
@@ -30877,7 +30877,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             0.0
@@ -30888,7 +30888,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             21.6
@@ -31221,30 +31221,30 @@
       "crew_seat_count": 4,
       "role": "counter",
       "ai_tactic": "hit_and_run",
-      "hull_max": 16400,
-      "flux_max": 5050,
-      "flux_decay": 435,
+      "hull_max": 12296.0,
+      "flux_max": 4495.0,
+      "flux_decay": 400.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 5.8,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 86,
+      "max_speed": 84.0,
       "zero_flux_speed_bonus": 28,
-      "thrust_accel": 98.9,
-      "turn_rate_deg": 22,
+      "thrust_accel": 60.0,
+      "turn_rate_deg": 21.8,
       "angular_drag": 2.8,
       "linear_drag": 0.24,
       "mass": 880.0,
       "base_weight": 880.0,
       "base_power": 520.0,
-      "base_power_score": 76,
-      "base_deployment_cost": 76,
+      "base_power_score": 98,
+      "base_deployment_cost": 98,
       "can_strafe": false,
       "engine_profile": {
         "preset_type": "axial_linear",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.0,
-        "backward_ratio": 0.5,
+        "backward_ratio": 0.48,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -31256,9 +31256,9 @@
         "turn_rate_deg": 22,
         "can_strafe": false
       },
-      "total_energy": 184,
-      "optical_range": 720,
-      "lock_range": 770,
+      "total_energy": 121,
+      "optical_range": 880.0,
+      "lock_range": 880.0,
       "radius": 86.0,
       "hull_polygon": [
         [
@@ -31441,7 +31441,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 21.5,
+          "base_thickness": 14.8,
           "default_material": "composite_standard"
         },
         {
@@ -31451,7 +31451,7 @@
           "center_angle_deg": -61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 21.5,
+          "base_thickness": 14.8,
           "default_material": "composite_standard"
         },
         {
@@ -31461,7 +31461,7 @@
           "center_angle_deg": 61.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 21.5,
+          "base_thickness": 14.8,
           "default_material": "composite_standard"
         },
         {
@@ -31471,7 +31471,7 @@
           "center_angle_deg": -122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 21.5,
+          "base_thickness": 14.8,
           "default_material": "composite_standard"
         },
         {
@@ -31481,7 +31481,7 @@
           "center_angle_deg": 122.0,
           "arc_deg": 60.0,
           "radius_offset": 6.2,
-          "base_thickness": 21.5,
+          "base_thickness": 14.8,
           "default_material": "composite_standard"
         }
       ],
@@ -31502,12 +31502,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.76,
-      "shield_upkeep_per_sec": 26.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 48.0,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             -27.5
@@ -31518,7 +31518,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             0.0
@@ -31529,7 +31529,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 760.0,
+          "hp": 513.0,
           "local_pos": [
             -90.0,
             27.5
@@ -31780,7 +31780,7 @@
       "supply_repair_per_sec": 2.0,
       "repair_rate": 48.0,
       "ram_damage_mult": 1.45,
-      "ram_self_dmg_mult": 0.45,
+      "ram_self_dmg_mult": 0.35,
       "visual": {
         "sprite_path": "res://assets/sprites/ships/khn_ironhoof.png",
         "fallback_shape": "polygon",
@@ -31817,30 +31817,30 @@
       "crew_seat_count": 6,
       "role": "line",
       "ai_tactic": "hit_and_run",
-      "hull_max": 25200,
-      "flux_max": 8400,
-      "flux_decay": 655,
+      "hull_max": 22572.0,
+      "flux_max": 7654.0,
+      "flux_decay": 586.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 7.0,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 74,
+      "max_speed": 58.0,
       "zero_flux_speed_bonus": 28,
-      "thrust_accel": 85.1,
-      "turn_rate_deg": 18,
+      "thrust_accel": 36.0,
+      "turn_rate_deg": 14.2,
       "angular_drag": 2.4,
       "linear_drag": 0.2,
       "mass": 2400.0,
       "base_weight": 2400.0,
       "base_power": 1180.0,
-      "base_power_score": 124,
-      "base_deployment_cost": 124,
+      "base_power_score": 159,
+      "base_deployment_cost": 159,
       "can_strafe": true,
       "engine_profile": {
         "preset_type": "balanced_egg",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.85,
-        "backward_ratio": 0.72,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.2
       },
       "mobility": {
@@ -31852,9 +31852,9 @@
         "turn_rate_deg": 18,
         "can_strafe": true
       },
-      "total_energy": 292,
-      "optical_range": 820,
-      "lock_range": 910,
+      "total_energy": 192,
+      "optical_range": 1040.0,
+      "lock_range": 1040.0,
       "radius": 172.0,
       "hull_polygon": [
         [
@@ -32057,7 +32057,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32067,7 +32067,7 @@
           "center_angle_deg": -44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32077,7 +32077,7 @@
           "center_angle_deg": 44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32087,7 +32087,7 @@
           "center_angle_deg": -88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32097,7 +32097,7 @@
           "center_angle_deg": 88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32107,7 +32107,7 @@
           "center_angle_deg": -132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32117,7 +32117,7 @@
           "center_angle_deg": 132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 20.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         }
       ],
@@ -32153,12 +32153,12 @@
           "rotate_range_deg": 360.0
         }
       ],
-      "shield_efficiency": 0.78,
-      "shield_upkeep_per_sec": 40.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 70.3,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             -45.7
@@ -32169,7 +32169,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             -15.2
@@ -32180,7 +32180,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             15.2
@@ -32191,7 +32191,7 @@
         },
         {
           "id": "eng_3",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             45.7
@@ -32603,30 +32603,30 @@
       "crew_seat_count": 6,
       "role": "counter",
       "ai_tactic": "hit_and_run",
-      "hull_max": 29400,
-      "flux_max": 8100,
-      "flux_decay": 620,
+      "hull_max": 22572.0,
+      "flux_max": 7654.0,
+      "flux_decay": 586.0,
       "auto_vent_mult": 2.0,
-      "overload_base_sec": 4.2,
+      "overload_base_sec": 7.0,
       "emp_resist_bonus": 0.0,
       "overload_duration_mult": 0.95,
-      "max_speed": 68,
+      "max_speed": 58.0,
       "zero_flux_speed_bonus": 26,
-      "thrust_accel": 78.2,
-      "turn_rate_deg": 16,
+      "thrust_accel": 36.0,
+      "turn_rate_deg": 14.2,
       "angular_drag": 2.4,
       "linear_drag": 0.2,
       "mass": 2400.0,
       "base_weight": 2400.0,
       "base_power": 1180.0,
-      "base_power_score": 124,
-      "base_deployment_cost": 124,
+      "base_power_score": 159,
+      "base_deployment_cost": 159,
       "can_strafe": false,
       "engine_profile": {
         "preset_type": "axial_linear",
         "forward_ratio": 1.0,
         "strafe_ratio": 0.0,
-        "backward_ratio": 0.5,
+        "backward_ratio": 0.44,
         "lateral_drift_drag": 1.0
       },
       "mobility": {
@@ -32638,9 +32638,9 @@
         "turn_rate_deg": 16,
         "can_strafe": false
       },
-      "total_energy": 288,
-      "optical_range": 780,
-      "lock_range": 860,
+      "total_energy": 192,
+      "optical_range": 1040.0,
+      "lock_range": 1040.0,
       "radius": 172.0,
       "hull_polygon": [
         [
@@ -32847,7 +32847,7 @@
           "center_angle_deg": 0.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 26.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32857,7 +32857,7 @@
           "center_angle_deg": -44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 26.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32867,7 +32867,7 @@
           "center_angle_deg": 44.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 26.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32877,7 +32877,7 @@
           "center_angle_deg": -88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 26.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32887,7 +32887,7 @@
           "center_angle_deg": 88.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 26.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32897,7 +32897,7 @@
           "center_angle_deg": -132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 26.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         },
         {
@@ -32907,7 +32907,7 @@
           "center_angle_deg": 132.0,
           "arc_deg": 42.0,
           "radius_offset": 9.0,
-          "base_thickness": 26.8,
+          "base_thickness": 18.9,
           "default_material": "composite_standard"
         }
       ],
@@ -32928,12 +32928,12 @@
           "rotate_range_deg": 0.0
         }
       ],
-      "shield_efficiency": 0.74,
-      "shield_upkeep_per_sec": 42.0,
+      "shield_efficiency": 1.14,
+      "shield_upkeep_per_sec": 70.3,
       "engines": [
         {
           "id": "eng_0",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             -44.5
@@ -32944,7 +32944,7 @@
         },
         {
           "id": "eng_1",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             -14.8
@@ -32955,7 +32955,7 @@
         },
         {
           "id": "eng_2",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             14.8
@@ -32966,7 +32966,7 @@
         },
         {
           "id": "eng_3",
-          "hp": 1350.0,
+          "hp": 722.0,
           "local_pos": [
             -180.0,
             44.5
@@ -33324,7 +33324,7 @@
       "supply_repair_per_sec": 2.0,
       "repair_rate": 72.0,
       "ram_damage_mult": 1.8,
-      "ram_self_dmg_mult": 0.4,
+      "ram_self_dmg_mult": 0.35,
       "visual": {
         "sprite_path": "res://assets/sprites/ships/khn_khan_ram.png",
         "fallback_shape": "polygon",

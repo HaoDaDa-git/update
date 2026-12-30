@@ -261,7 +261,7 @@
     },
     "shield_builtin_prism": {
       "builtin_only": true,
-      "desc": "棱镜级内置前向超窄高能效可转向护盾（0.60 盾效）",
+      "desc": "棱镜级内置前向高聚焦可转向弧盾（高负荷容量 + 迅捷偏转）",
       "energy_cost": 0.0,
       "id": "shield_builtin_prism",
       "name": "高能效聚焦弧盾",
@@ -347,7 +347,7 @@
       "system_type": "shield",
       "energy_cost": 6.0,
       "power_score": 2.0,
-      "desc": "将固定前盾维持能耗与盾效优化至帝国重甲阵线水准",
+      "desc": "强化固定前盾稳定度与过载恢复节奏（严格遵守反僵局护盾效率红线）",
       "faction": "imperium",
       "sprite_path": "res://assets/sprites/systems/sys_shield_imperium.png"
     },
@@ -422,7 +422,7 @@
       "system_type": "shield",
       "energy_cost": 6.0,
       "power_score": 2.0,
-      "desc": "辉耀教廷全向高能效相位圣盾核心",
+      "desc": "圣辉教廷全向高容量相位圣盾核心（高负荷上限与全向稳态防护）",
       "faction": "sanctum",
       "sprite_path": "res://assets/sprites/systems/sys_shield_sanctum.png"
     },
@@ -433,7 +433,7 @@
       "system_type": "energy_conv",
       "energy_cost": 6.0,
       "power_score": 2.0,
-      "weapon_flux_mult": 0.84,
+      "weapon_flux_mult": 0.86,
       "desc": "降低全部能量武器产热 16%，规避教廷长过载",
       "faction": "sanctum",
       "sprite_path": "res://assets/sprites/systems/sys_energy_conv.png"
